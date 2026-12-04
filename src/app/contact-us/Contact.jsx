@@ -22,7 +22,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
-
+import axios from "axios";
 gsap.registerPlugin(ScrollTrigger);
 
 const locations = [
@@ -127,7 +127,7 @@ export default function ContactClient() {
   const [selectedLocation, setSelectedLocation] = useState(0);
   const [form, setForm] = useState(initialForm);
   const [formStatus, setFormStatus] = useState("");
-
+  const [loading, setLoading] = useState(false);
   const activeLocation = locations[selectedLocation];
 
   const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(
@@ -204,36 +204,74 @@ export default function ContactClient() {
     setFormStatus("");
   };
 
-  const handleSubmit = (event) => {
+
+  const handleClick = () => {
+    const whatsappText = `Hi, I am ${form.name || "Interested Customer"}.
+
+Email: ${form.email || "N/A"}
+Phone: ${form.phone || "N/A"}
+Product: ${form.product || "N/A"}
+
+Message: ${form.message || "I would like to know more about your products."}`;
+
+    const waUrl = `https://wa.me/919873735716?text=${encodeURIComponent(
+      whatsappText
+    )}`;
+
+    window.open(waUrl, "_blank", "noopener,noreferrer");
+  };
+
+  const handleSubmit = async (event) => {
     event.preventDefault();
 
-    const subject = `New Product Enquiry - ${form.product || "General Enquiry"
-      }`;
+    if (loading) return;
 
-    const body = [
-      "Hello Megha Systems Team,",
-      "",
-      "I would like to submit an enquiry.",
-      "",
-      `Name: ${form.name}`,
-      `Email: ${form.email}`,
-      `Phone: ${form.phone}`,
-      `Product: ${form.product}`,
-      "",
-      "Message:",
-      form.message,
-    ].join("\n");
+    setLoading(true);
+    setFormStatus("Sending...");
 
-    const mailto = `mailto:contact@meghasystems.com?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(body)}`;
+    try {
+      const websiteUrl =
+        window.location.hostname + window.location.pathname;
 
-    window.location.href = mailto;
+      const formData = {
+        platform: websiteUrl,
+        platformEmail: "contact@meghasystems.com",
+        supplierToken: "6a9fb2bdd936bdc2bb1d6df7",
+        name: form.name,
+        phone: form.phone,
+        email: form.email,
+        place: "N/A",
+        product: form.product || "N/A",
+        message: form.message,
+      };
 
-    setFormStatus(
-      "Your email application should open with the enquiry details. Please send the email to complete your enquiry."
-    );
+      const { data } = await axios.post(
+        "https://brandbnalo.com/api/form/add",
+        formData
+      );
+
+      if (data?.success) {
+        setFormStatus("✅ Enquiry sent successfully!");
+        setLoading(false);
+
+        handleClick();
+
+        setForm(initialForm);
+
+        setTimeout(() => {
+          setFormStatus("");
+        }, 3000);
+      } else {
+        setFormStatus("❌ Failed to send. Please try again.");
+        setLoading(false);
+      }
+    } catch (error) {
+      console.error("Enquiry submission error:", error);
+      setFormStatus("❌ Server error. Try again later.");
+      setLoading(false);
+    }
   };
+
 
   const inputClass =
     "w-full rounded-xl border border-[var(--border-color)] bg-[#f8faf9] px-4 py-4 text-sm text-[var(--primary)] outline-none transition-all placeholder:text-gray-400 focus:border-[var(--secondary)] focus:bg-white focus:ring-2 focus:ring-[var(--secondary)]/10";
@@ -784,9 +822,10 @@ export default function ContactClient() {
 
               <button
                 type="submit"
-                className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-7 py-4 text-sm font-semibold text-white transition-all hover:brightness-110"
+                disabled={loading}
+                className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-7 py-4 text-sm font-semibold text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
               >
-                Prepare Enquiry Email
+                {loading ? "Sending Enquiry..." : "Submit Enquiry"}
 
                 <Send
                   size={18}
@@ -797,7 +836,12 @@ export default function ContactClient() {
               {formStatus && (
                 <p
                   role="status"
-                  className="rounded-xl bg-[#f0f7f5] p-4 text-sm leading-6 text-[var(--primary)]"
+                  className={`rounded-xl p-4 text-sm leading-6 ${formStatus.includes("successfully")
+                    ? "bg-green-50 text-green-700"
+                    : formStatus.includes("❌")
+                      ? "bg-red-50 text-red-600"
+                      : "bg-gray-100 text-[var(--primary)]"
+                    }`}
                 >
                   {formStatus}
                 </p>
