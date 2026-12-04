@@ -499,7 +499,7 @@ export default function ManufacturingProcess() {
 
                         {/* START PROJECT */}
                         <Link
-                            href="/contact"
+                            href="/contact-us"
                             className="group inline-flex flex-1 justify-center items-center gap-4 rounded-full bg-[var(--primary)] py-3 px-5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[var(--accent)]"
                         >
                             Start Your Project
