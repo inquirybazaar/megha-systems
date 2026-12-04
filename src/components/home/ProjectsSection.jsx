@@ -175,7 +175,7 @@ export default function ProjectsSection() {
             id="projects"
             className="relative overflow-hidden bg-[#f9f9f7] py-10"
         >
-            <div className="mx-auto max-w-[1500px] px-4 sm:px-8 lg:px-12">
+            <div className="mx-auto max-w-[1500px] px-2 sm:px-8 lg:px-12">
                 <div className="relative border border-[#e5e7e4] bg-white px-4 pb-8 pt-8 shadow-[0_16px_50px_rgba(0,0,0,0.04)] sm:px-8">
 
                     {/* Fine top border */}
@@ -341,7 +341,7 @@ export default function ProjectsSection() {
         }
 
         .accent-block {
-          background: #c4d8d1;
+          background: #473326;
           position: relative;
           z-index: 1;
         }

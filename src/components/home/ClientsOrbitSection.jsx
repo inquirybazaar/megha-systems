@@ -12,7 +12,9 @@ import {
     ArrowUpRight,
     Building2,
 } from "lucide-react";
-
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay } from "swiper/modules";
+import "swiper/css";
 gsap.registerPlugin(ScrollTrigger);
 
 // All your client logos.
@@ -167,7 +169,7 @@ export default function ClientsOrbitSection() {
 
             <div className="relative mx-auto max-w-[1500px] px-4 sm:px-8 lg:px-12">
                 {/* HEADER */}
-                <div className="clients-heading mb-20 text-center">
+                <div className="clients-heading lg:mb-20 mb-8 text-center">
                     <div className="mb-2 flex items-center justify-center gap-4">
                         <span className="h-px w-9 bg-[var(--secondary)]" />
 
@@ -191,7 +193,44 @@ export default function ClientsOrbitSection() {
                     </p>
                 </div>
 
-                <div className="clients-orbit relative mx-auto aspect-[2.5/1] w-full max-w-[1120px]"
+                {/* MOBILE CLIENT SLIDER */}
+                <div className="mb-5 lg:hidden">
+                    <Swiper
+                        modules={[Autoplay]}
+                        slidesPerView={2}
+                        spaceBetween={14}
+                        speed={700}
+                        loop={true}
+                        autoplay={{
+                            delay: 2500,
+                            disableOnInteraction: false,
+                            pauseOnMouseEnter: true,
+                        }}
+                    >
+                        {CLIENTS.map((client) => (
+                            <SwiperSlide key={client.id}>
+                                <div className="flex flex-col items-center">
+                                    <div className="relative aspect-square w-full max-w-[150px] overflow-hidden rounded-2xl border border-[var(--border-color)] bg-white p-3 shadow-[0_8px_25px_rgba(0,0,0,0.06)]">
+                                        <Image
+                                            src={client.src}
+                                            alt={client.name}
+                                            fill
+                                            sizes="(max-width: 1024px) 50vw, 150px"
+                                            className="object-contain p-4"
+                                        />
+                                    </div>
+
+                                    <p className="mt-3 text-center text-xs font-semibold text-[var(--text-primary)]">
+                                        {client.name}
+                                    </p>
+                                </div>
+                            </SwiperSlide>
+                        ))}
+                    </Swiper>
+                </div>
+
+                <div
+                    className="clients-orbit relative mx-auto aspect-[2.5/1] w-full max-w-[1120px] hidden lg:block"
                     onMouseEnter={() => setPaused(true)}
                     onMouseLeave={() => setPaused(false)}
                     onFocusCapture={() => setPaused(true)}

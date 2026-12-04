@@ -153,7 +153,7 @@ export default function About() {
         <section
             ref={sectionRef}
             id="about"
-            className="relative isolate overflow-hidden bg-[var(--background)] py-10 sm:py-12 lg:py-15"
+            className="relative isolate border border-gray-300 overflow-hidden bg-[var(--background)] py-10 sm:py-12 lg:py-15"
         >
             {/* Architectural Blueprint Background */}
             <div className="pointer-events-none absolute inset-0 -z-10">
@@ -168,12 +168,12 @@ export default function About() {
                 <div className="absolute inset-0 bg-gradient-to-r from-[var(--background)]/10 via-[var(--background)]/25 to-[var(--background)]/50" />
             </div>
 
-            <div className="relative mx-auto grid max-w-[1500px] grid-cols-1 items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-12 xl:gap-24">
+            <div className="relative mx-auto grid max-w-[1500px] grid-cols-1 items-center sm:gap-14 gap-5 px-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-12 xl:gap-24">
                 {/* Left Side Images */}
                 <div className="relative min-w-0">
                     <div
                         ref={imageRef}
-                        className="relative mx-auto max-w-[650px] pb-12 pl-5 pr-5 pt-5 sm:pb-16 sm:pl-8 sm:pr-10"
+                        className="relative mx-auto max-w-[650px] pb-12 pl-0 pr-0 pt-5 sm:pb-16 sm:pl-8 sm:pr-10"
                     >
                         {/* Decorative shape */}
                         <div className="absolute left-0 top-0 h-[85%] w-[72%] rounded-[90px_30px_100px_30px] bg-[var(--secondary)] sm:rounded-[150px_40px_140px_40px]" />

@@ -49,7 +49,7 @@ export default function CertificationSection() {
 
     return (
         <section className="relative overflow-hidden bg-[#f5f4f0] py-12 sm:py-15">
-            <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
+            <div className="mx-auto max-w-[1600px] px-3 sm:px-8 lg:px-14">
 
                 {/* SECTION HEADING */}
                 <div className="mb-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">

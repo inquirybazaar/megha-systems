@@ -243,7 +243,7 @@ export default function About() {
             ref={rootRef}
             className="overflow-hidden bg-[var(--background)] text-[var(--text-primary)]"
         >
-            <section className="about-hero relative flex min-h-[680px] items-center overflow-hidden bg-[var(--primary)] px-5 pb-15 pt-36 text-white sm:min-h-[600px] sm:px-8 lg:min-h-[500px] lg:px-12">
+            <section className="about-hero relative flex min-h-[400px] items-center overflow-hidden bg-[var(--primary)] px-3 pb-15 pt-36 text-white sm:min-h-[600px] sm:px-8 lg:min-h-[500px] lg:px-12">
 
                 {/* Background image - unchanged */}
                 <div className="about-hero-bg absolute -inset-y-[15%] inset-x-0">
@@ -306,22 +306,22 @@ export default function About() {
                         </p> */}
 
                         {/* Buttons */}
-                        <div className="about-hero-item mt-10 flex flex-wrap items-center justify-start gap-4">
+                        <div className="about-hero-item mt-10 flex items-center justify-start sm:gap-4 gap-2">
 
                             <Link
                                 href="/contact-us"
-                                className="group inline-flex items-center gap-4 rounded-full bg-[var(--secondary)] py-2 pl-7 pr-2 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[var(--primary)]"
+                                className="group inline-flex items-center sm:gap-4 gap-1 rounded-full bg-[var(--secondary)] py-2 sm:pl-7 pl-2.5 pr-2.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[var(--primary)]"
                             >
                                 Start Your Project
 
-                                <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-[var(--primary)] transition-all group-hover:rotate-45 group-hover:bg-[var(--primary)] group-hover:text-white">
+                                <span className="flex h-8 w-8 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-white text-[var(--primary)] transition-all group-hover:rotate-45 group-hover:bg-[var(--primary)] group-hover:text-white">
                                     <ArrowUpRight size={19} />
                                 </span>
                             </Link>
 
                             <a
                                 href="#our-journey"
-                                className="group inline-flex items-center gap-3 rounded-full border border-white/35 px-7 py-4 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
+                                className="group inline-flex items-center sm:gap-3 gap-1 rounded-full border border-white/35 sm:px-7 px-2.5 sm:py-4 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
                             >
                                 Explore Our Journey
 

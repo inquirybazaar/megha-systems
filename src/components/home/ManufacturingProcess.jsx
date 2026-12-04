@@ -14,9 +14,12 @@ import {
     Factory,
     CheckCircle2,
     Phone,
-    MessageCircle,
+    MessageCircle, ChevronLeft, ChevronRight
 } from "lucide-react";
 import Link from "next/link";
+import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
+import { Autoplay } from "swiper/modules";
+import "swiper/css";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -207,6 +210,7 @@ function Illustration({ step }) {
 }
 
 export default function ManufacturingProcess() {
+    const swiperRef = useRef(null);
     const sectionRef = useRef(null);
     const PHONE_NUMBER = "919873735716";
     useEffect(() => {
@@ -372,37 +376,83 @@ export default function ManufacturingProcess() {
                 </div>
 
                 {/* PROCESS */}
-                <div className="process-grid grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 xl:gap-4">
-                    {STEPS.map((step, index) => (
-                        <div
-                            key={step.number}
-                            className="process-item group relative flex flex-col items-center text-center"
+                <div className="process-grid mx-auto max-w-[1700px] overflow-hidden">
+                    {/* SLIDER NAVIGATION */}
+                    <div className="mb-2 flex justify-end gap-3">
+                        <button
+                            type="button"
+                            onClick={() => swiperRef.current?.slidePrev()}
+                            aria-label="Previous process step"
+                            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-color)] bg-[var(--surface)] text-[var(--primary)] transition-all duration-300 hover:border-[var(--primary)] hover:bg-[var(--primary)] hover:text-white"
                         >
-                            <div className="relative flex h-[220px] w-full max-w-[260px] items-center justify-center">
-                                <div className="absolute left-1/2 top-1/2 h-[180px] w-[180px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#315b7b]/[0.055] transition-transform duration-500 group-hover:scale-110" />
+                            <ChevronLeft size={21} />
+                        </button>
 
-                                <Illustration step={index} />
+                        <button
+                            type="button"
+                            onClick={() => swiperRef.current?.slideNext()}
+                            aria-label="Next process step"
+                            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-color)] bg-[var(--surface)] text-[var(--primary)] transition-all duration-300 hover:border-[var(--primary)] hover:bg-[var(--primary)] hover:text-white"
+                        >
+                            <ChevronRight size={21} />
+                        </button>
+                    </div>
 
-                                {index < STEPS.length - 1 && (
-                                    <div className="absolute -right-6 top-1/2 z-10 hidden -translate-y-1/2 text-[var(--secondary)] xl:block">
-                                        <ArrowRight size={23} strokeWidth={1.5} />
+                    <Swiper
+                        modules={[Autoplay]}
+                        onSwiper={(swiper) => {
+                            swiperRef.current = swiper;
+                        }}
+                        slidesPerView={1.2}
+                        spaceBetween={16}
+                        speed={800}
+                        loop={true}
+                        autoplay={{
+                            delay: 3000,
+                            disableOnInteraction: false,
+                            pauseOnMouseEnter: true,
+                        }}
+                        breakpoints={{
+                            640: {
+                                slidesPerView: 2,
+                                spaceBetween: 20,
+                            },
+                            768: {
+                                slidesPerView: 3,
+                                spaceBetween: 20,
+                            },
+                            1024: {
+                                slidesPerView: 4,
+                                spaceBetween: 24,
+                            },
+                        }}
+                        className="!overflow-visible"
+                    >
+                        {STEPS.map((step, index) => (
+                            <SwiperSlide key={step.number} className="!h-auto">
+                                <div className="process-item group relative flex h-full flex-col items-center text-center">
+
+                                    <div className="relative flex h-[220px] w-full max-w-[260px] items-center justify-center">
+                                        <div className="absolute left-1/2 top-1/2 h-[180px] w-[180px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#315b7b]/[0.055] transition-transform duration-500 group-hover:scale-110" />
+
+                                        <Illustration step={index} />
                                     </div>
-                                )}
-                            </div>
 
-                            <span className="relative z-10 -mt-4 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white shadow-[0_8px_22px_rgba(8,43,80,0.18)]">
-                                {step.number}
-                            </span>
+                                    <span className="relative z-10 -mt-4 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white shadow-[0_8px_22px_rgba(8,43,80,0.18)]">
+                                        {step.number}
+                                    </span>
 
-                            <h3 className="mt-6 text-[16px] font-semibold leading-snug tracking-[-0.03em] xl:text-[17px]">
-                                {step.title}
-                            </h3>
+                                    <h3 className="mt-6 text-[16px] font-semibold leading-snug tracking-[-0.03em] xl:text-[17px]">
+                                        {step.title}
+                                    </h3>
 
-                            <p className="mt-2 max-w-[220px] text-[13px] text-[var(--text-secondary)]">
-                                {step.description}
-                            </p>
-                        </div>
-                    ))}
+                                    <p className="mt-2 max-w-[220px] text-[13px] text-[var(--text-secondary)]">
+                                        {step.description}
+                                    </p>
+                                </div>
+                            </SwiperSlide>
+                        ))}
+                    </Swiper>
                 </div>
 
                 {/* CTA */}
@@ -450,11 +500,11 @@ export default function ManufacturingProcess() {
                         {/* START PROJECT */}
                         <Link
                             href="/contact"
-                            className="group inline-flex items-center gap-4 rounded-full bg-[var(--primary)] py-1.5 pl-5 pr-1.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[var(--accent)]"
+                            className="group inline-flex flex-1 justify-center items-center gap-4 rounded-full bg-[var(--primary)] py-3 px-5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[var(--accent)]"
                         >
                             Start Your Project
 
-                            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--secondary)] transition-all duration-300 group-hover:rotate-45 group-hover:bg-white group-hover:text-[var(--primary)]">
+                            <span className="flex items-center justify-center rounded-full text-[var(--secondary)] transition-all duration-300 group-hover:rotate-45 group-hover:text-white group-hover:text-[var(--primary)]">
                                 <ArrowUpRight size={19} />
                             </span>
                         </Link>

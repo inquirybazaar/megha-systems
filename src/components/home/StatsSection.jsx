@@ -12,6 +12,10 @@ import {
     Headset,
     ArrowUpRight,
 } from "lucide-react";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay } from "swiper/modules";
+
+import "swiper/css";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -209,14 +213,46 @@ export default function StatsSection() {
             </div>
 
             {/* Four Stats Cards */}
-            <div className="stats-grid mx-auto grid max-w-[1500px] grid-cols-1 gap-4 px-5 sm:grid-cols-2 sm:gap-5 sm:px-8 lg:grid-cols-4 lg:gap-5 lg:px-12">
-                {stats.map((stat) => (
-                    <StatCard
-                        key={stat.id}
-                        stat={stat}
-                        startCount={startCount}
-                    />
-                ))}
+            {/* Stats Swiper */}
+            <div className="stats-grid mx-auto max-w-[1500px] px-3 sm:px-8 lg:px-12">
+
+                <Swiper
+                    modules={[Autoplay]}
+                    spaceBetween={10}
+                    slidesPerView={1.1}
+                    speed={800}
+                    loop={true}
+                    autoplay={{
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true,
+                    }}
+                    breakpoints={{
+                        640: {
+                            slidesPerView: 2,
+                            spaceBetween: 20,
+                        },
+                        1024: {
+                            slidesPerView: 3,
+                            spaceBetween: 20,
+                        },
+                        1280: {
+                            slidesPerView: 4,
+                            spaceBetween: 20,
+                        },
+                    }}
+                    className="!overflow-visible"
+                >
+                    {stats.map((stat) => (
+                        <SwiperSlide key={stat.id} className="h-auto">
+                            <StatCard
+                                stat={stat}
+                                startCount={startCount}
+                            />
+                        </SwiperSlide>
+                    ))}
+                </Swiper>
+
             </div>
         </section>
     );

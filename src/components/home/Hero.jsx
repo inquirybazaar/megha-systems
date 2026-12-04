@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ArrowUpRight } from "lucide-react";
+import Popup from "../layouts/Popup";
 
 const typingTexts = [
     "Modern Restroom Spaces.",
@@ -21,7 +22,7 @@ export default function Hero() {
     const [textIndex, setTextIndex] = useState(0);
     const [isDeleting, setIsDeleting] = useState(false);
     const [reducedMotion, setReducedMotion] = useState(false);
-
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
     // Reduced motion preference
     useEffect(() => {
         const media = window.matchMedia(
@@ -168,108 +169,116 @@ export default function Hero() {
     }, [reducedMotion]);
 
     return (
-        <section
-            ref={heroRef}
-            id="home"
-            className="relative isolate flex min-h-[620px] min-h-[90svh] w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
-        >
-            {/* Background Video */}
-            <div className="absolute inset-0 -z-20">
-                <video
-                    ref={videoRef}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    preload="metadata"
-                    poster="/images/hero-poster.webp"
-                    className="h-full w-full object-cover"
-                >
-                    <source
-                        src="/video/CLIP 4 COMPRESSED.mp4"
-                        type="video/mp4"
-                    />
-                </video>
-            </div>
+        <>
+            <section
+                ref={heroRef}
+                id="home"
+                className="relative isolate flex min-h-[620px] min-h-[90svh] w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
+            >
+                {/* Background Video */}
+                <div className="absolute inset-0 -z-20">
+                    <video
+                        ref={videoRef}
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        preload="metadata"
+                        poster="/images/hero-poster.webp"
+                        className="h-full w-full object-cover"
+                    >
+                        <source
+                            src="/video/CLIP 4 COMPRESSED.mp4"
+                            type="video/mp4"
+                        />
+                    </video>
+                </div>
 
-            {/* Dark Overlay */}
-            <div className="absolute inset-0 -z-10 bg-black/20" />
+                {/* Dark Overlay */}
+                <div className="absolute inset-0 -z-10 bg-black/20" />
 
-            <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/10 via-transparent to-black/20" />
+                <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/10 via-transparent to-black/20" />
 
-            {/* Hero Content */}
-            <div className="relative z-10 mx-auto flex w-full max-w-[1500px] flex-col items-center justify-center px-5 pb-20 pt-36 text-center sm:px-8 lg:px-12 lg:pb-24 lg:pt-40">
-                <div className="flex w-full max-w-[1100px] flex-col items-center">
+                {/* Hero Content */}
+                <div className="relative z-10 mx-auto flex w-full max-w-[1500px] flex-col items-center justify-center px-5 pb-20 pt-36 text-center sm:px-8 lg:px-12 lg:pb-24 lg:pt-40">
+                    <div className="flex w-full max-w-[1100px] flex-col items-center">
 
-                    {/* Eyebrow */}
-                    <div className="hero-eyebrow mb-2 flex items-center justify-center gap-4">
-                        <span className="h-px w-8 bg-[var(--secondary)] sm:w-12" />
+                        {/* Eyebrow */}
+                        <div className="hero-eyebrow mb-2 flex items-center justify-center gap-4">
+                            <span className="h-px w-8 bg-[var(--secondary)] sm:w-12" />
 
-                        <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-white/90 sm:text-xs">
-                            Megha Systems
-                        </span>
+                            <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-white/90 sm:text-xs">
+                                Megha Systems
+                            </span>
 
-                        {/* <span className="h-1.5 w-1.5 rounded-full bg-[var(--secondary)]" />
+                            {/* <span className="h-1.5 w-1.5 rounded-full bg-[var(--secondary)]" />
 
                         <span className="hidden text-[10px] font-medium uppercase tracking-[0.2em] text-white/70 sm:inline">
                             Restroom Cubicle Solutions
                         </span> */}
 
-                        <span className="h-px w-8 bg-[var(--secondary)] sm:w-12" />
-                    </div>
+                            <span className="h-px w-8 bg-[var(--secondary)] sm:w-12" />
+                        </div>
 
-                    {/* Main Heading */}
-                    <h1 className="hero-title text-center text-[clamp(46px,7vw,100px)] font-semibold leading-[1.04] tracking-[-0.055em]">
-                        Redefining Every Space.
-                    </h1>
+                        {/* Main Heading */}
+                        <h1 className="hero-title text-center text-[clamp(46px,7vw,100px)] font-semibold leading-[1.04] tracking-[-0.055em]">
+                            Redefining Every Space.
+                        </h1>
 
-                    {/* Typing Text */}
-                    <div className="hero-typing mt-8 flex min-h-[80px] w-full items-start justify-center">
-                        <h2 className="max-w-[1000px] text-center text-[clamp(24px,3.5vw,52px)] font-medium leading-[1.25] tracking-[-0.035em] text-white">
-                            <span aria-hidden="true">
-                                {reducedMotion ? typingTexts[0] : displayText}
-                            </span>
-
-                            {!reducedMotion && (
-                                <span className="ml-1 inline-block animate-pulse font-light text-[#fff]">
-                                    |
+                        {/* Typing Text */}
+                        <div className="hero-typing mt-8 flex min-h-[80px] w-full items-start justify-center">
+                            <h2 className="max-w-[1000px] text-center text-[clamp(24px,3.5vw,52px)] font-medium leading-[1.25] tracking-[-0.035em] text-white">
+                                <span aria-hidden="true">
+                                    {reducedMotion ? typingTexts[0] : displayText}
                                 </span>
-                            )}
-                        </h2>
 
-                        <span className="sr-only">
-                            {typingTexts.join(" ")}
-                        </span>
-                    </div>
+                                {!reducedMotion && (
+                                    <span className="ml-1 inline-block animate-pulse font-light text-[#fff]">
+                                        |
+                                    </span>
+                                )}
+                            </h2>
 
-                    {/* CTA Buttons */}
-                    <div className="mt-5 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-                        <Link
-                            href="/products"
-                            className="hero-button group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-[var(--primary)] sm:px-8 sm:text-base"
-                        >
-                            Explore Our Products
+                            <span className="sr-only">
+                                {typingTexts.join(" ")}
+                            </span>
+                        </div>
 
-                            <ArrowUpRight
-                                size={19}
-                                className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                            />
-                        </Link>
+                        {/* CTA Buttons */}
+                        <div className="mt-5 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                            <Link
+                                href="/products"
+                                className="hero-button group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-[var(--primary)] sm:px-8 sm:text-base"
+                            >
+                                Explore Our Products
 
-                        <Link
-                            href="/contact-us"
-                            className="hero-button group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-xl border border-white/40 bg-white/10 px-6 py-4 text-sm font-semibold text-white backdrop-blur-md transition-colors duration-300 hover:border-white hover:bg-white hover:text-[var(--primary)] sm:px-8 sm:text-base"
-                        >
-                            Get a Quote
+                                <ArrowUpRight
+                                    size={19}
+                                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                                />
+                            </Link>
 
-                            <ArrowUpRight
-                                size={19}
-                                className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                            />
-                        </Link>
+                            <button onClick={() => setIsPopupOpen(true)}
+                                className="hero-button group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-xl border border-white/40 bg-white/10 px-6 py-4 text-sm font-semibold text-white backdrop-blur-md transition-colors duration-300 hover:border-white hover:bg-white hover:text-[var(--primary)] sm:px-8 sm:text-base"
+                            >
+                                Get a Quote
+
+                                <ArrowUpRight
+                                    size={19}
+                                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                                />
+                            </button>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
+
+
+            </section>
+
+            <Popup
+                isOpen={isPopupOpen}
+                onClose={() => setIsPopupOpen(false)}
+            />
+        </>
     );
 }

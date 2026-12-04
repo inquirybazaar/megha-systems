@@ -37,10 +37,10 @@ const PRODUCT_LINKS = [
 ];
 
 const SOCIAL_LINKS = [
-    { icon: FaLinkedin, label: "LinkedIn", href: "#" },
-    { icon: FaInstagram, label: "Instagram", href: "#" },
-    { icon: FaYoutube, label: "YouTube", href: "#" },
-    { icon: FaFacebook, label: "Facebook", href: "#" },
+    { icon: FaLinkedin, label: "LinkedIn", href: "https://in.linkedin.com/company/meghasystems" },
+    { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/megha_systems_restroomcubicles" },
+    // { icon: FaYoutube, label: "YouTube", href: "#" },
+    { icon: FaFacebook, label: "Facebook", href: "https://www.facebook.com/meghasystems/" },
 ];
 
 function FooterLinkColumn({ title, links }) {
@@ -136,7 +136,7 @@ export default function Footer() {
                 className="footer-watermark pointer-events-none absolute left-1/2 top-0 z-0 w-full -translate-x-1/2 overflow-idden text-center"
             >
                 <span
-                    className="block whitespace-nowrap text-[clamp(80px,12.5vw,230px)] font-black leading-[0.95] tracking-[-0.045em] text-transparent"
+                    className="block whitespace-nowrap text-[clamp(50px,12.5vw,230px)] font-black leading-[0.95] tracking-[-0.045em] text-transparent"
                     style={{
                         WebkitTextStroke: "1px rgba(168,115,61,0.50)",
                     }}
@@ -146,7 +146,7 @@ export default function Footer() {
             </div>
 
             {/* MAIN FOOTER */}
-            <div className="relative z-10 mx-auto max-w-[1800px] px-5 pb-14 pt-32 sm:px-8 sm:pt-40 lg:px-14 lg:pb-15 lg:pt-48">
+            <div className="relative z-10 mx-auto max-w-[1800px] px-5 pb-14 pt-20 sm:px-8 sm:pt-40 lg:px-14 lg:pb-15 lg:pt-48">
                 <div className="grid items-start gap-12 lg:grid-cols-[1.25fr_0.72fr_0.78fr_1.05fr] lg:gap-9 xl:gap-14">
 
                     {/* BRAND COLUMN */}

@@ -319,10 +319,10 @@ export default function ContactClient() {
             restroom cubicle solutions.
           </p> */}
 
-          <div className="contact-hero-reveal mt-9 flex flex-wrap gap-3">
+          <div className="contact-hero-reveal mt-9 flex flex-wrap sm:gap-3 gap-1">
             <Link
               href="/products"
-              className="inline-flex items-center gap-3 rounded-xl bg-[var(--secondary)] px-7 py-4 text-sm font-semibold text-white transition hover:brightness-110"
+              className="inline-flex items-center gap-3 rounded-xl bg-[var(--secondary)] sm:px-7 px-4 py-4 text-sm font-semibold text-white transition hover:brightness-110"
             >
               Explore Products
               <ArrowUpRight size={18} />
@@ -330,7 +330,7 @@ export default function ContactClient() {
 
             <Link
               href="/our-projects"
-              className="inline-flex items-center gap-3 rounded-xl border border-white/35 bg-white/10 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white hover:text-[var(--primary)]"
+              className="inline-flex items-center gap-3 rounded-xl border border-white/35 bg-white/10 sm:px-7 px-4 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white hover:text-[var(--primary)]"
             >
               Our Projects
               <ArrowRight size={18} />
