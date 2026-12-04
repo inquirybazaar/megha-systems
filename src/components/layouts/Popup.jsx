@@ -13,7 +13,7 @@ import {
     FaArrowRight,
     FaEnvelope,
 } from "react-icons/fa";
-
+import axios from "axios";
 const SOCIAL_LINKS = [
     {
         icon: FaLinkedin,
@@ -40,7 +40,7 @@ export default function Popup({ isOpen, onClose }) {
         company: "",
         message: "",
     });
-
+    const [status, setStatus] = useState("");
     const [loading, setLoading] = useState(false);
 
     if (!isOpen) return null;
@@ -52,29 +52,78 @@ export default function Popup({ isOpen, onClose }) {
         }));
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
 
         if (loading) return;
 
         setLoading(true);
+        setStatus("Sending...");
 
-        const message = `
-Hello Megha Systems,
+        try {
+            const webisteUrl =
+                window.location.hostname + window.location.pathname;
 
-Name: ${form.name}
+            const formData = {
+                platform: webisteUrl,
+                platformEmail: "contact@meghasystems.com",
+                supplierToken: "6a9fb2bdd936bdc2bb1d6df7",
+                name: form.name,
+                phone: form.phone,
+                email: form.email,
+                place: "N/A",
+                product: "N/A",
+                message: `Company: ${form.company || "N/A"}
+
+Message: ${form.message}`,
+            };
+
+            const { data } = await axios.post(
+                "https://brandbnalo.com/api/form/add",
+                formData
+            );
+
+            if (data?.success) {
+                setStatus("✅ Enquiry sent successfully!");
+                setLoading(false);
+
+                const whatsappText = `Hi, I am ${form.name}.
+
 Email: ${form.email}
 Phone: ${form.phone}
-Company: ${form.company}
-Message: ${form.message}
-        `;
+Company: ${form.company || "N/A"}
 
-        window.open(
-            `https://wa.me/919873735716?text=${encodeURIComponent(message)}`,
-            "_blank"
-        );
+Message: ${form.message}`;
 
-        setLoading(false);
+                const waUrl = `https://wa.me/919873735716?text=${encodeURIComponent(
+                    whatsappText
+                )}`;
+
+                setTimeout(() => {
+                    window.open(waUrl, "_blank");
+                }, 1000);
+
+                setForm({
+                    name: "",
+                    email: "",
+                    phone: "",
+                    company: "",
+                    message: "",
+                });
+
+                setTimeout(() => {
+                    onClose();
+                    setStatus("");
+                }, 3000);
+            } else {
+                setStatus("❌ Failed to send. Please try again.");
+                setLoading(false);
+            }
+        } catch (error) {
+            console.error("Enquiry submission error:", error);
+            setStatus("❌ Server error. Try again later.");
+            setLoading(false);
+        }
     };
 
     return (
@@ -317,6 +366,17 @@ Message: ${form.message}
 
                             <FaArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
                         </button>
+
+                        {status && (
+                            <p className={`text-center text-sm font-semibold ${status.includes("successfully")
+                                ? "text-green-600"
+                                : status.includes("Failed") || status.includes("error")
+                                    ? "text-red-500"
+                                    : "text-[var(--primary)]"
+                                }`}>
+                                {status}
+                            </p>
+                        )}
                     </form>
                 </div>
             </div>

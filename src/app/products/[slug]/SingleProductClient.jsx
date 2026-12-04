@@ -27,6 +27,7 @@ import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
+import Popup from "@/components/layouts/Popup";
 const formatPrice = (value) =>
     new Intl.NumberFormat("en-IN", {
         style: "currency",
@@ -41,7 +42,7 @@ export default function SingleProductClient({
 }) {
     const heroRef = useRef(null);
     const galleryRef = useRef(null);
-
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
     const [activeImage, setActiveImage] = useState(0);
     const [lightboxOpen, setLightboxOpen] = useState(false);
     const [showAllSpecs, setShowAllSpecs] = useState(false);
@@ -80,11 +81,11 @@ export default function SingleProductClient({
     );
 
     // Replace with your actual WhatsApp business number.
-    const WHATSAPP_NUMBER = "";
+    const WHATSAPP_NUMBER = "919873735713";
 
     const whatsappLink = WHATSAPP_NUMBER
         ? `https://wa.me/${WHATSAPP_NUMBER}?text=${enquiryMessage}`
-        : "/contact";
+        : "/contact-us";
 
     const nextImage = () =>
         setActiveImage((current) => (current + 1) % images.length);
@@ -350,8 +351,7 @@ export default function SingleProductClient({
 
                             {/* CTA BUTTONS */}
                             <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                                <Link
-                                    href={`/contact?product=${encodeURIComponent(product.name)}`}
+                                <button onClick={() => setIsPopupOpen(true)}
                                     className="group flex min-h-[56px] items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 text-sm font-semibold text-white transition hover:brightness-110"
                                 >
                                     Request a Quote
@@ -360,7 +360,7 @@ export default function SingleProductClient({
                                         size={19}
                                         className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
                                     />
-                                </Link>
+                                </button>
 
                                 <Link
                                     href={whatsappLink}
@@ -489,7 +489,7 @@ export default function SingleProductClient({
                 </section>
             )}
 
-            <section className="bg-[#f7f9f8] py-10 lg:py-14">
+            <section className="bg-[#f7f9f8] overflow-hidden py-10 lg:py-14">
                 <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
                     <div className="grid items-start gap-7 lg:grid-cols-2">
 
@@ -718,7 +718,7 @@ export default function SingleProductClient({
                     </div>
 
                     <Link
-                        href={`/contact?product=${encodeURIComponent(product.name)}`}
+                        href={`/contact-us?product=${encodeURIComponent(product.name)}`}
                         className="inline-flex shrink-0 items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-8 py-5 text-sm font-semibold text-white transition hover:brightness-110"
                     >
                         Discuss Your Project
@@ -842,6 +842,11 @@ export default function SingleProductClient({
                     )}
                 </div>
             )}
+
+            <Popup
+                isOpen={isPopupOpen}
+                onClose={() => setIsPopupOpen(false)}
+            />
         </main>
     );
 }
