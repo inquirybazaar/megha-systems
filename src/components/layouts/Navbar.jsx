@@ -166,7 +166,7 @@ export default function Navbar() {
                         >
                             <Image
                             unoptimized 
-                                src="/logo.webp"
+                                src="/logo2.png"
                                 alt="Megha Systems"
                                 width={210}
                                 height={68}
