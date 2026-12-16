@@ -111,6 +111,7 @@ function ProductCard({ product }) {
                 src={product.image}
                 alt={product.name}
                 fill
+                unoptimized 
                 sizes="(max-width: 640px) 240px, (max-width: 1024px) 300px, 360px"
                 className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
             />
