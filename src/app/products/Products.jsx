@@ -635,6 +635,7 @@ export default function AllProductsClient({ categories = [] }) {
                                         >
                                             {product.image ? (
                                                 <Image
+                                                unoptimized 
                                                     src={product.image}
                                                     alt={product.name}
                                                     fill

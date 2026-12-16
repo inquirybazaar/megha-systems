@@ -224,6 +224,7 @@ export default function SingleArticleClient({ blog }) {
                     <div className="mx-auto max-w-[1300px] px-5 py-10 sm:px-8 lg:px-12 lg:py-14">
                         <div className="relative aspect-[16/9] overflow-hidden rounded-[26px] bg-[#e9eeec]">
                             <Image
+                            unoptimized 
                                 src={blog.image}
                                 alt={blog.title}
                                 fill
@@ -399,6 +400,7 @@ export default function SingleArticleClient({ blog }) {
                                     >
                                         {item.image ? (
                                             <Image
+                                            unoptimized 
                                                 src={item.image}
                                                 alt={item.title}
                                                 fill

@@ -287,6 +287,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
             src="/products/Luron.webp"
             alt="Megha Systems premium commercial restroom solutions"
             fill
+            unoptimized 
             priority
             sizes="100vw"
             className="object-cover"

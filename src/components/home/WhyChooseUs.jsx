@@ -137,6 +137,7 @@ export default function WhyChooseUs() {
                             <div className="relative aspect-[1.4/1] overflow-hidden rounded-[110px_110px_110px_20px] bg-[var(--surface)] sm:rounded-[160px_160px_160px_30px]">
 
                                 <Image
+                                unoptimized 
                                     src="/products/Neo.webp"
                                     alt="Premium toilet cubicle installation by Megha Systems"
                                     fill

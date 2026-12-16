@@ -95,6 +95,7 @@ export default function CubicleHotspots() {
             {/* FULL WIDTH BACKGROUND IMAGE */}
             <div className="relative h-[480px] w-full sm:h-[650px] lg:h-[800px] xl:h-[900px]">
                 <Image
+                unoptimized 
                     src="/products/Neo.webp"
                     alt="Megha Systems toilet cubicle hardware details"
                     fill
@@ -180,6 +181,7 @@ export default function CubicleHotspots() {
                                     {/* HARDWARE IMAGE */}
                                     <div className="relative h-[135px] w-full bg-[#f4f6f5] sm:h-[165px]">
                                         <Image
+                                        unoptimized 
                                             src={item.image}
                                             alt={item.title}
                                             fill

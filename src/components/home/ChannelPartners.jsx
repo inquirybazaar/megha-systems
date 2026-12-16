@@ -398,6 +398,7 @@ export default function ChannelPartners() {
 
                                     <div className="relative h-[140px] w-full max-w-[250px] transition-transform duration-500">
                                         <Image
+                                        unoptimized 
                                             src={partner.logo}
                                             alt={`${partner.name} logo`}
                                             fill

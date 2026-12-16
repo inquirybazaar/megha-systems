@@ -258,6 +258,7 @@ export default function CertificatesSection() {
                         {/* IMAGE */}
                         <div className="relative h-[78vh] w-full">
                             <Image
+                            unoptimized 
                                 src={selectedCertificate.src}
                                 alt={selectedCertificate.alt}
                                 fill
@@ -319,6 +320,7 @@ function CertificateCard({ certificate, onClick }) {
                 {/* CERTIFICATE */}
                 <div className="relative h-full w-full overflow-hidden rounded-[8px] bg-white p-1">
                     <Image
+                    unoptimized 
                         src={certificate.src}
                         alt={certificate.alt}
                         fill

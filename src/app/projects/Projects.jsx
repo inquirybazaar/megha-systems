@@ -307,6 +307,7 @@ export default function ProjectsClient() {
                                         style={{ height: project.height }}
                                     >
                                         <Image
+                                        unoptimized 
                                             src={project.image}
                                             alt={project.title}
                                             fill
@@ -424,6 +425,7 @@ export default function ProjectsClient() {
                         onClick={(event) => event.stopPropagation()}
                     >
                         <Image
+                        unoptimized 
                             key={selectedProject.image}
                             src={selectedProject.image}
                             alt={selectedProject.title}

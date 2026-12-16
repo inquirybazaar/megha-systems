@@ -151,6 +151,7 @@ Message: ${form.message}`;
                         {/* LOGO */}
                         <div className="mb-5 inline-flex rounded-lg bg-white p-3">
                             <Image
+                            unoptimized 
                                 src="/logo.webp"
                                 alt="Megha Systems"
                                 width={180}

@@ -212,6 +212,7 @@ export default function ClientsOrbitSection() {
                                 <div className="flex flex-col items-center">
                                     <div className="relative aspect-square w-full max-w-[150px] overflow-hidden rounded-2xl border border-[var(--border-color)] bg-white p-3 shadow-[0_8px_25px_rgba(0,0,0,0.06)]">
                                         <Image
+                                        unoptimized 
                                             src={client.src}
                                             alt={client.name}
                                             fill
@@ -349,6 +350,7 @@ export default function ClientsOrbitSection() {
                                 >
                                     <div className="relative mx-auto aspect-square w-full max-w-[140px] overflow-hidden rounded-[18px] border border-[var(--border-color)] bg-white p-2 shadow-[0_12px_35px_rgba(0,0,0,0.07)] transition-all duration-500 hover:-translate-y-2 hover:border-[var(--secondary)] hover:shadow-[0_20px_45px_rgba(8,43,80,0.14)] sm:rounded-[24px] sm:p-3">
                                         <Image
+                                        unoptimized 
                                             src={client.src}
                                             alt={client.name}
                                             fill

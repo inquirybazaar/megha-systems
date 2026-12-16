@@ -108,6 +108,7 @@ function ProductCard({ product }) {
     return (
         <div className="group relative h-[200px] w-[200px] shrink-0 overflow-hidden rounded-2xl bg-[var(--surface)] sm:h-[200px] sm:w-[250px] lg:h-[200px] lg:w-[300px]">
             <Image
+            unoptimized 
                 src={product.image}
                 alt={product.name}
                 fill

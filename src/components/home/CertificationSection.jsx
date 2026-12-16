@@ -102,6 +102,7 @@ export default function CertificationSection() {
                                 {/* CERTIFICATE IMAGE */}
                                 <div className="absolute inset-0 bg-[#eae8e2]">
                                     <Image
+                                    unoptimized 
                                         src={certificate.image}
                                         alt={certificate.alt}
                                         fill

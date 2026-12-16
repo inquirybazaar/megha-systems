@@ -176,6 +176,7 @@ export default function ProductShowcase() {
                                 }`}
                         >
                             <Image
+                            unoptimized 
                                 src={product.image}
                                 alt=""
                                 fill
@@ -299,6 +300,7 @@ export default function ProductShowcase() {
                                             }`}
                                     >
                                         <Image
+                                        unoptimized 
                                             src={product.image}
                                             alt={product.name}
                                             fill

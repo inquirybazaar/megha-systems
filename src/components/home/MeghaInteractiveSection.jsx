@@ -89,6 +89,7 @@ function InteractiveWord({
                     >
                         {/* Product image clipped inside the letter */}
                         <image
+                        unoptimized 
                             href={IMAGES[startIndex + index]}
                             x={xStart}
                             y={0}

@@ -158,6 +158,7 @@ export default function About() {
             {/* Architectural Blueprint Background */}
             <div className="pointer-events-none absolute inset-0 -z-10">
                 <Image
+                unoptimized 
                     src="/about.png"
                     alt=""
                     fill
@@ -181,6 +182,7 @@ export default function About() {
                         {/* Main Image */}
                         <div className="about-image relative ml-4 h-[390px] overflow-hidden rounded-[100px_25px_100px_25px] border-[6px] border-white bg-gray-200 shadow-[0_25px_70px_rgba(0,0,0,0.14)] sm:ml-8 sm:h-[500px] sm:rounded-[170px_30px_140px_30px] lg:h-[570px]">
                             <Image
+                            unoptimized 
                                 src="/products/Black Maxi.webp"
                                 alt="Premium Megha Systems restroom cubicle partitions"
                                 fill
@@ -194,6 +196,7 @@ export default function About() {
                         {/* Secondary Image */}
                         <div className="about-image-small absolute bottom-0 left-0 h-[190px] w-[170px] overflow-hidden rounded-[60px_18px_60px_18px] border-[5px] border-white bg-gray-200 shadow-[0_18px_50px_rgba(0,0,0,0.18)] sm:h-[250px] sm:w-[240px] sm:rounded-[90px_20px_90px_20px]">
                             <Image
+                            unoptimized 
                                 src="/products/Cielo.webp"
                                 alt="Modern designer restroom partition system"
                                 fill

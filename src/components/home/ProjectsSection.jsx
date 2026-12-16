@@ -74,6 +74,7 @@ function ProjectTile({ project }) {
             className={`project-tile group relative min-h-0 min-w-0 overflow-hidden bg-[#d9e0dd] ${project.area}`}
         >
             <Image
+            unoptimized 
                 src={project.image}
                 alt={project.name}
                 fill

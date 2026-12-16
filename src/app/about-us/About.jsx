@@ -253,7 +253,7 @@ export default function About() {
                         fill
                         priority
                         sizes="100vw"
-                        
+                        unoptimized 
                         className="object-cover"
                     />
                 </div>
@@ -585,7 +585,7 @@ export default function About() {
                                             src={industry.image}
                                             alt={industry.title}
                                             fill
-                                            un
+                                            unoptimized 
                                             sizes="(max-width: 640px) 85vw, (max-width: 1024px) 55vw, 35vw"
                                             className="object-cover transition-transform duration-700 group-hover:scale-110"
                                         />

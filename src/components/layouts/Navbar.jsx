@@ -165,6 +165,7 @@ export default function Navbar() {
                             className="relative z-10 flex shrink-0 items-center"
                         >
                             <Image
+                            unoptimized 
                                 src="/logo.webp"
                                 alt="Megha Systems"
                                 width={210}

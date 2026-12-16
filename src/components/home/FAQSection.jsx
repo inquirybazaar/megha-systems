@@ -217,6 +217,7 @@ export default function FAQSection() {
                         {/* INNER IMAGE */}
                         <div className="relative z-10 h-[72%] w-[72%] overflow-hidden rounded-full border-[8px] border-white shadow-[0_20px_60px_rgba(0,0,0,0.13)]">
                             <Image
+                            unoptimized 
                                 src="/products/Maxi.webp"
                                 alt="Modern teal restroom cubicle installation"
                                 fill

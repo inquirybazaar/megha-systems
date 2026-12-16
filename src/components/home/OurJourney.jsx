@@ -400,6 +400,7 @@ export default function OurJourney() {
                 className="absolute inset-0"
               >
                 <Image
+                unoptimized 
                   key={activeJourney.image}
                   src={activeJourney.image}
                   alt={`${activeJourney.year} - ${activeJourney.title}`}

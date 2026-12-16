@@ -194,6 +194,7 @@ export default function SingleProductClient({
                                             }`}
                                     >
                                         <Image
+                                        unoptimized 
                                             src={image}
                                             alt={`${product.name} view ${index + 1}`}
                                             fill
@@ -208,6 +209,7 @@ export default function SingleProductClient({
                             <div className="order-1 sm:order-2">
                                 <div className="group relative aspect-[1.05/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#273139] sm:aspect-[1.1/1]">
                                     <Image
+                                    unoptimized 
                                         key={selectedImage}
                                         src={selectedImage}
                                         alt={product.name}
@@ -640,6 +642,7 @@ export default function SingleProductClient({
                                                     {/* IMAGE */}
                                                     <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#f1f3f2]">
                                                         <Image
+                                                        unoptimized 
                                                             src={image}
                                                             alt={`${product.name} Hardware ${index + 1}`}
                                                             fill
@@ -761,6 +764,7 @@ export default function SingleProductClient({
                                         <Image
                                             src={item.image}
                                             alt={item.name}
+                                            unoptimized 
                                             fill
                                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                                             className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -813,6 +817,7 @@ export default function SingleProductClient({
                         <Image
                             src={selectedImage}
                             alt={product.name}
+                            unoptimized 
                             fill
                             sizes="100vw"
                             className="object-contain"
