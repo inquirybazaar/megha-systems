@@ -1,7 +1,6 @@
-
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Award, BadgeCheck } from "lucide-react";
 
@@ -46,6 +45,18 @@ const CERTIFICATES = [
 
 export default function CertificationSection() {
     const [active, setActive] = useState(2);
+    const [isHovered, setIsHovered] = useState(false);
+
+    // AUTO SLIDE EVERY 2000MS
+    useEffect(() => {
+        if (isHovered) return;
+
+        const interval = setInterval(() => {
+            setActive((prev) => (prev + 1) % CERTIFICATES.length);
+        }, 2000);
+
+        return () => clearInterval(interval);
+    }, [isHovered]);
 
     return (
         <section className="relative overflow-hidden bg-[#f5f4f0] py-12 sm:py-15">
@@ -65,7 +76,10 @@ export default function CertificationSection() {
                         </div>
 
                         <h2 className="text-[clamp(2.8rem,5vw,4rem)] font-medium leading-[1] tracking-[-0.06em] text-[var(--primary)]">
-                            Our <span className="text-[var(--secondary)]">Certifications.</span>
+                            Our{" "}
+                            <span className="text-[var(--secondary)]">
+                                Certifications.
+                            </span>
                         </h2>
                     </div>
 
@@ -79,7 +93,8 @@ export default function CertificationSection() {
                 {/* ACCORDION GALLERY */}
                 <div
                     className="flex h-[250px] w-full gap-2 sm:h-[280px] sm:gap-3 lg:h-[400px] lg:gap-5"
-                    onMouseLeave={() => setActive(2)}
+                    onMouseEnter={() => setIsHovered(true)}
+                    onMouseLeave={() => setIsHovered(false)}
                 >
                     {CERTIFICATES.map((certificate, index) => {
                         const isActive = active === index;
@@ -102,22 +117,26 @@ export default function CertificationSection() {
                                 {/* CERTIFICATE IMAGE */}
                                 <div className="absolute inset-0 bg-[#eae8e2]">
                                     <Image
-                                    unoptimized 
+                                        unoptimized
                                         src={certificate.image}
                                         alt={certificate.alt}
                                         fill
                                         sizes="(max-width: 768px) 85vw, 70vw"
-                                        className={`object-contain p-4 transition-all duration-700 ${isActive
-                                            ? "scale-100 opacity-100"
-                                            : "scale-110 opacity-75"
-                                            }`}
+                                        className={`object-contain p-4 transition-all duration-700 ${
+                                            isActive
+                                                ? "scale-100 opacity-100"
+                                                : "scale-110 opacity-75"
+                                        }`}
                                     />
                                 </div>
 
                                 {/* ACTIVE CARD BOTTOM GRADIENT */}
                                 <div
-                                    className={`pointer-events-none absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#171c20]/85 via-[#171c20]/35 to-transparent transition-opacity duration-500 ${isActive ? "opacity-100" : "opacity-0"
-                                        }`}
+                                    className={`pointer-events-none absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#171c20]/85 via-[#171c20]/35 to-transparent transition-opacity duration-500 ${
+                                        isActive
+                                            ? "opacity-100"
+                                            : "opacity-0"
+                                    }`}
                                 />
 
                                 {/* BOTTOM CONTENT */}
@@ -134,10 +153,11 @@ export default function CertificationSection() {
 
                                     {/* ACTIVE CERTIFICATE TITLE */}
                                     <div
-                                        className={`min-w-0 flex-1 overflow-hidden pl-4 text-left transition-all duration-500 ${isActive
-                                            ? "translate-x-0 opacity-100"
-                                            : "translate-x-4 opacity-0"
-                                            }`}
+                                        className={`min-w-0 flex-1 overflow-hidden pl-4 text-left transition-all duration-500 ${
+                                            isActive
+                                                ? "translate-x-0 opacity-100"
+                                                : "translate-x-4 opacity-0"
+                                        }`}
                                     >
                                         <p className="whitespace-nowrap text-[10px] font-medium uppercase tracking-[0.18em] text-white/75">
                                             Megha Systems
@@ -150,8 +170,11 @@ export default function CertificationSection() {
 
                                     {/* ARROW */}
                                     <div
-                                        className={`hidden h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/50 text-white transition-opacity duration-500 sm:flex ${isActive ? "opacity-100" : "opacity-0"
-                                            }`}
+                                        className={`hidden h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/50 text-white transition-opacity duration-500 sm:flex ${
+                                            isActive
+                                                ? "opacity-100"
+                                                : "opacity-0"
+                                        }`}
                                     >
                                         <ArrowUpRight size={19} />
                                     </div>
@@ -159,10 +182,11 @@ export default function CertificationSection() {
 
                                 {/* CARD NUMBER */}
                                 <span
-                                    className={`absolute left-1/2 top-5 -translate-x-1/2 text-xs font-semibold tracking-widest transition-opacity duration-500 ${isActive
-                                        ? "opacity-0"
-                                        : "text-[#171c20]/60 opacity-100"
-                                        }`}
+                                    className={`absolute left-1/2 top-5 -translate-x-1/2 text-xs font-semibold tracking-widest transition-opacity duration-500 ${
+                                        isActive
+                                            ? "opacity-0"
+                                            : "text-[#171c20]/60 opacity-100"
+                                    }`}
                                 >
                                     {String(index + 1).padStart(2, "0")}
                                 </span>

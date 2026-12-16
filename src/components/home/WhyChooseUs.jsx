@@ -230,17 +230,17 @@ export default function WhyChooseUs() {
                             type="button"
                             onClick={() => setVideoOpen(false)}
                             aria-label="Close video"
-                            className="absolute -top-14 right-0 flex h-10 w-10 items-center justify-center rounded-full bg-white text-black"
+                            className="absolute -top-7 -right-8 flex h-10 w-10 items-center justify-center rounded-full bg-white text-black"
                         >
                             <X size={20} />
                         </button>
 
                         <video
-                            src="/videos/megha-intro.mp4"
+                            src="/video/Video-91175.mp4"
                             controls
                             autoPlay
                             playsInline
-                            className="aspect-video w-full rounded-xl bg-black"
+                            className="object-cover h-150 w-full rounded-xl bg-black"
                         />
                     </div>
                 </div>

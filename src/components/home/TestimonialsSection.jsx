@@ -140,10 +140,10 @@ function TestimonialRow({
             spaceBetween={16}
             centeredSlides
             autoplay={{
-                delay: reverse ? 3800 : 3200,
+                delay: reverse ? 2000 : 2000,
                 reverseDirection: reverse,
                 disableOnInteraction: false,
-                pauseOnMouseEnter: true,
+                pauseOnMouseEnter: false,
             }}
             breakpoints={{
                 640: {
