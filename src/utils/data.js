@@ -500,6 +500,18 @@ export const allProducts = [
                 hardwareImg: "/hardware/maxi-hardware.webp",
                 rightImg: "/right/maxi.webp",
 
+                    hardwareImges: [
+                        "/hardware/maxi-pro-2.webp",
+                        "/hardware/maxi-pro-5.webp",
+                        "/hardware/maxi-pro-1.webp",
+                        "/hardware/maxi-pro-4.webp",
+                        "/hardware/maxi-pro-3.webp",
+                    "/hardware/maxi-pro-7.webp",
+                    "/hardware/maxi-pro-6.webp",
+                 
+                 
+                ],
+
                 dimensions: [
                     {
                         name: "Width of the cubicle",
@@ -574,10 +586,24 @@ export const allProducts = [
                 shortDescription:
                     "The LURON Series combines luxury stainless steel construction with thoughtful functionality for modern commercial washrooms. Its concealed support system, precise panel alignment, and flexible door configuration create a clean, stable, and durable toilet cubicle system.",
 
-                hardwareImg: "/hardware/luron2.webp",
-                rightImg: "/right/luron2.jpeg",
+                hardwareImg: "/hardware/luron-hardware.webp",
+                rightImg: "/right/luron.webp",
 
                 imgSpecs: {},
+
+                
+                    hardwareImges: [
+                        "/hardware/duro-5.webp",
+                        "/hardware/duro-6.webp",
+                        "/hardware/duro-7.webp",
+                        "/hardware/cubic-doorz-8.webp",
+                        "/hardware/duro-2.webp",
+                        "/hardware/duro-3.webp",
+                        "/hardware/duro-1.webp",
+                      
+                 
+                 
+                ],
 
                 dimensions: [
                     {
@@ -656,8 +682,21 @@ export const allProducts = [
                 shortDescription:
                     "The CIELO Series brings a clean, floating aesthetic to modern washrooms with its innovative ceiling-hung design. With no floor contact, the system creates a seamless visual appearance while making floor cleaning easier, improving hygiene, and reducing maintenance.",
 
-                hardwareImg: "/hardware/celiohardware22.jpeg",
-                rightImg: "/right/ceilo.jpeg",
+                hardwareImg: "/hardware/celio-hardware.webp",
+                rightImg: "/right/celio.webp",
+
+                hardwareImges: [
+                        "/hardware/celio-1.webp",
+                        "/hardware/duro-8.webp",
+                        "/hardware/celio-3.webp",
+                        "/hardware/duro-6.webp",
+                        "/hardware/duro-5.webp",
+                        "/hardware/duro-7.webp",
+                   
+                      
+                 
+                 
+                ],
 
                 dimensions: [
                     { name: "Width", regular: "900", speciallyAbled: "-" },
