@@ -207,17 +207,21 @@ export default function SingleProductClient({
 
                             {/* MAIN IMAGE */}
                             <div className="order-1 sm:order-2">
-                                <div className="group relative aspect-[1.05/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#273139] sm:aspect-[1.1/1]">
-                                    <Image
-                                    unoptimized 
-                                        key={selectedImage}
-                                        src={selectedImage}
-                                        alt={product.name}
-                                        fill
-                                        priority={activeImage === 0}
-                                        sizes="(max-width: 1024px) 100vw, 55vw"
-                                        className="object-cover transition-transform duration-700 group-hover:scale-105"
-                                    />
+                                <div className="group relative aspect-[1.5/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#fff] sm:h-140 sm:w-full">
+                                   <Image
+    unoptimized
+    key={selectedImage}
+    src={selectedImage}
+    alt={product.name}
+    fill
+    priority={activeImage === 0}
+    sizes="(max-width: 1024px) 100vw, 55vw"
+    className={`transition-transform duration-700 group-hover:scale-101 ${
+        activeImage === images.length - 1
+            ? "object-contain"
+            : "object-cover"
+    }`}
+/>
 
                                     {/* DISCOUNT */}
                                     {discountPercent > 0 && (
@@ -640,15 +644,17 @@ export default function SingleProductClient({
                                             <SwiperSlide key={`${image}-${index}`}>
                                                 <div className="group">
                                                     {/* IMAGE */}
-                                                    <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#f1f3f2]">
+                                                    <div className="relative h-60 overflow-hidden rounded-2xl bg-[#f1f3f2]">
+                                                        <div className="flex justify-center items-center">
                                                         <Image
                                                         unoptimized 
                                                             src={image}
                                                             alt={`${product.name} Hardware ${index + 1}`}
-                                                            fill
-                                                            sizes="(max-width: 640px) 45vw, 25vw"
-                                                            className="object-contain transition-transform duration-500 group-hover:scale-110"
+                                                           height={50}
+                                                           width={50}
+                                                            className="object-contain mt-5 h-50 w-50 wtransition-transform duration-500 group-hover:scale-110"
                                                         />
+                                                        </div>
 
                                                         {/* IMAGE NUMBER */}
                                                         <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-[var(--primary)] shadow-sm">

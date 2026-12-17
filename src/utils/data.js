@@ -17,7 +17,7 @@ export const allProducts = [
                     "Black Maxi toilet cubicles combine premium PVD stainless steel hardware, modern design, durability, and corrosion resistance for high-traffic spaces.",
                 shortDescription:
                     "The BLACK MAXI Series brings a bold, sophisticated look to modern washrooms with premium PVD-coated stainless steel hardware and a refined matte black finish. Engineered for high-traffic environments, it combines luxury aesthetics with strength, corrosion resistance, and lasting performance.",
-                hardwareImg: "/hardware/blackmaxihardware22.jpeg",
+                hardwareImg: "/hardware/blackmaxihardware22.webp",
                 rightImg: "/right/backmaxi.jpeg",
 
                 hardwareImges: [
@@ -28,6 +28,7 @@ export const allProducts = [
                     "/hardware/blackmaxi-5.webp",
                     "/hardware/blackmaxi-6.webp",
                     "/hardware/blackmaxi-7.webp",
+                    "/hardware/blackmaxi-8.webp",
                 ],
 
                 dimensions: [
@@ -95,8 +96,19 @@ export const allProducts = [
                 shortDescription:
                     "The MAXI PRO Series is a practical and durable toilet cubicle partition designed for modern commercial washrooms. With a stable aluminium structure, precision-fitted panels, flexible door configuration, and reliable stainless steel hardware, MAXI PRO delivers privacy, comfort, and dependable everyday performance.",
 
-                hardwareImg: "/hardware/maxprohardwar22.jpeg",
+                hardwareImg: "/hardware/maxprohardwar22.webp",
                 rightImg: "/right/max-pro-2.webp",
+                 hardwareImges: [
+                    "/hardware/maxi-pro-1.webp",
+                    "/hardware/maxi-pro-2.webp",
+                    "/hardware/maxi-pro-3.webp",
+                    "/hardware/maxi-pro-4.webp",
+                    "/hardware/maxi-pro-5.webp",
+                    "/hardware/maxi-pro-6.webp",
+                    "/hardware/maxi-pro-7.webp",
+                    "/hardware/maxi-pro-8.webp",
+                  
+                ],
 
                 dimensions: [
                     {
@@ -163,9 +175,20 @@ export const allProducts = [
                     "Duro toilet cubicles feature Grade 316 stainless steel supports, secure panel connections, and practical floor clearance for demanding washrooms.",
                 shortDescription:
                     "The DURO Series is engineered for strength, stability, and long-term performance. With Grade 316 stainless steel supports, secure floor anchoring, and reinforced panel connections, DURO provides a robust restroom partition for demanding commercial washrooms.",
-                hardwareImg: "/hardware/duronew.webp",
+                hardwareImg: "/hardware/duro-hardware.webp",
 
-                rightImg: "/right/duro2.webp",
+                rightImg: "/right/duro22.webp",
+
+                hardwareImges: [
+                    "/hardware/duro-1.webp",
+                    "/hardware/duro-2.webp",
+                    "/hardware/duro-3.webp",
+                    "/hardware/duro-4.webp",
+                    "/hardware/duro-5.webp",
+                    "/hardware/duro-6.webp",
+                    "/hardware/duro-7.webp",
+                    "/hardware/duro-8.webp",
+                ],
 
 
                 dimensions: [
@@ -236,8 +259,20 @@ export const allProducts = [
                 shortDescription:
                     "The DURO PRO Series is engineered for strength, stability, and lasting performance in demanding washroom environments. Its stainless steel construction and reinforced panel support create a reliable toilet cubicle designed for everyday commercial use.",
 
-                hardwareImg: "/hardware/dur-pro-2.webp",
-                rightImg: "/right/duro-pro.jpeg",
+                hardwareImg: "/hardware/duro-hardware.webp",
+                rightImg: "/right/duro-pro.webp",
+
+
+                   hardwareImges: [
+                       "/hardware/duro-2.webp",
+                       "/hardware/duro-7.webp",
+                       "/hardware/duro-1.webp",
+                    "/hardware/duro-4.webp",
+                    "/hardware/duro-5.webp",
+                    "/hardware/duro-8.webp",
+                    "/hardware/duro-6.webp",
+                    "/hardware/duro-3.webp",
+                ],
 
                 dimensions: [
                     {
@@ -307,8 +342,20 @@ export const allProducts = [
                 shortDescription:
                     "The CUBI DOORZ Series is a slim, durable door system designed to provide privacy and functionality across modern office and commercial spaces. With 12 mm compact board doors, strong D-pole supports, and flexible hardware options, it delivers a clean appearance with reliable everyday performance.",
 
-                hardwareImg: "/hardware/cubidoorzs.png",
-                rightImg: "/right/cubi.jpeg",
+                hardwareImg: "/hardware/cubic-doorz-hardware.webp",
+                rightImg: "/right/cubic-doorz.webp",
+
+                hardwareImges: [
+                    "/hardware/cubic-doorz-1.webp",
+                    "/hardware/cubic-doorz-2.webp",
+                    "/hardware/cubic-doorz-3.webp",
+                    "/hardware/cubic-doorz-4.webp",
+                    "/hardware/cubic-doorz-5.webp",
+                    "/hardware/cubic-doorz-6.webp",
+                    "/hardware/cubic-doorz-7.webp",
+                    "/hardware/cubic-doorz-8.webp",
+                 
+                ],
 
                 dimensions: [
                     {
@@ -372,8 +419,20 @@ export const allProducts = [
                 shortDescription:
                     "The NEO Series is a modular toilet cubicle system designed for modern commercial and institutional washrooms. Combining durable compact laminate panels with aluminium supports, adjustable nylon legs, and practical hardware, NEO delivers a stable, stylish, and easy-to-install toilet cubicle for high-use spaces.",
 
-                hardwareImg: "/hardware/Neo.webp",
-                rightImg: "/right/neohardware2.jpeg",
+                hardwareImg: "/hardware/neo-hardware.webp",
+                rightImg: "/right/neo.webp",
+
+                    hardwareImges: [
+                    "/hardware/neo-1.webp",
+                    "/hardware/neo-2.webp",
+                    "/hardware/neo-3.webp",
+                    "/hardware/neo-4.webp",
+                    "/hardware/neo-5.webp",
+                    "/hardware/neo-6.webp",
+                    "/hardware/neo-7.webp",
+                    "/hardware/neo-8.webp",
+                 
+                ],
                 dimensions: [
                     {
                         name: "Height of the cubicle",
@@ -438,8 +497,8 @@ export const allProducts = [
                 shortDescription:
                     "The MAXI Series is a luxury toilet cubicle partition designed for commercial and high-traffic washrooms. Combining stainless steel hardware, anodized aluminium profiles, adjustable feet, and refined detailing, MAXI delivers exceptional stability, durability, and easy maintenance.",
 
-                hardwareImg: "/hardware/maxiiiii.webp",
-                rightImg: "/right/maxi2.jpeg",
+                hardwareImg: "/hardware/maxi-hardware.webp",
+                rightImg: "/right/maxi.webp",
 
                 dimensions: [
                     {
