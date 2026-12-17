@@ -5,11 +5,9 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
-    ArrowRight,
     ArrowUpRight,
     ClipboardCheck,
     Layers3,
-    Truck,
     Ruler,
     Factory,
     CheckCircle2,
@@ -17,7 +15,7 @@ import {
     MessageCircle, ChevronLeft, ChevronRight
 } from "lucide-react";
 import Link from "next/link";
-import { Swiper, SwiperSlide, useSwiper } from "swiper/react";
+import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
 import "swiper/css";
 
@@ -26,39 +24,38 @@ gsap.registerPlugin(ScrollTrigger);
 const STEPS = [
     {
         number: "01",
-        title: "Design & Planning",
-        description: "We understand your requirements and create the ideal restroom layout.",
+        title: "Site & Measurements",
+        description: "We assess the site and take precise measurements to ensure accurate planning and optimal space utilization.",
         icon: Ruler,
+        illustration: 0,
     },
     {
         number: "02",
         title: "Material Selection",
-        description: "Durable panels and hardware are selected to match your project.",
+        description: "Select suitable panels, finishes, colors and hardware according to your project requirements.",
         icon: Layers3,
+        illustration: 1,
     },
     {
         number: "03",
-        title: "Precision Manufacturing",
-        description: "Panels are cut, machined, and finished with precision.",
-        icon: Factory,
+        title: "Approval of Shop Drawings",
+        description: "Detailed shop drawings are prepared and shared for approval before manufacturing begins.",
+        icon: ClipboardCheck,
+        illustration: 3,
     },
     {
         number: "04",
-        title: "Quality Assurance",
-        description: "Every component is checked for strength, fit, and finish.",
-        icon: ClipboardCheck,
+        title: "Production",
+        description: "Cubicles are manufactured with precision, quality checked and prepared for delivery to the project site.",
+        icon: Factory,
+        illustration: 2,
     },
     {
         number: "05",
-        title: "Delivery & Installation",
-        description: "Our team delivers and installs your cubicle system.",
-        icon: Truck,
-    },
-    {
-        number: "06",
         title: "Ready to Use",
-        description: "A complete, modern restroom solution built to last.",
+        description: "The cubicles are professionally installed and inspected, ensuring a functional restroom ready for use.",
         icon: CheckCircle2,
+        illustration: 5,
     },
 ];
 
@@ -163,21 +160,6 @@ function Illustration({ step }) {
                     ))}
                     <circle cx="160" cy="132" r="29" fill="#a8733d" stroke="#ffffff" strokeWidth="4" />
                     <path d="M146 131L156 141L175 120" stroke="#ffffff" strokeWidth="5" />
-                </g>
-            )}
-
-            {/* 05: Moving delivery truck */}
-            {step === 4 && (
-                <g className="process-truck" {...common}>
-                    <rect x="29" y="76" width="110" height="64" rx="6" fill="#f7f5f1" />
-                    <path d="M139 101H166L186 119V140H139Z" fill={C.teal} />
-                    <path d="M151 106H164L176 118H151Z" fill="#dce9f1" />
-                    <path d="M29 140H186" />
-                    <circle cx="63" cy="142" r="14" fill={C.dark} />
-                    <circle cx="63" cy="142" r="6" fill="#f7f5f1" />
-                    <circle cx="159" cy="142" r="14" fill={C.dark} />
-                    <circle cx="159" cy="142" r="6" fill="#f7f5f1" />
-                    <path d="M48 95H116M48 105H105" stroke={C.teal} strokeWidth="4" />
                 </g>
             )}
 
@@ -303,14 +285,6 @@ export default function ManufacturingProcess() {
                 repeatDelay: 1.2,
             });
 
-            gsap.to(".process-truck", {
-                x: 14,
-                duration: 1.8,
-                repeat: -1,
-                yoyo: true,
-                ease: "sine.inOut",
-            });
-
             gsap.from(".process-cubicle", {
                 y: -45,
                 opacity: 0,
@@ -403,7 +377,7 @@ export default function ManufacturingProcess() {
                         onSwiper={(swiper) => {
                             swiperRef.current = swiper;
                         }}
-                        slidesPerView={1.2}
+                        slidesPerView={1}
                         spaceBetween={16}
                         speed={800}
                         loop={true}
@@ -428,14 +402,14 @@ export default function ManufacturingProcess() {
                         }}
                         className="!overflow-visible"
                     >
-                        {STEPS.map((step, index) => (
+                        {STEPS.map((step) => (
                             <SwiperSlide key={step.number} className="!h-auto">
                                 <div className="process-item group relative flex h-full flex-col items-center text-center">
 
                                     <div className="relative flex h-[220px] w-full max-w-[260px] items-center justify-center">
                                         <div className="absolute left-1/2 top-1/2 h-[180px] w-[180px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#315b7b]/[0.055] transition-transform duration-500 group-hover:scale-110" />
 
-                                        <Illustration step={index} />
+                                        <Illustration step={step.illustration} />
                                     </div>
 
                                     <span className="relative z-10 -mt-4 flex h-10 w-10 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white shadow-[0_8px_22px_rgba(8,43,80,0.18)]">
@@ -446,7 +420,7 @@ export default function ManufacturingProcess() {
                                         {step.title}
                                     </h3>
 
-                                    <p className="mt-2 max-w-[220px] text-[13px] text-[var(--text-secondary)]">
+                                    <p className="mt-2 max-w-[220px] text-[13px] leading-4! text-[var(--text-secondary)]">
                                         {step.description}
                                     </p>
                                 </div>

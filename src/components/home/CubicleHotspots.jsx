@@ -12,8 +12,8 @@ const CUBICLE_LAYERS = [
         number: 1,
         title: "SS Adjustable Leg",
         subtitle: "Adjustable stainless steel support leg",
-        image: "/img/1.jpg",
-        x: "54.5%",
+        image: "/img/1.webp",
+        x: "41.5%",
         y: "85%",
     },
     {
@@ -21,8 +21,8 @@ const CUBICLE_LAYERS = [
         number: 2,
         title: "Door Stopper",
         subtitle: "Floor-mounted door protection stopper",
-        image: "/img/2.jpg",
-        x: "57%",
+        image: "/img/2.webp",
+        x: "59%",
         y: "63%",
     },
     {
@@ -30,17 +30,17 @@ const CUBICLE_LAYERS = [
         number: 3,
         title: "Top Rail",
         subtitle: "Strong aluminum top support",
-        image: "/img/3.jpg",
+        image: "/img/3.webp",
         x: "50%",
-        y: "18%",
+        y: "20%",
     },
     {
         id: 3,
         number: 4,
         title: "U Channel",
         subtitle: "Silver-Ion Surface Shield",
-        image: "/img/4.jpg",
-        x: "94%",
+        image: "/img/4.webp",
+        x: "95%",
         y: "40%",
     },
     {
@@ -48,17 +48,17 @@ const CUBICLE_LAYERS = [
         number: 5,
         title: "Indicator Lock",
         subtitle: "Secure internal privacy locking mechanism",
-        image: "/img/5.jpg",
-        x: "80%",
-        y: "53%",
+        image: "/img/5.webp",
+        x: "83%",
+        y: "55%",
     },
     {
         id: 5,
         number: 6,
         title: "Door Knob",
         subtitle: "Durable stainless steel door knob",
-        image: "/img/6.jpg",
-        x: "19%",
+        image: "/img/6.webp",
+        x: "11%",
         y: "53%",
     },
 ];
@@ -96,12 +96,12 @@ export default function CubicleHotspots() {
             <div className="relative h-[480px] w-full sm:h-[650px] lg:h-[800px] xl:h-[900px]">
                 <Image
                 unoptimized 
-                    src="/products/Neo.webp"
+                    src="/newhotspot.webp"
                     alt="Megha Systems toilet cubicle hardware details"
                     fill
                     priority={false}
                     sizes="100vw"
-                    className="object-cover object-center"
+                    className="object-cover md:object-cover object-center"
                 />
 
                 {/* Subtle overlay */}
