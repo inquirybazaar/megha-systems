@@ -20,13 +20,13 @@ gsap.registerPlugin(ScrollTrigger);
 // All your client logos.
 // Only five are displayed at a time.
 const CLIENTS = [
-    { id: 1, src: "/clients/client5.webp", name: "McDonald's" },
-    { id: 2, src: "/clients/client6.png", name: "Delhi Metro" },
+    { id: 1, src: "/clients/client5.webp", name: "Delhi Metro" },
+    { id: 2, src: "/clients/client6.png", name: "Yamaha" },
     { id: 3, src: "/clients/client6.webp", name: "Mercedes" },
-    { id: 4, src: "/clients/client7.png", name: "Yamaha" },
+    { id: 4, src: "/clients/client7.png", name: "Park inn" },
     { id: 5, src: "/clients/Apple (2).webp", name: "Apple" },
     { id: 6, src: "/clients/kfc.webp", name: "KFC" },
-    { id: 7, src: "/clients/mag.webp", name: "MAC" },
+    { id: 7, src: "/clients/mag.webp", name: "McDonald's" },
     { id: 8, src: "/clients/maruti.webp", name: "Maruti Suzuki" },
 ];
 

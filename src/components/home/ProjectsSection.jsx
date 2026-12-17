@@ -1,12 +1,12 @@
 
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -68,10 +68,13 @@ const projects = [
     },
 ];
 
-function ProjectTile({ project }) {
+function ProjectTile({ project, onOpen }) {
     return (
-        <div
-            className={`project-tile group relative min-h-0 min-w-0 overflow-hidden bg-[#d9e0dd] ${project.area}`}
+        <button
+            type="button"
+            onClick={() => onOpen(project)}
+            aria-label={`View ${project.name}`}
+            className={`project-tile cursor-zoom-in text-left group relative min-h-0 min-w-0 overflow-hidden bg-[#d9e0dd] ${project.area}`}
         >
             <Image
             unoptimized 
@@ -100,12 +103,26 @@ function ProjectTile({ project }) {
                     {project.category}
                 </span>
             </div>
-        </div>
+        </button>
     );
 }
 
 export default function ProjectsSection() {
     const sectionRef = useRef(null);
+    const dialogRef = useRef(null);
+    const [selectedProject, setSelectedProject] = useState(null);
+
+    useEffect(() => {
+        const dialog = dialogRef.current;
+        if (!selectedProject || !dialog) return;
+        dialog.showModal();
+        const previousOverflow = document.body.style.overflow;
+        document.body.style.overflow = "hidden";
+        return () => {
+            dialog.close();
+            document.body.style.overflow = previousOverflow;
+        };
+    }, [selectedProject]);
 
     useEffect(() => {
         const section = sectionRef.current;
@@ -262,7 +279,7 @@ export default function ProjectsSection() {
                             <div className="accent-block accent-3" />
 
                             {projects.map((project) => (
-                                <ProjectTile key={project.area} project={project} />
+                                <ProjectTile key={project.area} project={project} onOpen={setSelectedProject} />
                             ))}
                         </div>
                     </div>
@@ -274,6 +291,47 @@ export default function ProjectsSection() {
                     </div>
                 </div>
             </div>
+
+            <dialog
+                ref={dialogRef}
+                aria-label={selectedProject?.name || "Project image preview"}
+                onCancel={(event) => {
+                    event.preventDefault();
+                    setSelectedProject(null);
+                }}
+                onClick={(event) => {
+                    if (event.target === event.currentTarget) setSelectedProject(null);
+                }}
+                className="fixed inset-0 m-auto max-h-[95dvh] w-[95vw] max-w-6xl overflow-visible border-0 bg-transparent p-0 text-white backdrop:bg-black/50 backdrop:backdrop-blur-sm"
+            >
+                {selectedProject && (
+                    <div className="relative rounded-xl bg-[#111] p-3 sm:p-5">
+                        <button
+                            type="button"
+                            autoFocus
+                            onClick={() => setSelectedProject(null)}
+                            aria-label="Close image preview"
+                            className="absolute right-3 top-3 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-black/70 text-white hover:bg-black"
+                        >
+                            <X size={24} />
+                        </button>
+                        <div className="relative h-[65dvh] w-full sm:h-[75dvh]">
+                            <Image
+                                src={selectedProject.image}
+                                alt={selectedProject.name}
+                                fill
+                                unoptimized
+                                sizes="95vw"
+                                className="object-contain"
+                            />
+                        </div>
+                        <div className="pt-3 text-center">
+                            <h3 className="text-base font-semibold">{selectedProject.name}</h3>
+                            <p className="text-xs text-white/60">{selectedProject.category}</p>
+                        </div>
+                    </div>
+                )}
+            </dialog>
 
             <style jsx global>{`
         .projects-collage {
