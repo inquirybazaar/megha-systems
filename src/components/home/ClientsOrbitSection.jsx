@@ -28,6 +28,10 @@ const CLIENTS = [
     { id: 6, src: "/clients/kfc.webp", name: "KFC" },
     { id: 7, src: "/clients/mag.webp", name: "McDonald's" },
     { id: 8, src: "/clients/maruti.webp", name: "Maruti Suzuki" },
+    { id: 8, src: "/clients/oppo.webp", name: "Oppo" },
+    { id: 8, src: "/clients/foxconn.webp", name: "Foxconn" },
+    { id: 8, src: "/clients/Pacific-Malls.webp", name: "Pacific Malls" },
+    { id: 8, src: "/clients/Honda.webp", name: "Honda" },
 ];
 
 // Positions across the upper half-circle.
