@@ -21,17 +21,17 @@ gsap.registerPlugin(ScrollTrigger);
 // Only five are displayed at a time.
 const CLIENTS = [
     { id: 1, src: "/clients/client5.webp", name: "Delhi Metro" },
+    { id: 8, src: "/clients/Pacific-Malls.webp", name: "Pacific Malls" },
     { id: 2, src: "/clients/client6.png", name: "Yamaha" },
+    { id: 8, src: "/clients/Honda.webp", name: "Honda" },
     { id: 3, src: "/clients/client6.webp", name: "Mercedes" },
+    { id: 8, src: "/clients/oppo.webp", name: "Oppo" },
     { id: 4, src: "/clients/client7.png", name: "Park inn" },
+    { id: 8, src: "/clients/foxconn.webp", name: "Foxconn" },
     { id: 5, src: "/clients/Apple (2).webp", name: "Apple" },
     { id: 6, src: "/clients/kfc.webp", name: "KFC" },
     { id: 7, src: "/clients/mag.webp", name: "McDonald's" },
     { id: 8, src: "/clients/maruti.webp", name: "Maruti Suzuki" },
-    { id: 8, src: "/clients/oppo.webp", name: "Oppo" },
-    { id: 8, src: "/clients/foxconn.webp", name: "Foxconn" },
-    { id: 8, src: "/clients/Pacific-Malls.webp", name: "Pacific Malls" },
-    { id: 8, src: "/clients/Honda.webp", name: "Honda" },
 ];
 
 // Positions across the upper half-circle.
