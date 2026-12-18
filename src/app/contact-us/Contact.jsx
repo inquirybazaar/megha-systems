@@ -274,7 +274,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
 
 
   const inputClass =
-    "w-full rounded-xl border border-[var(--border-color)] bg-[#f8faf9] px-4 py-4 text-sm text-[var(--primary)] outline-none transition-all placeholder:text-gray-400 focus:border-[var(--secondary)] focus:bg-white focus:ring-2 focus:ring-[var(--secondary)]/10";
+    "w-full rounded-xl border border-[var(--border-color)] bg-[#f8faf9] px-4 py-2 md:py-4 text-sm text-[var(--primary)] outline-none transition-all placeholder:text-gray-400 focus:border-[var(--secondary)] focus:bg-white focus:ring-2 focus:ring-[var(--secondary)]/10";
 
   return (
     <main ref={rootRef}
@@ -378,11 +378,11 @@ Message: ${form.message || "I would like to know more about your products."}`;
         </div>
       </section>
 
-      <section className="bg-[#f7f9f8] py-12 lg:py-15">
+      <section className="bg-[#f7f9f8] py-6 lg:py-15">
         <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
-          <div className="contact-reveal mb-12 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+          <div className="contact-reveal mb-5 md:mb-12 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
             <div>
-              <div className="mb-4 flex items-center gap-3">
+              <div className="mb-2 md:mb-4 flex items-center gap-3">
                 <span className="h-px w-10 bg-[var(--secondary)]" />
                 <span className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--secondary)]">
                   Connect With Us
@@ -397,7 +397,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
               </h2>
             </div>
 
-            <p className="max-w-[420px] text-sm leading-7 text-[var(--text-secondary)]">
+            <p className="max-w-[420px] text-sm md:leading-7 text-[var(--text-secondary)]">
               Whether you're planning a new installation or upgrading
               an existing space, our team is ready to assist.
             </p>
@@ -407,9 +407,9 @@ Message: ${form.message || "I would like to know more about your products."}`;
             {/* EMAIL */}
             <a
               href="mailto:contact@meghasystems.com"
-              className="contact-reveal group rounded-[26px] border border-[var(--border-color)] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]/40 hover:shadow-xl sm:p-8"
+              className="contact-reveal group rounded-[26px] border border-[var(--border-color)] bg-white p-5 md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]/40 hover:shadow-xl sm:p-8"
             >
-              <div className="mb-8 flex items-start justify-between">
+              <div className="mb-4 md:mb-8 flex items-start justify-between">
                 <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
                   <Mail size={26} />
                 </div>
@@ -423,7 +423,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                 Email Us
               </p>
 
-              <h3 className="mt-3 break-all text-lg font-semibold sm:text-xl">
+              <h3 className="mt-1 md:mt-3 break-all text-lg font-semibold sm:text-xl">
                 contact@meghasystems.com
               </h3>
 
@@ -433,8 +433,8 @@ Message: ${form.message || "I would like to know more about your products."}`;
             </a>
 
             {/* PHONE */}
-            <div className="contact-reveal rounded-[26px] border border-[var(--border-color)] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]/40 hover:shadow-xl sm:p-8">
-              <div className="mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
+            <div className="contact-reveal rounded-[26px] border border-[var(--border-color)] bg-white p-5 md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]/40 hover:shadow-xl sm:p-8">
+              <div className="mb-4 md:*:mb-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
                 <Phone size={26} />
               </div>
 
@@ -467,7 +467,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
               href="https://wa.me/919873735716"
               target="_blank"
               rel="noopener noreferrer"
-              className="contact-reveal group rounded-[26px] bg-[var(--primary)] p-7 text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
+              className="contact-reveal group rounded-[26px] bg-[var(--primary)] p-5 md:p-7 text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8"
             >
               <div className="mb-8 flex items-start justify-between">
                 <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-[var(--secondary)]">
@@ -483,7 +483,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                 WhatsApp Us
               </p>
 
-              <h3 className="mt-3 text-xl font-semibold">
+              <h3 className="mt-1 md:mt-3 text-xl font-semibold">
                 Chat With Our Team
               </h3>
 
@@ -496,10 +496,10 @@ Message: ${form.message || "I would like to know more about your products."}`;
         </div>
       </section>
 
-      <section className="bg-white py-12 lg:py-15">
+      <section className="bg-white py-7 lg:py-15">
         <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
-          <div className="contact-reveal mb-12">
-            <div className="mb-4 flex items-center gap-3">
+          <div className="contact-reveal mb-6 md:mb-12">
+            <div className="mb-2 md:mb-4 flex items-center gap-3">
               <span className="h-px w-10 bg-[var(--secondary)]" />
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--secondary)]">
                 Our Presence
@@ -510,7 +510,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
               Our <span className="text-[var(--secondary)]">Locations.</span>
             </h2>
 
-            <p className="mt-5 max-w-[650px] text-sm leading-7 text-[var(--text-secondary)]">
+            <p className="mt-5 max-w-[650px] text-sm md:leading-7 text-[var(--text-secondary)]">
               Find Megha Systems across multiple cities in India.
               Select any location to explore it on the map below.
             </p>
@@ -534,12 +534,12 @@ Message: ${form.message || "I would like to know more about your products."}`;
                         block: "center",
                       });
                   }}
-                  className={`contact-reveal group relative flex min-h-[245px] flex-col rounded-[24px] border p-7 text-left transition-all duration-300 sm:p-8 ${isSelected
+                  className={`contact-reveal group relative flex md:min-h-[245px] flex-col rounded-[24px] border p-5 md:p-7 text-left transition-all duration-300 sm:p-8 ${isSelected
                     ? "border-[var(--secondary)] bg-[var(--primary)] text-white shadow-xl"
                     : "border-[var(--border-color)] bg-[#f8faf9] hover:-translate-y-1 hover:border-[var(--secondary)]/40"
                     } ${!location.active ? "cursor-default" : ""}`}
                 >
-                  <div className="mb-7 flex items-center justify-between">
+                  <div className="mb-5 md:mb-7 flex items-center justify-between">
                     <div
                       className={`flex h-12 w-12 items-center justify-center rounded-xl ${isSelected
                         ? "bg-white/10 text-[var(--secondary)]"
@@ -570,7 +570,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                   </h3>
 
                   <p
-                    className={`mt-3 text-sm leading-7 ${isSelected
+                    className={`mt-3 text-sm md:leading-7 ${isSelected
                       ? "text-white/65"
                       : "text-[var(--text-secondary)]"
                       }`}
@@ -596,11 +596,11 @@ Message: ${form.message || "I would like to know more about your products."}`;
         </div>
       </section>
 
-      <section className="bg-[#f7f9f8] py-12 lg:py-15">
-        <div className="mx-auto grid max-w-[1500px] gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-12">
+      <section className="bg-[#f7f9f8] py-6 lg:py-15">
+        <div className="mx-auto grid max-w-[1500px] gap-6 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] md:gap-20 lg:px-12">
           {/* LEFT CONTENT */}
           <div className="contact-reveal">
-            <div className="mb-5 flex items-center gap-3">
+            <div className="mb-3 md:mb-5 flex items-center gap-3">
               <span className="h-px w-10 bg-[var(--secondary)]" />
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--secondary)]">
                 Send an Enquiry
@@ -614,13 +614,13 @@ Message: ${form.message || "I would like to know more about your products."}`;
               </span>
             </h2>
 
-            <p className="mt-6 max-w-[480px] text-sm leading-8 text-[var(--text-secondary)] sm:text-base">
+            <p className="mt-3 md:mt-6 max-w-[480px] text-sm md:leading-8 text-[var(--text-secondary)] sm:text-base">
               Share your requirements and our team will help
               you find the ideal cubicle system for your
               commercial or institutional space.
             </p>
 
-            <div className="mt-10 space-y-6">
+            <div className="mt-7 md:mt-10 space-y-5 md:space-y-6">
               {[
                 {
                   icon: ShieldCheck,
@@ -653,7 +653,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                       <h3 className="text-sm font-semibold">
                         {item.title}
                       </h3>
-                      <p className="mt-1 text-sm leading-6 text-[var(--text-secondary)]">
+                      <p className="mt-1 text-sm md:leading-6 text-[var(--text-secondary)]">
                         {item.description}
                       </p>
                     </div>
@@ -663,7 +663,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
             </div>
 
             {/* SOCIAL LINKS */}
-            <div className="mt-12 border-t border-[var(--border-color)] pt-8">
+            <div className="mt-7 md:mt-12 border-t border-[var(--border-color)] pt-4 md:pt-8">
               <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em]">
                 Follow Megha Systems
               </p>
@@ -691,9 +691,9 @@ Message: ${form.message || "I would like to know more about your products."}`;
           </div>
 
           {/* FORM CARD */}
-          <div className="contact-reveal rounded-[28px] border border-[var(--border-color)] bg-white p-6 shadow-[0_15px_70px_rgba(0,0,0,0.035)] sm:p-9 lg:p-11">
-            <div className="mb-9">
-              <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
+          <div className="contact-reveal rounded-[28px] border border-[var(--border-color)] bg-white p-5 md:p-6 shadow-[0_15px_70px_rgba(0,0,0,0.035)] sm:p-9 lg:p-11">
+            <div className="mb-6 md:mb-9">
+              <div className="mb-2 md:mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
                 <Send size={25} />
               </div>
 
@@ -701,14 +701,14 @@ Message: ${form.message || "I would like to know more about your products."}`;
                 Send Us a Message
               </h3>
 
-              <p className="mt-3 text-sm leading-7 text-[var(--text-secondary)]">
+              <p className="mt-3 text-sm md:leading-7 text-[var(--text-secondary)]">
                 Fill out the form below to prepare an enquiry email
                 for our team.
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-5">
-              <div className="grid gap-5 sm:grid-cols-2">
+            <form onSubmit={handleSubmit} className="space-y-4 md:space-y-5">
+              <div className="grid gap-3 md:gap-5 sm:grid-cols-2">
                 <div>
                   <label
                     htmlFor="contact-name"
@@ -816,7 +816,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                   name="message"
                   value={form.message}
                   onChange={handleChange}
-                  rows={6}
+                  rows={4}
                   required
                   placeholder="Tell us about your project requirements..."
                   className={`${inputClass} resize-y`}
@@ -826,7 +826,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
               <button
                 type="submit"
                 disabled={loading}
-                className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-7 py-4 text-sm font-semibold text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
+                className="group flex w-full items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-7 py-2.5 md:py-4 text-sm font-semibold text-white transition-all hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {loading ? "Sending Enquiry..." : "Submit Enquiry"}
 
@@ -850,7 +850,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
                 </p>
               )}
 
-              <p className="text-center text-xs leading-6 text-[var(--text-secondary)]">
+              <p className="text-center text-xs md:leading-6 text-[var(--text-secondary)]">
                 This form opens your email application with the
                 enquiry details. It does not submit data to a server.
               </p>
@@ -861,7 +861,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
 
       <section
         id="contact-map"
-        className="scroll-mt-24 bg-white py-12 lg:py-15"
+        className="scroll-mt-24 bg-white py-6 lg:py-15"
       >
         <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
           <div className="contact-reveal mb-5 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">

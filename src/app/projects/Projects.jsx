@@ -231,7 +231,7 @@ export default function ProjectsClient() {
             <section
                 ref={galleryRef}
                 id="projects-gallery"
-                className="scroll-mt-24 bg-[#f7f9f8] py-12 lg:py-15"
+                className="scroll-mt-24 bg-[#f7f9f8] py-6 md:py-15"
             >
                 <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
 
@@ -245,7 +245,7 @@ export default function ProjectsClient() {
                                 </span>
                             </div>
 
-                            <h2 className="text-[clamp(2.5rem,5vw,4.5rem)] font-semibold tracking-[-0.025em]">
+                            <h2 className="text-[clamp(2.3rem,5vw,4.5rem)] font-semibold tracking-[-0.025em]">
                                 Spaces We've{" "}
                                 <span className="text-[var(--secondary)]">
                                     Transformed.
@@ -260,7 +260,7 @@ export default function ProjectsClient() {
                     </div>
 
                     {/* CATEGORY FILTERS */}
-                    <div className="mb-8 flex flex-wrap items-center justify-between gap-5">
+                    <div className="mb-4 md:mb-8 flex flex-wrap items-center justify-between gap-5">
                         <div className="flex flex-wrap gap-2">
                             {categories.map((category) => (
                                 <button
