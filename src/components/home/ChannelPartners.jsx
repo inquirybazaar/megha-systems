@@ -283,7 +283,7 @@ export default function ChannelPartners() {
             ref={sectionRef}
             id="channel-partners"
             aria-labelledby="channel-partners-title"
-            className="relative overflow-hidden bg-[#f8faf9] py-10 sm:py-12 border border-[var(--secondary)]/40"
+            className="relative overflow-hidden bg-[#f8faf9] py-7 sm:py-12 border border-[var(--secondary)]/40"
         >
             {/* Background decoration */}
             <div
@@ -304,7 +304,7 @@ export default function ChannelPartners() {
                 }}
             />
 
-            <div className="relative mx-auto grid max-w-[1600px] items-center gap-12 pl-5 pr-0 sm:pl-8 lg:grid-cols-[0.60fr_2fr] lg:gap-12 lg:pl-12">
+            <div className="relative mx-auto grid max-w-[1600px] items-center gap-8 pl-5 pr-0 sm:pl-8 lg:grid-cols-[0.60fr_2fr] lg:gap-12 lg:pl-12">
                 {/* LEFT CONTENT */}
                 <div className="relative z-10 flex max-w-[350px] items-center pr-5 sm:pr-8 lg:pr-0">
 
@@ -317,7 +317,7 @@ export default function ChannelPartners() {
                     </div> */}
 
                     <div className="relative z-10 w-full">
-                        <div className="partner-label mb-6 flex items-center gap-3">
+                        <div className="partner-label mb-3 md:mb-6 flex items-center gap-3">
                             <span className="h-px w-10 bg-[var(--secondary)]" />
 
                             <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[var(--secondary)]">

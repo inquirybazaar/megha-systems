@@ -59,7 +59,7 @@ export default function CertificationSection() {
     }, [isHovered]);
 
     return (
-        <section className="relative overflow-hidden bg-[#f5f4f0] py-12 sm:py-15">
+        <section className="relative overflow-hidden bg-[#f5f4f0] py-6 sm:py-15">
             <div className="mx-auto max-w-[1600px] px-3 sm:px-8 lg:px-14">
 
                 {/* SECTION HEADING */}

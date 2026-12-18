@@ -46,11 +46,11 @@ const SOCIAL_LINKS = [
 function FooterLinkColumn({ title, links }) {
     return (
         <div>
-            <h3 className="mb-7 text-[17px] font-semibold tracking-[-0.025em] text-[var(--secondary)]">
+            <h3 className="mb-3 md:mb-7 text-[17px] font-semibold tracking-[-0.025em] text-[var(--secondary)]">
                 {title}
             </h3>
 
-            <ul className="space-y-4">
+            <ul className="space-y-1 md:space-y-4">
                 {links.map((link) => (
                     <li key={link.label}>
                         <Link
@@ -146,14 +146,14 @@ export default function Footer() {
             </div>
 
             {/* MAIN FOOTER */}
-            <div className="relative z-10 mx-auto max-w-[1800px] px-5 pb-14 pt-20 sm:px-8 sm:pt-40 lg:px-14 lg:pb-15 lg:pt-48">
-                <div className="grid items-start gap-12 lg:grid-cols-[1.25fr_0.72fr_0.78fr_1.05fr] lg:gap-9 xl:gap-14">
+            <div className="relative z-10 mx-auto max-w-[1800px] px-5 pb-10 pt-10 sm:px-8 sm:pt-40 md:px-14 md:pb-15 md:pt-48">
+                <div className="grid items-start gap-7 lg:grid-cols-[1.25fr_0.72fr_0.78fr_1.05fr] lg:gap-9 xl:gap-14">
 
                     {/* BRAND COLUMN */}
                     <div className="footer-reveal lg:border-r lg:border-white/20 lg:pr-10">
                         {/* LOGO */}
-                        <Link href="/" className="inline-flex items-center gap-4">
-                            <img src="/logo.webp" alt="logo" className="w-fit h-20" />
+                        <Link href="/" className="inline-flex rounded-2xl bg-white py-1 items-center gap-4">
+                            <img src="/logo2.png" alt="logo" className="w-fit h-20" />
                         </Link>
 
                         {/* GOLD LINE */}
@@ -171,14 +171,14 @@ export default function Footer() {
                             </span>
                         </h2>
 
-                        <p className="mt-6 max-w-[330px] text-[14px] leading-7 text-white/60">
+                        <p className="mt-3 md:mt-6 max-w-[330px] text-[14px] md:leading-7 text-white/60">
                             Designing durable, hygienic, and aesthetic restroom
                             spaces for modern commercial and institutional
                             environments.
                         </p>
 
                         {/* SOCIAL ICONS */}
-                        <div className="mt-8 flex items-center gap-3">
+                        <div className="mt-4 md:mt-8 flex items-center gap-3">
                             {SOCIAL_LINKS.map(({ icon: Icon, label, href }) => (
                                 <a
                                     key={label}
@@ -212,7 +212,7 @@ export default function Footer() {
 
                     {/* CONTACT COLUMN */}
                     <div className="footer-reveal">
-                        <h3 className="mb-7 text-[17px] font-semibold tracking-[-0.025em] text-[var(--secondary)]">
+                        <h3 className="mb-4 md:mb-7 text-[17px] font-semibold tracking-[-0.025em] text-[var(--secondary)]">
                             Get in Touch
                         </h3>
 

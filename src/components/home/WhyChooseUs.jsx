@@ -99,11 +99,11 @@ export default function WhyChooseUs() {
     return (
         <section
             ref={sectionRef}
-            className="relative overflow-hidden bg-[var(--background)] py-12 lg:py-16 border border-[var(--secondary)]/40"
+            className="relative overflow-hidden bg-[var(--background)] py-7 lg:py-16 border border-[var(--secondary)]/40"
         >
             <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
 
-                <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+                <div className="grid items-center gap-5 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
                     {/* LEFT SIDE */}
                     <div className="relative">
                         <div className="mb-2 flex items-center justify-start gap-3">
@@ -122,7 +122,7 @@ export default function WhyChooseUs() {
                             Choose <span className="text-[var(--secondary)]">Us.</span>
                         </h2>
 
-                        <p className="why-reveal mt-6 max-w-[520px] text-sm leading-7 text-[var(--text-primary)] sm:text-base">
+                        <p className="why-reveal mt-3 md:mt-6 max-w-[520px] text-sm md:leading-7 text-[var(--text-primary)] sm:text-base">
                             At Megha Systems, we combine innovative designs,
                             high-quality materials, and years of expertise to
                             deliver dependable restroom cubicle solutions.
@@ -182,10 +182,10 @@ export default function WhyChooseUs() {
                             return (
                                 <div
                                     key={feature.number}
-                                    className="why-feature group relative flex min-h-[250px] flex-col items-center overflow-hidden rounded-[20px] bg-[var(--surface)] px-4 pb-7 pt-0 text-center transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(0,0,0,0.06)] sm:min-h-[300px] sm:px-7"
+                                    className="why-feature group relative flex min-h-[230px] flex-col items-center overflow-hidden rounded-[20px] bg-[var(--surface)] px-4 pb-7 pt-0 text-center transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_45px_rgba(0,0,0,0.06)] sm:min-h-[300px] sm:px-7"
                                 >
                                     {/* Decorative semicircle */}
-                                    <div className="relative mb-5 flex h-28 w-full justify-center overflow-hidden sm:h-36">
+                                    <div className="relative mb-3 md:mb-5 flex h-28 w-full justify-center overflow-hidden sm:h-36">
 
                                         <div className="absolute -top-16 h-36 w-44 rounded-full bg-[var(--secondary)]/10 transition-colors duration-500 group-hover:bg-[var(--secondary)]/15 sm:h-44 sm:w-52" />
 
@@ -194,7 +194,7 @@ export default function WhyChooseUs() {
                                         </div>
                                     </div>
 
-                                    <span className="mb-2 text-[10px] font-semibold tracking-[0.2em] text-[var(--accent)]">
+                                    <span className="mb-1 md:mb-2 text-[10px] font-semibold tracking-[0.2em] text-[var(--accent)]">
                                         {feature.number}
                                     </span>
 
@@ -202,7 +202,7 @@ export default function WhyChooseUs() {
                                         {feature.title}
                                     </h3>
 
-                                    <p className="max-w-[230px] text-xs leading-6 text-[var(--text-primary)] sm:text-sm">
+                                    <p className="max-w-[230px] text-xs md:leading-6 text-[var(--text-primary)] sm:text-sm">
                                         {feature.description}
                                     </p>
 

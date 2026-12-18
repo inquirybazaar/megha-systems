@@ -166,7 +166,7 @@ export default function ClientsOrbitSection() {
     return (
         <section
             ref={sectionRef}
-            className="relative isolate overflow-hidden border-t border-[var(--border-color)] bg-[var(--background)] py-10 text-[var(--text-primary)]"
+            className="relative isolate overflow-hidden border-t border-[var(--border-color)] bg-[var(--background)] py-6 md:py-10 text-[var(--text-primary)]"
         >
             {/* Background glow */}
             <div className="pointer-events-none absolute left-1/2 top-[45%] h-[400px] w-[650px] -translate-x-1/2 rounded-full bg-[#315b7b]/[0.045] blur-[110px]" />
@@ -191,7 +191,7 @@ export default function ClientsOrbitSection() {
                         </span>
                     </h2>
 
-                    <p className="mx-auto mt-4 text-sm leading-7 text-[var(--text-secondary)] sm:text-base">
+                    <p className="mx-auto mt-4 text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
                         Trusted partnerships built through quality, precision,
                         and dependable restroom cubicle solutions.
                     </p>
@@ -395,9 +395,9 @@ export default function ClientsOrbitSection() {
                 </div>
 
                 {/* BOTTOM NAVIGATION AND CTA */}
-                <div className="relative z-30 mx-auto mt-5 flex max-w-[1120px] flex-col items-center justify-between gap-6 border-t border-[var(--border-color)] pt-5 sm:mt-0 sm:flex-row">
+                <div className="relative z-30 mx-auto mt-5 flex max-w-[1120px] flex-col items-center justify-between gap-3 md:gap-6 border-t border-[var(--border-color)] pt-5 sm:mt-0 sm:flex-row">
                     {/* Client controls */}
-                    <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-2 md:gap-4">
                         <button
                             type="button"
                             onClick={previous}

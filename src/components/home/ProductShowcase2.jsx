@@ -134,8 +134,8 @@ const columns = [
 
 // Mobile staircase configuration (padding in pixels)
 const mobileColumns = [
-  { offset: 70, heights: [170, 190, 180] },
-  { offset: 35, heights: [170, 190, 180] },
+  { offset: 55, heights: [170, 190, 180] },
+  { offset: 25, heights: [170, 190, 180] },
   { offset: 0, heights: [170, 190, 180] },
 ];
 
@@ -232,7 +232,7 @@ export default function ProductShowcase2() {
 
         {/* ================= HEADING ================= */}
 
-        <div className="relative z-20 px-6 pb-2 pt-12 sm:px-10 md:absolute md:left-[7%] md:top-[7%] md:max-w-[48%] md:p-0">
+        <div className="relative z-20 px-6 pb-2 pt-8 md:pt-12 sm:px-10 md:absolute md:left-[7%] md:top-[7%] md:max-w-[48%] md:p-0">
 
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -257,7 +257,7 @@ export default function ProductShowcase2() {
             </h2>
 
             {/* Description */}
-            <p className="mt-4 max-w-[390px] text-sm leading-6 text-white/60 lg:text-base">
+            <p className="mt-4 max-w-[390px] text-sm md:leading-6 text-white/60 lg:text-base">
               Discover premium toilet cubicles and partition
               systems designed for modern spaces, exceptional
               durability and timeless aesthetics.

@@ -73,7 +73,7 @@ function FAQCard({ item, index, active, onToggle }) {
                 type="button"
                 onClick={() => onToggle(isOpen ? null : index)}
                 aria-expanded={isOpen}
-                className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left sm:px-6"
+                className="flex w-full items-center justify-between gap-4 p-3 md:py-5 text-left sm:px-6"
             >
                 <h3 className="text-sm font-semibold leading-snug text-[var(--text-primary)] sm:text-base">
                     {item.question}
@@ -91,7 +91,7 @@ function FAQCard({ item, index, active, onToggle }) {
                     }`}
             >
                 <div className="overflow-hidden">
-                    <p className="px-5 pb-6 text-[13px] leading-6 text-[var(--text-secondary)] sm:px-6">
+                    <p className="px-5 pb-6 text-[13px] md:leading-6 text-[var(--text-secondary)] sm:px-6">
                         {item.answer}
                     </p>
                 </div>
@@ -157,7 +157,7 @@ export default function FAQSection() {
     return (
         <section
             ref={sectionRef}
-            className="relative overflow-hidden bg-[var(--background)] py-12 lg:py-16"
+            className="relative overflow-hidden bg-[var(--background)] py-6 lg:py-16"
         >
             {/* DECORATIVE CORNERS */}
             <div className="pointer-events-none absolute -left-28 -top-28 h-72 w-72 rounded-full border-[45px] border-[var(--secondary)]/10" />
@@ -165,7 +165,7 @@ export default function FAQSection() {
 
             <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
                 {/* HEADING */}
-                <div className="faq-heading mb-10 text-center">
+                <div className="faq-heading mb-6 md:mb-10 text-center">
                     <div className="mb-2 flex items-center justify-center gap-4">
                         <span className="h-[2px] w-10 bg-[var(--secondary)]" />
                         <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--secondary)]">
@@ -183,9 +183,9 @@ export default function FAQSection() {
                 </div>
 
                 {/* MAIN FAQ LAYOUT */}
-                <div className="faq-layout grid items-center gap-10 lg:grid-cols-[1fr_1.15fr_1fr] lg:gap-6">
+                <div className="faq-layout grid items-center gap-5 lg:grid-cols-[1fr_1.15fr_1fr] md:gap-6">
                     {/* LEFT FAQS */}
-                    <div className="flex flex-col gap-5">
+                    <div className="flex flex-col gap-3 md:gap-5">
                         {FAQS.slice(0, 3).map((item, index) => (
                             <FAQCard
                                 key={item.question}
@@ -253,7 +253,7 @@ export default function FAQSection() {
                     </div>
 
                     {/* RIGHT FAQS */}
-                    <div className="flex flex-col gap-5">
+                    <div className="flex flex-col gap-3 md:gap-5">
                         {FAQS.slice(3).map((item, index) => (
                             <FAQCard
                                 key={item.question}

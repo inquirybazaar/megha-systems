@@ -52,7 +52,7 @@ function ServiceCard({ service, reverse = false }) {
 
   return (
     <article
-      className={`service-card group relative flex min-h-[175px] flex-col justify-center overflow-hidden rounded-2xl border border-[#e1e8e6] bg-white/95 p-5 transition-all duration-300 hover:border-[var(--secondary)] hover:shadow-[0_16px_35px_rgba(0,0,0,0.07)] sm:p-6 ${reverse ? "lg:text-right" : ""
+      className={`service-card group relative flex min-h-[165px] md:min-h-[175px] flex-col justify-center overflow-hidden rounded-2xl border border-[#e1e8e6] bg-white/95 p-4 md:p-5 transition-all duration-300 hover:border-[var(--secondary)] hover:shadow-[0_16px_35px_rgba(0,0,0,0.07)] sm:p-6 ${reverse ? "lg:text-right" : ""
         }`}
     >
       <div
@@ -72,7 +72,7 @@ function ServiceCard({ service, reverse = false }) {
         </h3>
       </div>
 
-      <p className="mt-4 text-[13px] leading-[1.7] text-[#74817e] sm:text-sm">
+      <p className="mt-4 text-[13px] md:leading-[1.7] text-[#74817e] sm:text-sm">
         {service.description}
       </p>
     </article>
@@ -233,7 +233,7 @@ export default function ServicesSection() {
         ref={textRef}
         onPointerMove={handleTextMove}
         onPointerLeave={handleTextLeave}
-        className="relative mx-auto flex h-[130px] w-full max-w-[1500px] items-center justify-center overflow-hidden px-4 sm:h-[190px] lg:h-[200px]"
+        className="relative mx-auto flex h-[130px] w-full max-w-[1500px] items-center  justify-center overflow-hidden px-4 sm:h-[190px] lg:h-[200px]"
       >
         <div className="relative w-full text-center">
           {/* Outlined text */}
@@ -261,9 +261,9 @@ export default function ServicesSection() {
         </div>
       </div>
 
-      <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12 py-12 sm:py-15">
+      <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-12 py-6 sm:py-15">
         {/* Heading */}
-        <div className="mb-8 text-center">
+        <div className="mb-5 md:mb-8 text-center">
           <div className="mb-2 flex items-center justify-center gap-3">
             <span className="h-px w-9 bg-[var(--secondary)]" />
 
@@ -314,7 +314,7 @@ export default function ServicesSection() {
                 </span>
 
                 <p className="mt-1 text-[15px] font-bold">
-                  Built for Lasting Performance
+                  Built for <br className="md:hidden" /> Lasting Performance
                 </p>
               </div>
             </div>
@@ -339,7 +339,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="service-footer mt-10 flex flex-col items-center justify-center gap-5 sm:flex-row">
+        <div className="service-footer mt-5 md:mt-10 flex flex-col items-center justify-center gap-4 md:gap-5 sm:flex-row">
           <Link
             href="/contact-us"
             className="group inline-flex items-center gap-5 rounded-xl bg-[var(--primary)] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[var(--secondary)]"

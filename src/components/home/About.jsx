@@ -153,7 +153,7 @@ export default function About() {
         <section
             ref={sectionRef}
             id="about"
-            className="relative isolate border border-gray-300 overflow-hidden bg-[var(--background)] py-10 sm:py-12 lg:py-15"
+            className="relative isolate border border-gray-300 overflow-hidden bg-[var(--background)] py-8 sm:py-12 lg:py-15"
         >
             {/* Architectural Blueprint Background */}
             <div className="pointer-events-none absolute inset-0 -z-10">
@@ -213,7 +213,7 @@ export default function About() {
                 {/* Right Side Content */}
                 <div className="about-content relative">
                     {/* Eyebrow */}
-                    <div className="about-reveal mb-6 flex items-center gap-4">
+                    <div className="about-reveal mb-3 md:mb-6 flex items-center gap-4">
                         <span className="h-[2px] w-10 bg-[var(--secondary)]" />
 
                         <span className="text-[11px] font-bold uppercase tracking-[0.25em] text-[var(--secondary)] sm:text-xs">
@@ -231,8 +231,8 @@ export default function About() {
                     </h2>
 
                     {/* Description */}
-                    <div className="about-reveal mt-7 border-l-[3px] border-[var(--secondary)] pl-5 sm:pl-6">
-                        <p className="text-sm leading-7 text-[var(--text-secondary)] sm:text-base sm:leading-8">
+                    <div className="about-reveal mt-5 md:mt-7 border-l-[3px] border-[var(--secondary)] pl-4 sm:pl-6">
+                        <p className="text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
                             Established in <strong className="text-[var(--primary)]">2012</strong>,
                             Megha Systems has grown into a trusted name in
                             toilet cubicle and restroom partition solutions.
@@ -242,7 +242,7 @@ export default function About() {
                             institutional spaces.
                         </p>
 
-                        <p className="mt-4 text-sm leading-7 text-[var(--text-secondary)] sm:text-base sm:leading-8">
+                        <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
                             Led by{" "}
                             <strong className="text-[var(--primary)]">
                                 Mr. Rakesh Talwar
@@ -283,7 +283,7 @@ export default function About() {
                     </div> */}
 
                     {/* Buttons */}
-                    <div className="about-reveal mt-9 flex flex-wrap items-center gap-3 sm:gap-4">
+                    <div className="about-reveal mt-5 md:mt-9 flex flex-wrap items-center gap-3 sm:gap-4">
                         <Link
                             href="/about-us"
                             className="group inline-flex items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[var(--primary)]"

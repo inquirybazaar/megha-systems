@@ -219,7 +219,7 @@ export default function ProductShowcase() {
                         {activeProduct.name}
                     </h2>
 
-                    <p className="product-reveal mt-6 max-w-[480px] text-sm leading-7 text-white/80 sm:text-base sm:leading-8">
+                    <p className="product-reveal mt-3 md:mt-6 max-w-[480px] text-sm md:leading-7 text-white/80 sm:text-base sm:leading-8">
                         {activeProduct.description}
                     </p>
 

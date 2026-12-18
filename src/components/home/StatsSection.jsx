@@ -62,7 +62,7 @@ function StatCard({ stat, startCount }) {
     const Icon = stat.icon;
 
     return (
-        <div className="stat-card group relative flex min-h-[310px] flex-col items-center justify-center overflow-hidden rounded-[22px] border border-[var(--border-color)] bg-white/80 px-5 py-10 text-center transition-all duration-500 hover:-translate-y-2 hover:border-[var(--secondary)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.08)] sm:min-h-[300px]">
+        <div className="stat-card group relative flex min-h-[310px] flex-col items-center justify-center overflow-hidden rounded-[22px] border border-[var(--border-color)] bg-white/80 px-5 py-5 md:py-10 text-center transition-all duration-500 hover:-translate-y-2 hover:border-[var(--secondary)] hover:shadow-[0_25px_60px_rgba(0,0,0,0.08)] sm:min-h-[300px]">
             {/* Oversized background number */}
             <span
                 aria-hidden="true"
@@ -193,10 +193,10 @@ export default function StatsSection() {
     return (
         <section
             ref={sectionRef}
-            className="relative overflow-hidden bg-[var(--background)] py-10 sm:py-12 lg:py-15"
+            className="relative overflow-hidden bg-[var(--background)] py-6 sm:py-12 lg:py-15"
         >
             {/* Section Heading */}
-            <div className="stats-heading mx-auto mb-8 max-w-[1500px] px-5 text-center sm:px-8 lg:px-12">
+            <div className="stats-heading mx-auto mb-5 md:mb-8 max-w-[1500px] px-5 text-center sm:px-8 lg:px-12">
                 <div className="mb-2 flex items-center justify-center gap-3">
                     <span className="h-px w-9 bg-[var(--secondary)]" />
 
@@ -207,7 +207,7 @@ export default function StatsSection() {
                     <span className="h-px w-9 bg-[var(--secondary)]" />
                 </div>
 
-                <h2 className="text-[clamp(38px,5vw,60px)] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--primary)]">
+                <h2 className="text-[clamp(28px,5vw,60px)] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--primary)]">
                     Numbers That Speak For Themselves.
                 </h2>
             </div>

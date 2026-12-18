@@ -191,7 +191,7 @@ export default function ProjectsSection() {
         <section
             ref={sectionRef}
             id="projects"
-            className="relative overflow-hidden bg-[#f9f9f7] py-10"
+            className="relative overflow-hidden bg-[#f9f9f7] py-6 md:py-10"
         >
             <div className="mx-auto max-w-[1500px] px-2 sm:px-8 lg:px-12">
                 <div className="relative border border-[#e5e7e4] bg-white px-4 pb-8 pt-8 shadow-[0_16px_50px_rgba(0,0,0,0.04)] sm:px-8">
@@ -206,21 +206,21 @@ export default function ProjectsSection() {
                     </div>
 
                     {/* Reference-style editorial canvas */}
-                    <div className="relative mt-9 lg:mt-12">
+                    <div className="relative mt-5 md:mt-9 lg:mt-12">
 
                         {/* Header at upper left */}
-                        <div className="relative z-10 mb-8 max-w-[370px] lg:mb-0">
+                        <div className="relative z-10 mb-4 md:mb-8 max-w-[370px] lg:mb-0">
                             <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[var(--secondary)]">
                                 Megha Systems
                             </p>
 
-                            <h2 className="mt-3 text-[20px] font-medium tracking-[0.015em] text-[var(--primary)] sm:text-[25px]">
+                            <h2 className="mt-1 md:mt-3 text-[20px] font-medium tracking-[0.015em] text-[var(--primary)] sm:text-[25px]">
                                 Crafted Spaces. Lasting Quality.
                             </h2>
 
-                            <div className="mt-4 h-px w-10 bg-[var(--secondary)]" />
+                            <div className="mt-2 md:mt-4 h-px w-10 bg-[var(--secondary)]" />
 
-                            <p className="mt-3 text-[9px] font-medium uppercase tracking-[0.4em] text-[#89918e]">
+                            <p className="mt-5 md:mt-3 text-[9px] font-medium uppercase tracking-[0.4em] text-[#89918e]">
                                 SELECTED PROJECTS
                             </p>
                         </div>

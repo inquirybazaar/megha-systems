@@ -317,7 +317,7 @@ export default function ManufacturingProcess() {
     return (
         <section
             ref={sectionRef}
-            className="relative isolate overflow-hidden bg-[var(--background)] border-t border-[var(--border-color)] py-10 text-[var(--text-primary)] sm:py-12 lg:py-16"
+            className="relative isolate overflow-hidden bg-[var(--background)] border-t border-[var(--border-color)] py-7 text-[var(--text-primary)] sm:py-12 lg:py-16"
         >
             {/* Soft decorative background */}
             <div className="pointer-events-none absolute -left-40 top-20 h-[400px] w-[400px] rounded-full bg-[#315b7b]/[0.05] blur-[90px]" />
@@ -325,7 +325,7 @@ export default function ManufacturingProcess() {
 
             <div className="relative z-10 mx-auto max-w-[1700px] px-5 sm:px-8 lg:px-12">
                 {/* HEADING */}
-                <div className="process-heading mb-10 text-center">
+                <div className="process-heading mb-6 md:mb-10 text-center">
                     <div className="mb-2 flex items-center justify-center gap-4">
                         <span className="h-[2px] w-10 bg-[var(--secondary)]" />
                         <span className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--secondary)]">
@@ -342,7 +342,7 @@ export default function ManufacturingProcess() {
                         </span>
                     </h2>
 
-                    <p className="mx-auto mt-2 max-w-[680px] text-sm leading-7 text-[var(--text-secondary)] sm:text-base">
+                    <p className="mx-auto mt-4 md:mt-2 max-w-[680px] text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
                         From the first design to final installation, discover
                         how Megha Systems transforms ideas into durable
                         restroom solutions.
@@ -430,7 +430,7 @@ export default function ManufacturingProcess() {
                 </div>
 
                 {/* CTA */}
-                <div className="mt-10 flex flex-col gap-6 border-t border-[var(--border-color)] pt-8 lg:flex-row lg:items-center lg:justify-between">
+                <div className="mt-10 flex flex-col gap-5 md:gap-6 border-t border-[var(--border-color)] pt-4 md:pt-8 lg:flex-row lg:items-center lg:justify-between">
 
                     {/* LEFT TEXT */}
                     <div>
