@@ -387,7 +387,7 @@ export default function AllProductsClient({ categories = [] }) {
                 <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
 
                     {/* Section heading */}
-                    <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+                    <div className="mb-6 md:mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
                         <div>
                             <div className="mb-3 flex items-center gap-3">
                                 <span className="h-px w-9 bg-[var(--secondary)]" />
@@ -405,7 +405,7 @@ export default function AllProductsClient({ categories = [] }) {
                             </h2>
                         </div>
 
-                        <p className="max-w-[420px] text-sm leading-7 text-[var(--text-secondary)]">
+                        <p className="max-w-[420px] text-sm md:leading-7 text-[var(--text-secondary)]">
                             Browse our selection of restroom partition systems
                             and find the right solution for your space.
                         </p>
@@ -676,7 +676,7 @@ export default function AllProductsClient({ categories = [] }) {
                                         </Link>
 
                                         {/* PRODUCT CONTENT */}
-                                        <div className="flex flex-col p-6 sm:p-7">
+                                        <div className="flex flex-col p-5 sm:p-7">
 
                                             <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--secondary)]">
                                                 Megha Systems
@@ -688,7 +688,7 @@ export default function AllProductsClient({ categories = [] }) {
                                                 </h3>
                                             </Link>
 
-                                            <p className="mt-4 line-clamp-3 text-sm leading-7 text-[var(--text-secondary)]">
+                                            <p className="mt-4 line-clamp-3 text-sm md:leading-7 text-[var(--text-secondary)]">
                                                 {product.shortDescription ||
                                                     product.categoryExcerpt ||
                                                     "Premium restroom cubicle system designed for reliable performance."}
@@ -706,7 +706,7 @@ export default function AllProductsClient({ categories = [] }) {
                                             </div>
 
                                             {/* PRICE + LINK */}
-                                            <div className="mt-7 flex items-center justify-between gap-3 border-t border-[var(--border-color)] pt-5">
+                                            <div className="mt-3 md:mt-7 flex items-center justify-between gap-3 border-t border-[var(--border-color)] pt-5">
                                                 <div>
                                                     {hasPrice ? (
                                                         <>
@@ -773,7 +773,7 @@ export default function AllProductsClient({ categories = [] }) {
               PAGINATION
           ===================================== */}
                     {totalPages > 1 && (
-                        <div className="mt-12 flex flex-wrap items-center justify-center gap-2">
+                        <div className="mt-6 md:mt-12 flex flex-wrap items-center justify-center gap-2">
                             <button
                                 type="button"
                                 onClick={() => changePage(currentPage - 1)}
