@@ -171,7 +171,7 @@ export default function CatalogDownload({ inline = false }) {
       {isOpen &&
         createPortal(
           <div
-            className="fixed inset-0 z-[99999] flex items-center justify-center bg-[rgba(8,43,80,0.80)] p-3 backdrop-blur-md"
+            className="fixed inset-0 z-[99999] flex items-center justify-center bg-[rgba(8,43,80,0.80)]/50 p-3 backdrop-blur-md"
             onClick={() => !loading && setIsOpen(false)}
           >
             <div
