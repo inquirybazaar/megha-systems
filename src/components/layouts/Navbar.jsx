@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -35,16 +34,15 @@ const navLinks = [
     { name: "Contact", href: "/contact-us" },
 ];
 
-const phoneNumber = "+919873735716";
-const displayPhone = "+91 9873735716";
+const phoneNumbers = [
+    { number: "+919873735716", display: "+91 98737 35716" },
+    { number: "+919873735713", display: "+91 98737 35713" },
+];
 
 export default function Navbar() {
     const pathname = usePathname();
     const navbarRef = useRef(null);
     const mobileRef = useRef(null);
-    if (pathname.startsWith("/admin")) {
-        return null; // Don't render the navbar on admin or dashboard pages
-    }
     const [scrolled, setScrolled] = useState(false);
     const [menuOpen, setMenuOpen] = useState(false);
     const [openDropdown, setOpenDropdown] = useState(null);
@@ -84,7 +82,7 @@ export default function Navbar() {
         }, navbarRef);
 
         return () => ctx.revert();
-    }, []);
+    }, [pathname.startsWith("/admin")]);
 
     // Mobile menu animation
     useEffect(() => {
@@ -137,6 +135,8 @@ export default function Navbar() {
             (href !== "/" && pathname.startsWith(href + "/"))
         );
     };
+
+    if (pathname.startsWith("/admin")) return null;
 
     return (
         <>
@@ -241,23 +241,29 @@ export default function Navbar() {
 
                         {/* Right Buttons */}
                         <div className="flex shrink-0 items-center gap-2">
-                            <a
-                                href={`tel:${phoneNumber}`}
-                                className="hidden items-center gap-2 rounded-xl border border-[var(--border-color)] bg-[var(--surface)] px-3 py-3 text-sm font-semibold text-[var(--text-primary)] transition-all duration-300 hover:border-[var(--secondary)] hover:text-[var(--secondary)] 2xl:flex"
-                            >
-                                <PhoneCall size={17} />
-                                {displayPhone}
-                            </a>
+                            <div className="hidden items-center gap-3 rounded-xl border border-[var(--border-color)] bg-[var(--surface)] px-3 py-2 transition-all duration-300 hover:border-[var(--secondary)] 2xl:flex">
+                                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[var(--secondary)]/10 text-[var(--secondary)]">
+                                    <PhoneCall size={17} />
+                                </div>
+                                <div className="flex flex-col gap-1">
+                                    {phoneNumbers.map((phone, index) => (
+                                        <a key={phone.number} href={`tel:${phone.number}`}
+                                            className={`whitespace-nowrap text-[13px] font-semibold leading-tight text-[var(--text-primary)] transition-colors hover:text-[var(--secondary)] ${index ? "border-t border-[var(--border-color)] pt-1" : ""}`}>
+                                            {phone.display}
+                                        </a>
+                                    ))}
+                                </div>
+                            </div>
 
                             <button
-                                className="group hidden items-center gap-2 rounded-xl bg-[var(--secondary)] px-4 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-[var(--primary)] lg:flex"
+                                className="group hidden items-center gap-1 rounded-xl bg-[var(--secondary)] px-4 py-3 text-[16px] font-semibold md:py-4.5 text-white transition-all duration-300 hover:bg-[var(--primary)] lg:flex"
                                 onClick={() => setIsPopupOpen(true)}
                             >
                                 Get a Quote
 
                                 <ArrowUpRight
-                                    size={17}
-                                    className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                   
+                                    className="transition-transform size-5 md:size-5 duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                                 />
                             </button>
 
@@ -360,13 +366,15 @@ export default function Navbar() {
                                     <ArrowUpRight size={18} />
                                 </Link>
 
-                                <a
-                                    href={`tel:${phoneNumber}`}
-                                    className="flex items-center justify-center gap-2 rounded-xl border border-[var(--border-color)] px-5 py-3 text-sm font-semibold text-[var(--text-primary)]"
-                                >
-                                    <PhoneCall size={17} />
-                                    {displayPhone}
-                                </a>
+                                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                                    {phoneNumbers.map((phone) => (
+                                        <a key={phone.number} href={`tel:${phone.number}`}
+                                            className="flex items-center justify-center gap-2 rounded-xl border border-[var(--border-color)] px-3 py-3.5 text-sm font-semibold text-[var(--text-primary)] transition-all duration-300 hover:border-[var(--secondary)] hover:text-[var(--secondary)]">
+                                            <PhoneCall size={17} className="shrink-0 text-[var(--secondary)]" />
+                                            <span className="whitespace-nowrap">{phone.display}</span>
+                                        </a>
+                                    ))}
+                                </div>
                             </div>
 
                             <p className="mt-4 text-center text-xs text-[var(--text-secondary)]">

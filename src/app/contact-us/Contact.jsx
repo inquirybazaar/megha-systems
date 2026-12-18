@@ -765,6 +765,8 @@ Message: ${form.message || "I would like to know more about your products."}`;
                     id="contact-phone"
                     type="tel"
                     name="phone"
+                    maxLength={10}
+                    mminLength={10}
                     value={form.phone}
                     onChange={handleChange}
                     placeholder="+91 98765 43210"

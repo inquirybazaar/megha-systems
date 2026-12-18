@@ -300,6 +300,8 @@ Message: ${form.message}`;
                                     name="phone"
                                     placeholder="Enter phone number"
                                     value={form.phone}
+                                       maxLength={10}
+                    mminLength={10}
                                     onChange={handleChange}
                                     required
                                     className="w-full rounded-md border border-[var(--border-color)] bg-[var(--surface)] px-4 py-3 text-sm text-[var(--text-primary)] outline-none transition placeholder:text-[var(--text-secondary)]/60 focus:border-[var(--secondary)]"

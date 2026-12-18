@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin, FaYoutube } from "react-icons/fa";
 import { usePathname } from "next/navigation";
+import { allProducts } from "@/utils/data";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -28,12 +29,11 @@ const QUICK_LINKS = [
 ];
 
 const PRODUCT_LINKS = [
-    { label: "Toilet Cubicles", href: "/products" },
-    { label: "Urinal Partitions", href: "/products" },
-    { label: "Shower Cubicles", href: "/products" },
-    { label: "Changing Cubicles", href: "/products" },
-    { label: "Wall Cladding", href: "/products" },
-    { label: "Accessories", href: "/products" },
+    ...allProducts.map((category) => ({
+        label: category.categoryName,
+        href: `/products#${category.slug}`,
+    })),
+    { label: "All Products", href: "/products" },
 ];
 
 const SOCIAL_LINKS = [
@@ -223,33 +223,48 @@ export default function Footer() {
                                     className="mt-0.5 shrink-0 text-[var(--secondary)]"
                                 />
                                 <p className="text-[14px] leading-6 text-white/75">
-                                    Megha Systems
+                                    <span className="font-semibold text-white">Head Office</span>
                                     <br />
-                                    Ahmedabad, Gujarat, India
+                                    Plot Number-P10/J-3, Adore Business City, Sector 72-73, Faridabad, Haryana, 121004
+                                </p>
+                            </div>
+
+                            <div className="flex items-start gap-4">
+                                <MapPin
+                                    size={23}
+                                    className="mt-0.5 shrink-0 text-[var(--secondary)]"
+                                />
+                                <p className="text-[14px] leading-6 text-white/75">
+                                    <span className="font-semibold text-white">Branch Office</span>
+                                    <br />
+                                    Plot No.341/1,2,3 &amp; 4, Safdar Nagar, Borabanda, Hyderabad-500018
                                 </p>
                             </div>
 
                             <a
-                                href="tel:+919876543210"
-                                className="flex items-center gap-4 text-[14px] text-white/75 transition-colors hover:text-[var(--secondary)]"
-                            >
-                                <Phone
-                                    size={22}
-                                    className="shrink-0 text-[var(--secondary)]"
-                                />
-                                +91 98765 43210
-                            </a>
-
-                            <a
-                                href="mailto:info@meghasystems.com"
+                                href="mailto:contact@meghasystems.com"
                                 className="flex items-center gap-4 text-[14px] text-white/75 transition-colors hover:text-[var(--secondary)]"
                             >
                                 <Mail
                                     size={22}
                                     className="shrink-0 text-[var(--secondary)]"
                                 />
-                                info@meghasystems.com
+                                contact@meghasystems.com
                             </a>
+
+                            {["+91 9873735716", "+91 9873735713"].map((phone) => (
+                                <a
+                                    key={phone}
+                                    href={`tel:${phone.replace(/\s/g, "")}`}
+                                    className="flex items-center gap-4 text-[14px] text-white/75 transition-colors hover:text-[var(--secondary)]"
+                                >
+                                    <Phone
+                                        size={22}
+                                        className="shrink-0 text-[var(--secondary)]"
+                                    />
+                                    {phone}
+                                </a>
+                            ))}
                         </div>
 
                         {/* ENQUIRY BUTTON */}
