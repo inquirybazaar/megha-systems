@@ -1,4 +1,3 @@
-
 "use client";
 
 import {
@@ -118,13 +117,22 @@ export default function OurJourney() {
   // ==========================================
   const changeYear = (index) => {
     const next = Math.max(0, Math.min(index, LAST_INDEX));
+
+    const isDesktop = window.matchMedia(
+      "(min-width: 1024px)"
+    ).matches;
+
     const trigger = triggerRef.current;
 
-    if (!trigger || !trigger.enabled) {
+    // MOBILE & TABLET
+    // Change card without scrolling the page
+    if (!isDesktop || !trigger || !trigger.enabled) {
       updateYear(next);
       return;
     }
 
+    // DESKTOP
+    // Scroll to the selected milestone
     const progress = (next + 0.5) / TOTAL;
 
     const target =
@@ -133,12 +141,14 @@ export default function OurJourney() {
 
     window.scrollTo({
       top: target,
-      behavior: reducedMotionRef.current ? "instant" : "smooth",
+      behavior: reducedMotionRef.current
+        ? "instant"
+        : "smooth",
     });
   };
 
   // ==========================================
-  // PIN FROM TIMELINE BAR
+  // DESKTOP ONLY SCROLLTRIGGER
   // ==========================================
   useIsomorphicLayoutEffect(() => {
     const section = sectionRef.current;
@@ -150,53 +160,60 @@ export default function OurJourney() {
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    const ctx = gsap.context(() => {
-      const trigger = ScrollTrigger.create({
-        id: "megha-journey-timeline",
+    const mm = gsap.matchMedia();
 
-        // Trigger starts at the timeline container,
-        // not the heading.
-        trigger: pin,
+    // Enable pinning only on desktop
+    mm.add(
+      "(min-width: 1024px) and (prefers-reduced-motion: no-preference)",
+      () => {
+        const trigger = ScrollTrigger.create({
+          id: "megha-journey-timeline",
 
-        // Pin timeline + card + footer.
-        pin: pin,
+          trigger: pin,
+          pin: pin,
 
-        // Pin when timeline reaches 20px from top.
-        start: "top 80px",
+          start: "top 80px",
 
-        // Scroll through all milestones.
-        end: () => `+=${TOTAL * SCROLL_PER_YEAR}`,
+          end: () => `+=${TOTAL * SCROLL_PER_YEAR}`,
 
-        pinSpacing: true,
-        anticipatePin: 1,
-        invalidateOnRefresh: true,
-        pinReparent: true,
+          pinSpacing: true,
+          anticipatePin: 1,
+          invalidateOnRefresh: true,
+          pinReparent: true,
 
-        onUpdate: (self) => {
-          const index = Math.min(
-            LAST_INDEX,
-            Math.floor(self.progress * TOTAL)
-          );
+          onUpdate: (self) => {
+            const index = Math.min(
+              LAST_INDEX,
+              Math.floor(self.progress * TOTAL)
+            );
 
-          updateYear(index);
-        },
+            updateYear(index);
+          },
 
-        onRefresh: (self) => {
-          const index = Math.min(
-            LAST_INDEX,
-            Math.floor(self.progress * TOTAL)
-          );
+          onRefresh: (self) => {
+            const index = Math.min(
+              LAST_INDEX,
+              Math.floor(self.progress * TOTAL)
+            );
 
-          updateYear(index);
-        },
-      });
+            updateYear(index);
+          },
+        });
 
-      triggerRef.current = trigger;
-    }, section);
+        triggerRef.current = trigger;
 
+        return () => {
+          trigger.kill();
+          triggerRef.current = null;
+        };
+      },
+      section
+    );
+
+    // Cleanup on unmount or breakpoint change
     return () => {
+      mm.revert();
       triggerRef.current = null;
-      ctx.revert();
     };
   }, []);
 
@@ -215,6 +232,7 @@ export default function OurJourney() {
       gsap.set([image, content], {
         clearProps: "all",
       });
+
       return;
     }
 
@@ -260,6 +278,7 @@ export default function OurJourney() {
   // ==========================================
   useEffect(() => {
     const timeline = timelineRef.current;
+
     if (!timeline) return;
 
     const button = timeline.querySelector(
@@ -268,14 +287,23 @@ export default function OurJourney() {
 
     if (!button) return;
 
+    const timelineRect = timeline.getBoundingClientRect();
+    const buttonRect = button.getBoundingClientRect();
+
     const target =
-      button.offsetLeft +
-      button.offsetWidth / 2 -
+      timeline.scrollLeft +
+      buttonRect.left -
+      timelineRect.left +
+      buttonRect.width / 2 -
       timeline.clientWidth / 2;
 
+    // Only scroll the timeline horizontally.
+    // Does not scroll the webpage vertically.
     timeline.scrollTo({
       left: Math.max(0, target),
-      behavior: reducedMotionRef.current ? "auto" : "smooth",
+      behavior: reducedMotionRef.current
+        ? "auto"
+        : "smooth",
     });
   }, [activeYear]);
 
@@ -286,10 +314,10 @@ export default function OurJourney() {
       className="relative border-y border-[var(--border-color)] bg-white"
     >
       {/* ==========================================
-          HEADING - SCROLLS NORMALLY
+          SECTION HEADING
       ========================================== */}
-      <div className="mx-auto max-w-[1500px] px-5 pt-12 sm:px-8 lg:px-12 lg:pt-16">
-        <div className="mb-8 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+      <div className="mx-auto max-w-[1500px] px-5 pt-7 sm:px-8 md:pt-16 lg:px-12">
+        <div className="mb-8 flex flex-col justify-between gap-3 md:gap-5 lg:flex-row lg:items-end">
           <div>
             <div className="mb-3 flex items-center gap-3">
               <span className="h-px w-9 bg-[var(--secondary)]" />
@@ -307,7 +335,7 @@ export default function OurJourney() {
             </h2>
           </div>
 
-          <p className="max-w-[450px] text-sm leading-7 text-[var(--text-secondary)] sm:text-base">
+          <p className="max-w-[450px] text-sm text-[var(--text-secondary)] sm:text-base md:leading-7">
             From our foundation in 2012 to the present,
             our story is shaped by craftsmanship, dedication,
             and continuous improvement.
@@ -316,23 +344,22 @@ export default function OurJourney() {
       </div>
 
       {/* ==========================================
-          PINNED AREA STARTS AT TIMELINE
+          DESKTOP PINNED AREA
+          MOBILE NORMAL SCROLLING
       ========================================== */}
       <div
         ref={pinRef}
-        className="relative z-10 bg-white pb-8"
+        className="relative z-10 h-auto bg-white pb-6 md:pb-8"
       >
         <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
-
           {/* ======================================
               TIMELINE BAR
           ====================================== */}
           <div
             ref={timelineRef}
-            className="relative mb-5 overflow-x-auto py-5 px-5"
+            className="relative mb-5 overflow-x-auto p-4 [scrollbar-width:none] md:px-5 md:py-5 [&::-webkit-scrollbar]:hidden"
           >
             <div className="relative flex min-w-[650px] items-center justify-between">
-
               {/* Base line */}
               <div className="absolute left-5 right-5 top-5 h-px bg-[var(--border-color)]" />
 
@@ -340,8 +367,9 @@ export default function OurJourney() {
               <div
                 className="absolute left-5 top-5 h-[2px] bg-[var(--secondary)] transition-[width] duration-300"
                 style={{
-                  width: `calc((100% - 40px) * ${activeYear / LAST_INDEX
-                    })`,
+                  width: `calc((100% - 40px) * ${
+                    activeYear / LAST_INDEX
+                  })`,
                 }}
               />
 
@@ -361,21 +389,23 @@ export default function OurJourney() {
                     className="group relative z-10 flex flex-col items-center gap-2"
                   >
                     <span
-                      className={`flex h-10 w-10 items-center justify-center rounded-full border-4 border-white transition-all duration-300 ${isActive
-                        ? "scale-110 bg-[var(--secondary)] shadow-[0_0_0_1px_#00a896,0_8px_20px_rgba(0,168,150,0.2)]"
-                        : isCompleted
-                          ? "bg-[var(--secondary)]"
-                          : "bg-[#dfe9e6] group-hover:bg-[var(--secondary)]"
-                        }`}
+                      className={`flex h-10 w-10 items-center justify-center rounded-full border-4 border-white transition-all duration-300 ${
+                        isActive
+                          ? "scale-110 bg-[var(--secondary)] shadow-[0_0_0_1px_#00a896,0_8px_20px_rgba(0,168,150,0.2)]"
+                          : isCompleted
+                            ? "bg-[var(--secondary)]"
+                            : "bg-[#dfe9e6] group-hover:bg-[var(--secondary)]"
+                      }`}
                     >
                       <span className="h-2 w-2 rounded-full bg-white" />
                     </span>
 
                     <span
-                      className={`text-sm font-semibold transition-colors ${isActive
-                        ? "text-[var(--secondary)]"
-                        : "text-[var(--text-secondary)] group-hover:text-[var(--primary)]"
-                        }`}
+                      className={`text-sm font-semibold transition-colors ${
+                        isActive
+                          ? "text-[var(--secondary)]"
+                          : "text-[var(--text-secondary)] group-hover:text-[var(--primary)]"
+                      }`}
                     >
                       {item.year}
                     </span>
@@ -389,23 +419,21 @@ export default function OurJourney() {
               MAIN JOURNEY CARD
           ====================================== */}
           <div className="grid min-h-[390px] overflow-hidden rounded-[28px] border border-[var(--border-color)] bg-[var(--background)] lg:grid-cols-[0.95fr_1.05fr]">
-
             {/* ==================================
-                LEFT FULL IMAGE
+                LEFT IMAGE
             ================================== */}
             <div className="relative min-h-[300px] overflow-hidden bg-[var(--primary)] lg:min-h-[390px]">
-
               <div
                 ref={imageRef}
                 className="absolute inset-0"
               >
                 <Image
-                unoptimized 
+                  unoptimized
                   key={activeJourney.image}
                   src={activeJourney.image}
                   alt={`${activeJourney.year} - ${activeJourney.title}`}
                   fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  sizes="(max-width: 1023px) 100vw, 50vw"
                   className="object-cover"
                   priority={activeYear === 0}
                 />
@@ -436,8 +464,7 @@ export default function OurJourney() {
             {/* ==================================
                 RIGHT CONTENT
             ================================== */}
-            <div className="flex flex-col justify-center p-7 sm:p-10 lg:p-14">
-
+            <div className="flex flex-col justify-center p-5 sm:p-10 lg:p-14">
               <div ref={contentRef}>
                 <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--secondary)]">
                   Milestone {activeJourney.number}
@@ -447,7 +474,7 @@ export default function OurJourney() {
                   {activeJourney.title}
                 </h3>
 
-                <p className="mt-6 max-w-[530px] text-sm leading-8 text-[var(--text-secondary)] sm:text-base">
+                <p className="mt-3 max-w-[530px] text-sm text-[var(--text-secondary)] sm:text-base md:mt-6 md:leading-8">
                   {activeJourney.description}
                 </p>
               </div>
@@ -455,11 +482,13 @@ export default function OurJourney() {
               {/* ==================================
                   PREVIOUS / NEXT BUTTONS
               ================================== */}
-              <div className="mt-10 flex items-center gap-3">
-
+              <div className="mt-5 flex items-center gap-3 md:mt-10">
+                {/* Previous Button */}
                 <button
                   type="button"
-                  onClick={() => changeYear(activeYear - 1)}
+                  onClick={() =>
+                    changeYear(activeYear - 1)
+                  }
                   disabled={activeYear === 0}
                   aria-label="Previous milestone"
                   className="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--border-color)] bg-white transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-30"
@@ -467,9 +496,12 @@ export default function OurJourney() {
                   <ArrowLeft size={19} />
                 </button>
 
+                {/* Next Button */}
                 <button
                   type="button"
-                  onClick={() => changeYear(activeYear + 1)}
+                  onClick={() =>
+                    changeYear(activeYear + 1)
+                  }
                   disabled={activeYear === LAST_INDEX}
                   aria-label="Next milestone"
                   className="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--border-color)] bg-white transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:cursor-not-allowed disabled:opacity-30"
@@ -477,6 +509,7 @@ export default function OurJourney() {
                   <ArrowRight size={19} />
                 </button>
 
+                {/* Counter */}
                 <span className="ml-4 text-xs tracking-[0.15em] text-[var(--text-secondary)]">
                   {String(activeYear + 1).padStart(2, "0")}
                   {" / "}

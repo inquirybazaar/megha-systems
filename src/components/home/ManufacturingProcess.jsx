@@ -323,7 +323,7 @@ export default function ManufacturingProcess() {
             <div className="pointer-events-none absolute -left-40 top-20 h-[400px] w-[400px] rounded-full bg-[#315b7b]/[0.05] blur-[90px]" />
             <div className="pointer-events-none absolute -right-40 top-0 h-[400px] w-[400px] rounded-full bg-[var(--accent)]/[0.06] blur-[90px]" />
 
-            <div className="relative z-10 mx-auto max-w-[1700px] px-5 sm:px-8 lg:px-12">
+            <div className="relative z-10 mx-auto max-w-[1700px] py-6 px-5 sm:px-8 lg:px-12">
                 {/* HEADING */}
                 <div className="process-heading mb-6 md:mb-10 text-center">
                     <div className="mb-2 flex items-center justify-center gap-4">
@@ -416,7 +416,7 @@ export default function ManufacturingProcess() {
                                         {step.number}
                                     </span>
 
-                                    <h3 className="mt-6 text-[16px] font-semibold leading-snug tracking-[-0.03em] xl:text-[17px]">
+                                    <h3 className="mt-6 text-[18px] font-semibold leading-snug tracking-[-0.03em] xl:text-[17px]">
                                         {step.title}
                                     </h3>
 

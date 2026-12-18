@@ -339,7 +339,7 @@ export default function About() {
 
             <section
                 id="who-we-are"
-                className="about-who relative py-10 sm:py-12 lg:py-16"
+                className="about-who relative py-7 sm:py-12 lg:py-16"
             >
                 <div className="mx-auto grid max-w-[1500px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:px-12">
                     {/* LEFT VIDEO */}
@@ -396,17 +396,17 @@ export default function About() {
                             )}
 
                             <div className="pointer-events-none absolute bottom-7 left-7 z-10 text-white">
-                                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/70">
+                                <p className="text-[10px] hidden md:block font-semibold uppercase tracking-[0.22em] text-white/70">
                                     Precision In Every Detail
                                 </p>
                                 <p className="mt-2 text-xl font-semibold">
-                                    Built With Purpose.
+                                    Built <br className="md:hidden" /> With <br  className="md:hidden" /> Purpose.
                                 </p>
                             </div>
                         </div>
 
                         {/* Floating experience badge */}
-                        <div className="absolute -bottom-6 right-5 flex items-center gap-4 rounded-2xl border border-[var(--border-color)] bg-white px-6 py-5 shadow-[0_20px_60px_rgba(0,0,0,0.1)] sm:-right-5">
+                        <div className="absolute -bottom-6 right-5 flex items-center gap-4 rounded-2xl border border-[var(--border-color)] bg-white p-4 md:px-6 md:py-5 shadow-[0_20px_60px_rgba(0,0,0,0.1)] sm:-right-5">
                             <Award
                                 size={34}
                                 strokeWidth={1.4}
@@ -455,7 +455,7 @@ export default function About() {
                         </p>
 
                         {/* STATS */}
-                        <div className="about-stats mt-5 grid grid-cols-3 gap-3 border-t border-[var(--border-color)] pt-5">
+                        <div className="about-stats mt-3 md:mt-5 grid grid-cols-3 gap-1 md:gap-3 border-t border-[var(--border-color)] pt-3 md:pt-5">
                             {STATS.map((stat) => {
                                 const Icon = stat.icon;
 
@@ -467,14 +467,14 @@ export default function About() {
                                         <Icon
                                             size={22}
                                             strokeWidth={1.5}
-                                            className="mb-4 text-[var(--secondary)]"
+                                            className="mb-3 md:mb-4 text-[var(--secondary)]"
                                         />
 
                                         <p className="text-[clamp(1.5rem,2.5vw,2.5rem)] font-semibold leading-none tracking-[-0.06em]">
                                             {stat.value}
                                         </p>
 
-                                        <p className="mt-3 max-w-[120px] text-[11px] leading-5 text-[var(--text-secondary)]">
+                                        <p className="mt-2.5 md:mt-3 max-w-[120px] text-[11px] md:leading-5 text-[var(--text-secondary)]">
                                             {stat.label}
                                         </p>
                                     </div>
@@ -500,9 +500,9 @@ export default function About() {
                 <OurJourney />
             </main>
 
-            <section className="relative py-10 sm:py-16">
+            <section className="relative py-7 sm:py-16">
                 <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12">
-                    <div className="about-reveal mb-8 flex flex-wrap items-end justify-between gap-6">
+                    <div className="about-reveal mb-5 md:mb-8 flex flex-wrap items-end justify-between gap-6">
                         <div>
                             <div className="mb-2 flex items-center gap-3">
                                 <span className="h-px w-9 bg-[var(--secondary)]" />
@@ -640,7 +640,7 @@ export default function About() {
             <WhyChooseUs />
             <CertificatesSection />
 
-            <section className="about-cta relative overflow-hidden border-t border-[var(--border-color)] bg-white py-10 sm:py-12">
+            <section className="about-cta relative overflow-hidden border-t border-[var(--border-color)] bg-white py-7 sm:py-12">
                 {/* Animated architectural background */}
                 <svg
                     viewBox="0 0 1440 550"
@@ -709,13 +709,13 @@ export default function About() {
                         </span>
                     </h2>
 
-                    <p className="mx-auto mt-7 max-w-[600px] text-sm leading-8 text-[var(--text-secondary)] sm:text-base">
+                    <p className="mx-auto mt-7 max-w-[600px] text-sm md:leading-8 text-[var(--text-secondary)] sm:text-base">
                         Planning a new restroom project or upgrading an
                         existing space? Let's create something exceptional
                         together with quality cubicle solutions built to last.
                     </p>
 
-                    <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+                    <div className="mt-5 md:mt-10 flex flex-wrap items-center justify-center gap-4">
                         <Link
                             href="/contact-us"
                             className="group inline-flex items-center gap-5 rounded-full bg-[var(--primary)] py-2 pl-7 pr-2 text-sm font-semibold text-white transition-all hover:bg-[var(--secondary)]"

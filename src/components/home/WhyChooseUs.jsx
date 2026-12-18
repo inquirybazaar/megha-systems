@@ -198,7 +198,7 @@ export default function WhyChooseUs() {
                                         {feature.number}
                                     </span>
 
-                                    <h3 className="mb-3 text-base font-semibold tracking-[-0.03em] text-[var(--text-primary)] sm:text-xl">
+                                    <h3 className="mb-3 text-lg font-semibold tracking-[-0.03em] text-[var(--text-primary)] sm:text-xl">
                                         {feature.title}
                                     </h3>
 
