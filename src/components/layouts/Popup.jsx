@@ -23,7 +23,7 @@ const SOCIAL_LINKS = [
     {
         icon: FaInstagram,
         label: "Instagram",
-        href: "https://www.instagram.com/megha_systems_restroomcubicles",
+        href: "https://www.instagram.com/megha_systems_toilet_cubicles",
     },
     {
         icon: FaFacebook,

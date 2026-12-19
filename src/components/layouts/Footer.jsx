@@ -38,7 +38,7 @@ const PRODUCT_LINKS = [
 
 const SOCIAL_LINKS = [
     { icon: FaLinkedin, label: "LinkedIn", href: "https://in.linkedin.com/company/meghasystems" },
-    { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/megha_systems_restroomcubicles" },
+    { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/megha_systems_toilet_cubicles" },
     // { icon: FaYoutube, label: "YouTube", href: "#" },
     { icon: FaFacebook, label: "Facebook", href: "https://www.facebook.com/meghasystems/" },
 ];
