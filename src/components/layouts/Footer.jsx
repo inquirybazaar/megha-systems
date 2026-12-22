@@ -70,10 +70,11 @@ function FooterLinkColumn({ title, links }) {
 export default function Footer() {
     const pathname = usePathname();
     const footerRef = useRef(null);
-    if (pathname.startsWith("/admin")) {
-        return null; // Don't render the navbar on admin or dashboard pages
-    }
+    const isAdmin = pathname.startsWith("/admin");
+
     useEffect(() => {
+        if (isAdmin) return;
+
         const ctx = gsap.context(() => {
             gsap.from(".footer-reveal", {
                 opacity: 0,
@@ -114,7 +115,11 @@ export default function Footer() {
         }, footerRef);
 
         return () => ctx.revert();
-    }, []);
+    }, [isAdmin]);
+
+    if (isAdmin) {
+        return null; // Don't render the footer on admin pages
+    }
 
     return (
         <footer
@@ -171,10 +176,8 @@ export default function Footer() {
                             </span>
                         </h2>
 
-                        <p className="mt-3 md:mt-6 max-w-[330px] text-[14px] md:leading-7 text-white/60">
-                            Designing durable, hygienic, and aesthetic restroom
-                            spaces for modern commercial and institutional
-                            environments.
+                        <p className="mt-3 md:mt-6 max-w-[330px] text-[14px] md:leading-6 text-white/60">
+                           Megha Systems specialises in the design, manufacturing and installation of toilet cubicles and washroom partitions for commercial, industrial and institutional spaces. Established in 2012, we focus on quality workmanship, practical designs and dependable restroom solutions.
                         </p>
 
                         {/* SOCIAL ICONS */}

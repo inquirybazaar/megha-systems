@@ -20,30 +20,30 @@ const FEATURES = [
     {
         number: "01",
         icon: ShieldCheck,
-        title: "Premium Quality",
+        title: "Quality-Focused Solutions",
         description:
-            "Durable materials and precision-engineered cubicle systems built for lasting performance.",
+            "We focus on suitable materials, dependable hardware and precise workmanship to deliver toilet cubicles designed for regular use.",
     },
     {
         number: "02",
         icon: BadgeCheck,
-        title: "Trusted Expertise",
+        title: "Experienced Leadership",
         description:
-            "Over 25 years of industry experience delivering reliable restroom solutions.",
+            "With over 25 years of industry experience behind our leadership, we understand the practical and technical aspects of restroom cubicle projects.",
     },
     {
         number: "03",
         icon: Wrench,
-        title: "Expert Installation",
+        title: "Professional Installation",
         description:
-            "Professional installation with careful attention to detail, finishing, and quality.",
+            "Our team pays attention to measurements, alignment, fittings and finishing to achieve a neat and functional installation.",
     },
     {
         number: "04",
         icon: Headphones,
-        title: "Dedicated Support",
+        title: "Complete Project Assistance",
         description:
-            "Complete assistance from planning and product selection to after-sales support.",
+            "From understanding your requirements and selecting products to manufacturing and installation, we assist throughout the project.",
     },
 ];
 
@@ -116,16 +116,16 @@ export default function WhyChooseUs() {
                             <span className="h-px w-9 bg-[var(--secondary)]" />
                         </div>
 
-                        <h2 className="why-reveal max-w-[650px] text-[clamp(2.8rem,5vw,5rem)] font-semibold leading-[1.06] tracking-[-0.055em] text-[var(--text-primary)]">
-                            Why People
+                        <h2 className="why-reveal max-w-[650px] text-[clamp(2.8rem,5vw,3rem)] font-semibold leading-[1.06] tracking-[-0.055em] text-[var(--text-primary)]">
+                          Why Choose Megha Systems
                             <br />
-                            Choose <span className="text-[var(--secondary)]">Us.</span>
+                            for Your Restroom 
+ <span className="text-[var(--secondary)]">{" "}Projects ?</span>
                         </h2>
 
-                        <p className="why-reveal mt-3 md:mt-6 max-w-[520px] text-sm md:leading-7 text-[var(--text-primary)] sm:text-base">
-                            At Megha Systems, we combine innovative designs,
-                            high-quality materials, and years of expertise to
-                            deliver dependable restroom cubicle solutions.
+                        <p className="why-reveal mt-3 md:mt-6 max-w-[520px] text-sm md:leading-6.5 text-[var(--text-primary)] sm:text-base">
+                            Selecting the right toilet cubicle manufacturer is an important part of creating a functional and well-planned washroom. At Megha Systems, we bring together industry experience, practical designs and professional installation to deliver solutions that meet different project requirements.
+
                         </p>
 
                         {/* IMAGE */}
@@ -202,7 +202,7 @@ export default function WhyChooseUs() {
                                         {feature.title}
                                     </h3>
 
-                                    <p className="max-w-[230px] text-xs md:leading-6 text-[var(--text-primary)] sm:text-sm">
+                                    <p className="max-w-[230px] text-xs md:leading-5.5 text-[var(--text-primary)] sm:text-sm">
                                         {feature.description}
                                     </p>
 
@@ -214,6 +214,16 @@ export default function WhyChooseUs() {
                     </div>
                 </div>
             </div>
+
+               {/* CLOSING LINE */}
+                <div className="why-reveal mt-12 lg:mt-16 border-t border-[var(--secondary)]/20 pt-6 lg:pt-8">
+                    <p className="mx-auto max-w-[1000px] text-center text-sm sm:text-base  leading-relaxed text-[var(--text-primary)]">
+                        At Megha Systems, our focus is not just on
+                        manufacturing toilet cubicles but on delivering
+                        restroom solutions that work well for the spaces
+                        they are designed for.
+                    </p>
+                </div>
 
             {/* VIDEO MODAL */}
             {videoOpen && (

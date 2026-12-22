@@ -2,9 +2,10 @@ import { allProducts } from "@/utils/data";
 import AllProductsClient from "./Products";
 
 export const metadata = {
-    title: "Our Products | Megha Systems",
+    title: "Toilet Cubicles & Restroom Partitions | Megha Systems",
     description:
-        "Explore premium toilet cubicle partitions and restroom solutions by Megha Systems for commercial and institutional spaces.",
+        "Explore toilet cubicles by Megha Systems. Discover Classic, Luxe, Kids and Urinal Partition ranges designed for modern commercial washrooms.",
+    keywords:["Toilet Cubicles"]
 };
 
 export default function ProductsPage() {

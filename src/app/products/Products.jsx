@@ -21,6 +21,7 @@ import {
     Sparkles,
     X,
 } from "lucide-react";
+import Popup from "@/components/layouts/Popup";
 
 const PER_PAGE = 9;
 
@@ -34,6 +35,7 @@ const formatPrice = (price) =>
 export default function AllProductsClient({ categories = [] }) {
     const heroRef = useRef(null);
     const productsRef = useRef(null);
+    const [quoteOpen, setQuoteOpen] = useState(false);
 
     const [selectedCategory, setSelectedCategory] = useState("all");
     const [search, setSearch] = useState("");
@@ -237,10 +239,8 @@ export default function AllProductsClient({ categories = [] }) {
     }, [selectedCategory, search, sortBy, currentPage, view]);
 
     useEffect(() => {
-        const handleHashChange = () => {
-            const slug = decodeURIComponent(
-                window.location.hash.slice(1)
-            );
+        const applyHash = (hash) => {
+            const slug = decodeURIComponent(hash.slice(1));
 
             const validCategory = categories.some(
                 (category) => category.slug === slug
@@ -264,12 +264,43 @@ export default function AllProductsClient({ categories = [] }) {
             }
         };
 
+        const handleHashChange = () => applyHash(window.location.hash);
+
+        // next/link uses history.pushState, which doesn't fire "hashchange",
+        // so handle clicks on links to this page (navbar, footer) directly.
+        const handleLinkClick = (event) => {
+            if (
+                event.button !== 0 ||
+                event.metaKey ||
+                event.ctrlKey ||
+                event.shiftKey ||
+                event.altKey
+            ) {
+                return;
+            }
+
+            const link = event.target.closest?.("a[href]");
+
+            if (
+                !link ||
+                link.target === "_blank" ||
+                link.origin !== window.location.origin ||
+                link.pathname !== window.location.pathname
+            ) {
+                return;
+            }
+
+            applyHash(link.hash);
+        };
+
         handleHashChange();
 
         window.addEventListener("hashchange", handleHashChange);
+        document.addEventListener("click", handleLinkClick, true);
 
         return () => {
             window.removeEventListener("hashchange", handleHashChange);
+            document.removeEventListener("click", handleLinkClick, true);
         };
     }, [categories]);
 
@@ -326,9 +357,11 @@ export default function AllProductsClient({ categories = [] }) {
                                 </span>
                             </div>
 
-                            <h1 className="products-hero-reveal max-w-[900px] text-[clamp(3.5rem,7vw,7.5rem)] font-semibold leading-[0.98] tracking-[-0.065em]">
-                                Our <span className="text-white">Products.</span>
+                            <h1 className="products-hero-reveal max-w-[900px] text-[clamp(3.5rem,7vw,3.5rem)] font-semibold leading-[0.98] tracking-[-0.065em]">
+                                Our Toilet Cubicle & <span className="text-white">Restroom Partition Solutions.</span>
                             </h1>
+                            <p className="max-w-[700px] pt-5">Discover a range of thoughtfully designed toilet cubicles and restroom partition systems by Megha Systems. From durable commercial cubicles to premium restroom designs and specialised kids' washroom solutions, we offer options to suit different spaces, usage requirements and budgets.
+</p>
 
                             <button
                                 type="button"
@@ -406,8 +439,8 @@ export default function AllProductsClient({ categories = [] }) {
                         </div>
 
                         <p className="max-w-[420px] text-sm md:leading-7 text-[var(--text-secondary)]">
-                            Browse our selection of restroom partition systems
-                            and find the right solution for your space.
+                           Explore our collections and find the right solution for your project.
+
                         </p>
                     </div>
 
@@ -817,6 +850,60 @@ export default function AllProductsClient({ categories = [] }) {
                     )}
                 </div>
             </section>
+
+            {/* =====================================
+              CLOSING CTA
+          ===================================== */}
+            <section className="bg-[#f7f9f8] px-5 pb-12 pt-4 sm:px-8 md:pb-24 md:pt-8 lg:px-12">
+                <div className="mx-auto grid max-w-[1500px] overflow-hidden rounded-[26px] bg-[var(--primary)] text-white lg:grid-cols-[1.15fr_0.85fr]">
+                    <div className="p-6 sm:p-7">
+                        <h2 className="max-w-[620px] text-[clamp(1.8rem,3.4vw,3.2rem)] font-light leading-[1.12] tracking-[-0.04em]">
+                            Find the Right Toilet Cubicle{" "}
+                            <span className="font-serif italic text-[var(--secondary)]">
+                                for Your Space
+                            </span>
+                        </h2>
+
+                        <div className="mt-2 max-w-[620px] space-y-2 text-sm leading-7 text-white/75 md:mt-5 md:text-[15px]">
+                            <p>
+                                Every washroom has different requirements. Whether you are planning a corporate office, shopping mall, school, hotel, hospital or industrial facility, choosing the right toilet cubicle system makes a difference in functionality, privacy and overall appearance.
+                            </p>
+                            <p>
+                                At Megha Systems, we offer multiple toilet cubicle designs with different materials, structures, finishes and hardware options to suit your project requirements.
+                            </p>
+                            <p>
+                                Explore our collection or contact our team for assistance in selecting the right restroom partition solution.
+                            </p>
+                        </div>
+
+                        <button
+                            type="button"
+                            onClick={() => setQuoteOpen(true)}
+                            className="group mt-7 inline-flex items-center gap-6 rounded-full bg-[var(--secondary)] py-2 pl-6 pr-2 text-sm font-semibold text-white md:mt-10"
+                        >
+                            Get a Quote
+                            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-[var(--primary)] transition-transform duration-300 group-hover:rotate-45">
+                                <ArrowUpRight size={19} />
+                            </span>
+                        </button>
+                    </div>
+
+                    <div className="relative min-h-[260px] sm:min-h-[340px] lg:min-h-full">
+                        <Image
+                            src="/products/Premia.webp"
+                            alt="Premia toilet cubicles by Megha Systems"
+                            fill
+                            sizes="(min-width: 1024px) 45vw, 100vw"
+                            className="object-cover"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <Popup
+                isOpen={quoteOpen}
+                onClose={() => setQuoteOpen(false)}
+            />
         </main>
     );
 }

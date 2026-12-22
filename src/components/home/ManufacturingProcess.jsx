@@ -24,36 +24,36 @@ gsap.registerPlugin(ScrollTrigger);
 const STEPS = [
     {
         number: "01",
-        title: "Site & Measurements",
-        description: "We assess the site and take precise measurements to ensure accurate planning and optimal space utilization.",
+        title: "Site Inspection & Measurements",
+        description: "We assess the available space and take accurate measurements to plan the cubicle layout and make the best use of the washroom area.",
         icon: Ruler,
         illustration: 0,
     },
     {
         number: "02",
         title: "Material Selection",
-        description: "Select suitable panels, finishes, colors and hardware according to your project requirements.",
+        description: "Based on your requirements, we help select suitable panels, colours, finishes and hardware for the project.",
         icon: Layers3,
         illustration: 1,
     },
     {
         number: "03",
-        title: "Approval of Shop Drawings",
-        description: "Detailed shop drawings are prepared and shared for approval before manufacturing begins.",
+        title: "Shop Drawing Approval",
+        description: "Detailed shop drawings are prepared and shared for approval to ensure the proposed layout and specifications are aligned with the project requirements.",
         icon: ClipboardCheck,
         illustration: 3,
     },
     {
         number: "04",
-        title: "Production",
-        description: "Cubicles are manufactured with precision, quality checked and prepared for delivery to the project site.",
+        title: "Manufacturing & Quality Checks",
+        description: "Once the drawings are approved, the cubicles are manufactured according to the agreed specifications and checked before dispatch.",
         icon: Factory,
         illustration: 2,
     },
     {
         number: "05",
-        title: "Ready to Use",
-        description: "The cubicles are professionally installed and inspected, ensuring a functional restroom ready for use.",
+        title: "Professional Installation",
+        description: "Our installation team fits the cubicles, checks the hardware and finishing, and ensures that the restroom is ready for use.",
         icon: CheckCircle2,
         illustration: 5,
     },
@@ -334,18 +334,18 @@ export default function ManufacturingProcess() {
                         <span className="h-[2px] w-10 bg-[var(--secondary)]" />
                     </div>
 
-                    <h2 className="text-[clamp(2.4rem,4.5vw,4rem)] font-semibold leading-[1.07] tracking-[-0.055em]">
-                        How We Make
+                    <h2 className="text-[clamp(2.4rem,4.5vw,3rem)] font-semibold leading-[1.07] tracking-[-0.055em]">
+                        How We Design , Manufacture 
                         <br className="sm:hidden" />{" "}
                         <span className="text-[var(--secondary)]">
-                            Toilet Cubicles.
+                            and Install Toilet Cubicles
+
                         </span>
                     </h2>
 
-                    <p className="mx-auto mt-4 md:mt-2 max-w-[680px] text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
-                        From the first design to final installation, discover
-                        how Megha Systems transforms ideas into durable
-                        restroom solutions.
+                    <p className="mx-auto mt-4 md:mt-2 max-w-[880px] text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
+                      At Megha Systems, every project begins with understanding the space and its requirements. We follow a planned process to ensure that the selected toilet cubicle system is suitable for the project, from initial measurements to final installation.
+
                     </p>
                 </div>
 
@@ -438,7 +438,8 @@ export default function ManufacturingProcess() {
                             Have a restroom project in mind?
                         </p>
                         <p className="text-sm text-[var(--text-secondary)]">
-                            Let's build something exceptional together.
+                           Let's discuss your requirements and find the right toilet cubicle solution for your space.
+
                         </p>
                     </div>
 

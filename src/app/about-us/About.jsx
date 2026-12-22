@@ -46,7 +46,7 @@ const INDUSTRIES = [
         title: "Corporate Offices",
         category: "WORKSPACES",
         description:
-            "Modern and durable restroom cubicles designed for professional workplaces.",
+            "Modern toilet cubicle systems designed to complement professional workspaces while providing privacy, functionality and a clean appearance.",
         image: "/about/industry-corporate.webp",
         icon: BriefcaseBusiness,
     },
@@ -54,7 +54,7 @@ const INDUSTRIES = [
         title: "Educational Institutions",
         category: "EDUCATION",
         description:
-            "Safe, practical, and easy-to-maintain solutions for schools and universities.",
+            "Practical and easy-to-maintain restroom cubicles suitable for schools, colleges and universities.",
         image: "/about/industry-education.webp",
         icon: GraduationCap,
     },
@@ -62,7 +62,7 @@ const INDUSTRIES = [
         title: "Healthcare Facilities",
         category: "HEALTHCARE",
         description:
-            "Functional restroom partitions designed for demanding healthcare environments.",
+            "Functional washroom partition solutions designed to support organised and hygienic restroom environments.",
         image: "/about/industry-healthcare.webp",
         icon: Hospital,
     },
@@ -70,7 +70,7 @@ const INDUSTRIES = [
         title: "Hotels & Hospitality",
         category: "HOSPITALITY",
         description:
-            "Premium cubicle systems that complement refined hospitality interiors.",
+            "Well-designed restroom cubicles that complement the interiors and overall appearance of hotels and hospitality spaces.",
         image: "/about/industry-hotel.webp",
         icon: Hotel,
     },
@@ -78,7 +78,7 @@ const INDUSTRIES = [
         title: "Shopping Malls",
         category: "RETAIL",
         description:
-            "High-performance restroom solutions for busy retail environments.",
+            "Durable restroom partition systems designed for busy retail environments with regular visitor traffic.",
         image: "/about/industry-mall.webp",
         icon: ShoppingBag,
     },
@@ -86,7 +86,7 @@ const INDUSTRIES = [
         title: "Public Infrastructure",
         category: "PUBLIC SPACES",
         description:
-            "Robust cubicle systems built for high-traffic public facilities.",
+            "Functional and dependable toilet cubicle solutions for public facilities and high-traffic environments.",
         image: "/about/industry-public.webp",
         icon: Landmark,
     },
@@ -253,7 +253,7 @@ export default function About() {
                         fill
                         priority
                         sizes="100vw"
-                        unoptimized 
+                        unoptimized
                         className="object-cover"
                     />
                 </div>
@@ -292,19 +292,20 @@ export default function About() {
 
                         {/* Heading */}
                         <h1 className="about-hero-item text-[clamp(3.4rem,7vw,7rem)] font-semibold leading-[1.02] tracking-[-0.04em]">
-                            Spaces Designed
+                            Building Better
+
                             <br />
                             <span className="text-[#fff]">
-                                To Last.
+                                Restroom Spaces.
                             </span>
                         </h1>
 
                         {/* Description */}
-                        {/* <p className="about-hero-item mt-7 max-w-[620px] text-sm leading-8 text-white/80 sm:text-base lg:text-lg">
-                            Since 2012, creating modern, durable, and thoughtfully
-                            engineered restroom cubicle solutions for spaces that
-                            matter.
-                        </p> */}
+                        <p className="about-hero-item mt-7 max-w-[920px] text-sm leading-7 text-white/80 sm:text-base lg:text-lg">
+                            At Megha Systems, we believe every well-designed space deserves a washroom that matches its quality. Since 2012, we have been designing, manufacturing and installing toilet cubicles and restroom partition systems for commercial and institutional environments.
+                            With experienced leadership, a dedicated team and a commitment to quality, we create practical restroom solutions that combine durability, functionality and modern design.
+
+                        </p>
 
                         {/* Buttons */}
                         <div className="about-hero-item mt-10 flex items-center justify-start sm:gap-4 gap-2">
@@ -339,7 +340,7 @@ export default function About() {
 
             <section
                 id="who-we-are"
-                className="about-who relative py-7 sm:py-12 lg:py-16"
+                className="about-who relative py-7 sm:py-12 "
             >
                 <div className="mx-auto grid max-w-[1500px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20 lg:px-12">
                     {/* LEFT VIDEO */}
@@ -400,7 +401,7 @@ export default function About() {
                                     Precision In Every Detail
                                 </p>
                                 <p className="mt-2 text-xl font-semibold">
-                                    Built <br className="md:hidden" /> With <br  className="md:hidden" /> Purpose.
+                                    Built <br className="md:hidden" /> With <br className="md:hidden" /> Purpose.
                                 </p>
                             </div>
                         </div>
@@ -441,17 +442,15 @@ export default function About() {
                         </h2>
 
                         <p className="about-reveal mt-5 text-base leading-6 text-[var(--text-primary)]">
-                            Established in 2012, Megha Systems is a trusted
-                            name in the design, manufacturing, and installation
-                            of toilet cubicle partitions.
+                            Megha Systems is a toilet cubicle manufacturing and installation company established in 2012. We specialise in designing and delivering restroom cubicle systems and washroom partitions for a wide range of commercial, industrial and institutional environments.
+                            Under the leadership of Mr. Rakesh Talwar, who brings over 25 years of industry experience, we have developed a strong understanding of the requirements involved in creating functional and dependable washroom spaces.
+
+
                         </p>
 
                         <p className="about-reveal mt-2 text-sm leading-6 text-[var(--text-secondary)]">
-                            Led by Mr. Rakesh Talwar, with more than 25 years
-                            of industry experience, we specialize in complete
-                            restroom solutions for commercial and institutional
-                            environments. Our focus remains on quality,
-                            precision, and lasting performance.
+                            From selecting suitable materials and planning layouts to manufacturing and professional installation, we focus on every detail that contributes to the quality of the finished product.
+                            Our approach is built around understanding each project's requirements and providing solutions that offer the right balance of appearance, practicality and long-term performance.
                         </p>
 
                         {/* STATS */}
@@ -507,21 +506,23 @@ export default function About() {
                             <div className="mb-2 flex items-center gap-3">
                                 <span className="h-px w-9 bg-[var(--secondary)]" />
                                 <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--secondary)]">
-                                    Where We Work
+                                    Industries We Serve
                                 </span>
                             </div>
 
-                            <h2 className="text-[clamp(2.8rem,5vw,5rem)] font-semibold leading-[1.05] tracking-[-0.045em]">
-                                Industries{" "}
+                            <h2 className="text-[clamp(2.8rem,5vw,3rem)] font-semibold leading-[1.05] tracking-[-0.045em]">
+                                Restroom Solutions for{" "}
                                 <span className="text-[var(--secondary)]">
-                                    We Serve.
+                                    Every Environment.
                                 </span>
                             </h2>
 
-                            {/* <p className="mt-5 max-w-[600px] text-sm leading-7 text-[var(--text-secondary)] sm:text-base">
-                                Thoughtfully designed restroom cubicle solutions
-                                for diverse commercial and institutional environments.
-                            </p> */}
+                            <p className="mt-5 max-w-[1000px] text-sm leading-6 text-[var(--text-secondary)] sm:text-base">
+                                Different industries have different washroom requirements. A corporate office needs a professional appearance, while a school or public facility requires practical solutions that can handle regular usage.
+                                <br />
+                                At Megha Systems, we provide toilet cubicle and restroom partition solutions designed to suit the functional and design requirements of different environments.
+
+                            </p>
                         </div>
 
                         {/* Swiper navigation */}
@@ -585,7 +586,7 @@ export default function About() {
                                             src={industry.image}
                                             alt={industry.title}
                                             fill
-                                            unoptimized 
+                                            unoptimized
                                             sizes="(max-width: 640px) 85vw, (max-width: 1024px) 55vw, 35vw"
                                             className="object-cover transition-transform duration-700 group-hover:scale-110"
                                         />
@@ -701,18 +702,21 @@ export default function About() {
                         <span className="h-px w-9 bg-[var(--secondary)]" />
                     </div>
 
-                    <h2 className="text-[clamp(3rem,6vw,6rem)] font-semibold leading-[1] tracking-[-0.045em]">
-                        Your Vision.
+                    <h2 className="text-[clamp(3rem,6vw,4rem)] font-semibold leading-[1] tracking-[-0.045em]">
+                        Your Vision.{" "}Our Expertise
                         <br />
                         <span className="text-[var(--secondary)]">
-                            Our Expertise.
+                            Let's Build Together.
                         </span>
                     </h2>
 
+                    <p className="mx-auto mt-7 max-w-[600px] text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
+                        Planning a new commercial washroom or looking to upgrade an existing restroom? Megha Systems is here to help you find the right toilet cubicle and washroom partition solutions for your project.
+
+                    </p>
                     <p className="mx-auto mt-7 max-w-[600px] text-sm md:leading-8 text-[var(--text-secondary)] sm:text-base">
-                        Planning a new restroom project or upgrading an
-                        existing space? Let's create something exceptional
-                        together with quality cubicle solutions built to last.
+                      Let's discuss your project and take the first step towards creating a better restroom space.
+
                     </p>
 
                     <div className="mt-5 md:mt-10 flex flex-wrap items-center justify-center gap-4">

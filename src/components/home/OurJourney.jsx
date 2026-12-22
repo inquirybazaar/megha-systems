@@ -16,55 +16,55 @@ gsap.registerPlugin(ScrollTrigger);
 const JOURNEY = [
   {
     year: "2026",
-    label: "Today & Beyond",
+    label: "Continuing to Build Better Spaces",
     title: "Continuing to Build Better Spaces",
     description:
-      "Megha Systems continues to focus on innovative restroom cubicle solutions, quality workmanship, and dependable project delivery.",
+      "Moving forward with a commitment to innovative restroom cubicle solutions, quality workmanship and dependable project delivery.",
     image: "/products/Kiddiez.webp",
     number: "01",
   },
   {
     year: "2024",
-    label: "Growing Stronger",
+    label: "Growing with Experience",
     title: "Expanding Our Capabilities",
     description:
-      "Continuing to improve product quality, manufacturing processes, and the solutions offered to our clients.",
+      "Building on our industry knowledge and delivering solutions for diverse restroom requirements.",
     image: "/products/duro pro toilet cubicles.webp",
     number: "02",
   },
   {
     year: "2022",
-    label: "Product Development",
+    label: "Strengthening Our Capabilities",
     title: "Solutions for Modern Spaces",
     description:
-      "Focusing on versatile cubicle systems suited to contemporary commercial and institutional requirements.",
+      "Continuing to improve our approach towards product selection, workmanship and installation.",
     image: "/products/Maxi Pro.webp",
     number: "03",
   },
   {
     year: "2020",
-    label: "Our Commitment",
+    label: "Moving Forward",
     title: "Designed for Lasting Performance",
     description:
-      "Maintaining a strong focus on precision, durability, material quality, and installation standards.",
+      "Maintaining our focus on practical designs, manufacturing quality and project execution.",
     image: "/products/Neo.webp",
     number: "04",
   },
   {
     year: "2018",
-    label: "Building Expertise",
+    label: "Expanding Our Experience",
     title: "Refining Our Craft",
     description:
-      "Strengthening our expertise in restroom partition design, manufacturing, and installation.",
+      "Continuing to work across different commercial and institutional environments.",
     image: "/products/product.png",
     number: "05",
   },
   {
     year: "2015",
-    label: "Early Development",
+    label: "Building Our Foundation",
     title: "Laying a Strong Foundation",
     description:
-      "Developing our approach to reliable restroom solutions and building lasting client relationships.",
+      "Strengthening our understanding of project requirements and developing our capabilities in restroom solutions.",
     image: "/products/Premia.webp",
     number: "06",
   },
@@ -73,7 +73,7 @@ const JOURNEY = [
     label: "The Beginning",
     title: "Where Our Story Began",
     description:
-      "Megha Systems was established with a vision to deliver high-quality toilet cubicle partitions for commercial and institutional spaces.",
+      "Megha Systems was established with a vision to provide quality toilet cubicle and restroom partition solutions.",
     image: "/products/Kiddiez Pro.webp",
     number: "07",
   },
@@ -323,22 +323,22 @@ export default function OurJourney() {
               <span className="h-px w-9 bg-[var(--secondary)]" />
 
               <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--secondary)]">
-                Our Story
+                Our Journey
               </span>
             </div>
 
-            <h2 className="text-[clamp(2.8rem,5vw,5.5rem)] font-semibold leading-[1.04] tracking-[-0.045em] text-[var(--primary)]">
-              Our{" "}
+            <h2 className="text-[clamp(2.8rem,5vw,4.5rem)] font-semibold leading-[1.04] tracking-[-0.045em] text-[var(--primary)]">
+              Growing Through {" "}
               <span className="text-[var(--secondary)]">
-                Journey.
+                Experience and Trust.
+
               </span>
             </h2>
           </div>
 
-          <p className="max-w-[450px] text-sm text-[var(--text-secondary)] sm:text-base md:leading-7">
-            From our foundation in 2012 to the present,
-            our story is shaped by craftsmanship, dedication,
-            and continuous improvement.
+          <p className="max-w-[450px] text-sm text-[var(--text-secondary)] sm:text-base md:leading-6">
+            Since establishing Megha Systems in 2012, we have continued to work towards delivering dependable toilet cubicle and restroom partition solutions. Over the years, our focus on product quality, project requirements and installation standards has remained at the centre of our work.
+
           </p>
         </div>
       </div>
@@ -454,9 +454,9 @@ export default function OurJourney() {
                     {activeJourney.year}
                   </p>
 
-                  <p className="text-xs font-semibold uppercase tracking-[0.25em] text-white/80">
+                  {/* <p className="text-xs font-semibold uppercase tracking-[0.25em] text-white/80">
                     {activeJourney.label}
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </div>
@@ -471,7 +471,7 @@ export default function OurJourney() {
                 </p>
 
                 <h3 className="max-w-[600px] text-[clamp(2rem,3.5vw,3.7rem)] font-semibold leading-[1.12] tracking-[-0.055em] text-[var(--primary)]">
-                  {activeJourney.title}
+                  {activeJourney.label}
                 </h3>
 
                 <p className="mt-3 max-w-[530px] text-sm text-[var(--text-secondary)] sm:text-base md:mt-6 md:leading-8">
@@ -524,7 +524,8 @@ export default function OurJourney() {
           ====================================== */}
           <div className="mt-5 flex items-center justify-between gap-4">
             <p className="text-xs uppercase tracking-[0.16em] text-[var(--text-secondary)]">
-              A journey of trust and excellence
+              A journey shaped by experience, built on trust and driven by the goal of creating better restroom spaces.
+
             </p>
 
             <span className="hidden text-xs font-semibold text-[var(--secondary)] sm:block">
