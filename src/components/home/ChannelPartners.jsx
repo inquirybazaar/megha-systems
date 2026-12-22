@@ -327,11 +327,11 @@ export default function ChannelPartners() {
 
                         <h2
                             id="channel-partners-title"
-                            className="partner-title text-[clamp(42px,5vw,50px)] font-semibold leading-[1.07] tracking-[-0.06em] text-[var(--primary)]"
+                            className="partner-title text-[clamp(42px,5vw,45px)] font-semibold leading-[1.07] tracking-[-0.06em] text-[var(--primary)]"
                         >
-                            Authorised{" "}
+                            Trusted Material{" "}
                             <span className="text-[var(--secondary)]">
-                                Channel Partner
+                                & Hardware Partners
                             </span>
                         </h2>
                     </div>

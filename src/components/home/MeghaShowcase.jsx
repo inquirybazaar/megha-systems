@@ -19,30 +19,30 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     number: "01",
-    title: "Design & Planning",
+    title: "Design & Space Planning",
     description:
-      "Smart, space-efficient restroom layouts tailored to your project requirements.",
+      "We help plan practical washroom layouts that make efficient use of available space while maintaining privacy and accessibility.",
     icon: Layers3,
   },
   {
     number: "02",
-    title: "Manufacturing",
+    title: "Toilet Cubicle Manufacturing",
     description:
-      "High-quality cubicle and partition systems built with premium materials.",
+      "We manufacture toilet cubicles using suitable materials and quality hardware to meet the requirements of different commercial and institutional environments.",
     icon: Settings2,
   },
   {
     number: "03",
-    title: "Installation",
+    title: "Professional Installation",
     description:
-      "Professional and precise installation for a seamless fit and finish.",
+      "Our installation team ensures accurate measurements, proper alignment and a neat finish for every cubicle.",
     icon: Wrench,
   },
   {
     number: "04",
     title: "After-Sales Support",
     description:
-      "Dedicated assistance to ensure long-term performance and peace of mind.",
+      "Our relationship doesn't end after installation. We remain available to assist with product-related queries and support requirements.",
     icon: Headset,
   },
 ];
@@ -274,9 +274,11 @@ export default function ServicesSection() {
             <span className="h-px w-9 bg-[var(--secondary)]" />
           </div>
 
-          <h2 id="services-title" className="text-[clamp(38px,5vw,60px)] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--primary)]">
-            Our Services
+          <h2 id="services-title" className="text-[clamp(28px,5vw,50px)] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--primary)]">
+           Complete Toilet Cubicle Solutions from Planning to Installation
+
           </h2>
+          <p className="hidden">At Megha Systems, we offer total toilet cubicle solutions under one roof. We collaborate with our clients to understand their space, requirements and project specs and then offer the correct solution. </p>
         </div>
 
         {/* Main 3-column layout */}
@@ -344,7 +346,7 @@ export default function ServicesSection() {
             href="/contact-us"
             className="group inline-flex items-center gap-5 rounded-xl bg-[var(--primary)] px-6 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-[var(--secondary)]"
           >
-            Get a Free Quote
+            Discuss Your Project
 
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 transition-transform duration-300 group-hover:translate-x-1">
               <ArrowRight size={17} />

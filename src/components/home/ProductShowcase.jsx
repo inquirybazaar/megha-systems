@@ -18,49 +18,40 @@ import "swiper/css";
 const products = [
     {
         id: 1,
-        name: "MAXI PRO",
+        name: "Maxi Pro Toilet Cubicles",
         category: "Premium Restroom Cubicles",
         description:
-            "A sophisticated restroom cubicle system designed for premium commercial environments, combining modern aesthetics with dependable performance.",
+            "Maxi Pro combines a strong aluminium structure, precision-fitted panels and durable hardware to create a dependable solution for high-usage commercial washrooms.",
         image: "/products/Neo.webp",
         href: "/products",
     },
     {
         id: 2,
-        name: "DURO PRO",
+        name: "Duro Pro Toilet Cubicles",
         category: "High-Performance Partitions",
         description:
-            "Engineered for demanding spaces, delivering exceptional durability, practical functionality, and a refined architectural finish.",
+            "Designed with stainless steel components and reinforced panel support, Duro Pro offers a practical and durable solution for demanding washroom environments.",
         image: "/products/duro pro toilet cubicles.webp",
         href: "/products",
     },
     {
         id: 3,
-        name: "KIDDIEZ",
+        name: "Kiddiez Toilet Cubicles",
         category: "Children's Restroom Solutions",
         description:
-            "Vibrant, functional cubicle systems designed to create safe, welcoming and engaging restroom spaces for children.",
+            "Designed for children's washrooms, Kiddiez combines a child-friendly approach with easy-to-maintain surfaces and practical functionality.",
         image: "/products/Kiddiez.webp",
         href: "/products",
     },
     {
         id: 4,
-        name: "BLACK MAXI",
+        name: "Black Maxi Toilet Cubicles",
         category: "Contemporary Cubicle Systems",
         description:
-            "Bold, minimal and architecturally distinctive restroom partitions for modern workplaces and commercial interiors.",
+            "Give your washroom a distinctive appearance with Black Maxi. Its matte black finish and PVD-coated stainless steel hardware create a modern and premium look.",
         image: "/products/Black Maxi.webp",
         href: "/products",
     },
-    // {
-    //     id: 5,
-    //     name: "CIELO",
-    //     category: "Designer Restroom Partitions",
-    //     description:
-    //         "A refined collection of restroom cubicles bringing together clean lines, premium finishes and long-lasting quality.",
-    //     image: "/products/Cielo.webp",
-    //     href: "/products",
-    // },
 ];
 
 export default function ProductShowcase() {
@@ -214,7 +205,7 @@ export default function ProductShowcase() {
 
                     <h2
                         key={`title-${activeIndex}`}
-                        className="product-reveal max-w-[600px] text-[clamp(54px,6vw,110px)] font-black uppercase leading-[0.94] tracking-[-0.06em]"
+                        className="product-reveal max-w-[600px] text-[clamp(54px,6vw,70px)] font-black uppercase leading-[0.94] tracking-[-0.06em]"
                     >
                         {activeProduct.name}
                     </h2>
@@ -228,7 +219,7 @@ export default function ProductShowcase() {
                             href={activeProduct.href}
                             className="group inline-flex items-center gap-3 rounded-full bg-[var(--secondary)] px-6 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-white hover:text-[var(--primary)]"
                         >
-                            Explore Product
+                            View All Toilet Cubicle Products
                             <ArrowUpRight
                                 size={18}
                                 className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"

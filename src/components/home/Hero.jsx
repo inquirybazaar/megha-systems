@@ -8,10 +8,10 @@ import { ArrowUpRight } from "lucide-react";
 import Popup from "../layouts/Popup";
 
 const typingTexts = [
-    "Modern Restroom Spaces.",
+    "Modern Washroom Solutions.",
     "Premium Toilet Cubicles.",
-    "Innovative Partition Systems.",
-    "Spaces Built to Last.",
+    "Smart Partition Systems.",
+    "Built for Everyday Performance.",
 ];
 
 export default function Hero() {
@@ -221,13 +221,14 @@ export default function Hero() {
                         </div>
 
                         {/* Main Heading */}
-                        <h1 className="hero-title text-center text-[clamp(46px,7vw,100px)] font-semibold leading-[1.04] tracking-[-0.055em]">
-                            Redefining Every Space.
+                        <h1 className="hero-title text-center text-[clamp(46px,7vw,70px)] font-semibold leading-[1.04] tracking-[-0.055em]">
+                           Toilet Cubicle Manufacturers in India
+
                         </h1>
 
                         {/* Typing Text */}
                         <div className="hero-typing mt-8 flex min-h-[80px] w-full items-start justify-center">
-                            <h2 className="max-w-[1000px] text-center text-[clamp(24px,3.5vw,52px)] font-medium leading-[1.25] tracking-[-0.035em] text-white">
+                            <h2 className="max-w-[1000px] text-center text-[clamp(24px,3.5vw,42px)] font-medium leading-[1.25] tracking-[-0.035em] text-white">
                                 <span aria-hidden="true">
                                     {reducedMotion ? typingTexts[0] : displayText}
                                 </span>
@@ -243,6 +244,9 @@ export default function Hero() {
                                 {typingTexts.join(" ")}
                             </span>
                         </div>
+
+                        <p className="hidden">Searching for dependable toilet producers in india? You'll see that mega systems evolves, fabricated, and installs eminent caliber toilet stalling and toiletries for positions, shopping meats, should, hospitals, mills, hotels, and commercial-grade premises. With a focus on quality materials, practical designs and precise installation, we create washroom solutions that offer privacy, durability and easy maintenance. 
+</p>
 
                         {/* CTA Buttons */}
                         <div className="mt-5 flex flex-wrap items-center justify-center gap-3 sm:gap-4">

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -14,45 +13,71 @@ import {
     Settings,
     Wrench,
     Headphones,
+    GraduationCap,
+    ClipboardCheck,
 } from "lucide-react";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const FAQS = [
     {
-        question: "What are toilet cubicle systems?",
+        question: "Where do we find bathroom stalls and what are they?",
         answer:
-            "Toilet cubicle systems are modular partition solutions designed to provide privacy, durability, and a modern appearance in commercial and institutional restrooms.",
+            "Toilet stalls are division systems that are used to provide distinct and private places in common washrooms. They are often installed in offices, shopping malls, schools, hospitals, hotels, factories, airports and other commercial institutions.",
         icon: Package,
     },
     {
-        question: "What materials do you use?",
+        question: "What are the bathroom stalls made out of?",
         answer:
-            "We offer durable cubicle solutions using materials selected for strength, moisture resistance, hygiene, and long-term performance.",
+            "Toilet cubicles can be made of materials such as compact laminate, aluminium, stainless steel and nylon, depending on the product range and project needs. Megha Systems has a range of alternatives in its Maxi, Duro, Neo and Kiddiez collections.",
         icon: Layers,
     },
     {
-        question: "Can I customise the design?",
+        question: "Can I get toilet cubicles customised to suit my washroom design?",
         answer:
-            "Yes. We provide a variety of colours, finishes, layouts, and configurations to suit your project requirements.",
+            "Yes. Depending on your chosen product range, you can select different colours, finishes, panel options and layouts to match your washroom interiors and available space.",
         icon: ShieldCheck,
     },
     {
-        question: "Do you provide installation?",
+        question: "Does Megha Systems do toilet cubicle installation?",
         answer:
-            "Yes. Our experienced team provides professional installation services with careful fitting and finishing.",
+            "Yes. Megha Systems also provides installation along with its toilet cubicle solutions. We will assist with measuring, planning, fitting and final installation.",
         icon: Settings,
     },
     {
-        question: "Are the cubicles easy to maintain?",
+        question: "Are washroom toilet cubicles appropriate for high traffic areas?",
         answer:
-            "Our cubicle systems are designed for easy cleaning and low maintenance, making them suitable for high-traffic spaces.",
+            "Yes. Toilet cubicle systems made from appropriate materials and sturdy hardware are suited for high traffic environments such as malls, workplaces, airports, schools and factories.",
         icon: Wrench,
     },
     {
-        question: "What is the warranty period?",
+        question: "What is the guarantee period on Megha Systems toilet cubicles?",
         answer:
-            "Warranty terms depend on the product and project specifications. Contact our team for details of the applicable coverage.",
+            "Warranty coverage will be determined by the product chosen and its relevant stipulations. Contact our team to confirm the warranty length and conditions for your chosen toilet cubicle series.",
+        icon: ShieldCheck,
+    },
+    {
+        question: "Which toilet cubicles are good for schools?",
+        answer:
+            "The Kiddiez and Kiddiez Pro lines are designed to answer the washroom needs for youngsters. Another alternative to consider, depending on the project’s specs, is Nylon Kiddiez.",
+        icon: GraduationCap,
+    },
+    {
+        question: "Are urinal modesty panels manufactured by Megha Systems?",
+        answer:
+            "Yes. Megha Systems makes urinal modesty panels that enable privacy in shared commercial and institutional washrooms.",
+        icon: Layers,
+    },
+    {
+        question: "How do I choose the correct toilet cubicle for my project?",
+        answer:
+            "The appropriate choice for you will depend on your washroom size, anticipated use, budget, design choices and material needs. Let our specialists assist you choose an appropriate product selection.",
+        icon: ClipboardCheck,
+    },
+    {
+        question: "How do I obtain a quotation for bathroom cubicles?",
+        answer:
+            "You can reach Megha Systems through the website, phone or WhatsApp. Share your project location, estimated measurements and requirements to obtain assistance with your query.",
         icon: Headphones,
     },
 ];
@@ -183,10 +208,10 @@ export default function FAQSection() {
                 </div>
 
                 {/* MAIN FAQ LAYOUT */}
-                <div className="faq-layout grid items-center gap-5 lg:grid-cols-[1fr_1.15fr_1fr] md:gap-6">
+                <div className="faq-layout grid items-center gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_minmax(0,1fr)] md:gap-6">
                     {/* LEFT FAQS */}
                     <div className="flex flex-col gap-3 md:gap-5">
-                        {FAQS.slice(0, 3).map((item, index) => (
+                        {FAQS.slice(0, 5).map((item, index) => (
                             <FAQCard
                                 key={item.question}
                                 item={item}
@@ -217,7 +242,7 @@ export default function FAQSection() {
                         {/* INNER IMAGE */}
                         <div className="relative z-10 h-[72%] w-[72%] overflow-hidden rounded-full border-[8px] border-white shadow-[0_20px_60px_rgba(0,0,0,0.13)]">
                             <Image
-                            unoptimized 
+                                unoptimized
                                 src="/products/Maxi.webp"
                                 alt="Modern teal restroom cubicle installation"
                                 fill
@@ -254,11 +279,11 @@ export default function FAQSection() {
 
                     {/* RIGHT FAQS */}
                     <div className="flex flex-col gap-3 md:gap-5">
-                        {FAQS.slice(3).map((item, index) => (
+                        {FAQS.slice(5).map((item, index) => (
                             <FAQCard
                                 key={item.question}
                                 item={item}
-                                index={index + 3}
+                                index={index + 5}
                                 active={active}
                                 onToggle={setActive}
                             />

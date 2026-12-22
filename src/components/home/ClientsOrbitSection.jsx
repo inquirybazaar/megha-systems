@@ -192,8 +192,8 @@ export default function ClientsOrbitSection() {
                     </h2>
 
                     <p className="mx-auto mt-4 text-sm md:leading-7 text-[var(--text-secondary)] sm:text-base">
-                        Trusted partnerships built through quality, precision,
-                        and dependable restroom cubicle solutions.
+                       Megha Systems has been working on washroom solutions for businesses across several verticals throughout the years. We have experience in commercial buildings, corporate offices, retail areas, hospitality facilities and industrial environments.
+
                     </p>
                 </div>
 
@@ -388,8 +388,7 @@ export default function ClientsOrbitSection() {
                         </h3>
 
                         <p className="mt-1 hidden max-w-[390px] text-[13px] text-[var(--text-secondary)] sm:block">
-                            Delivering durable, modern restroom cubicle solutions
-                            for commercial, corporate, and institutional spaces.
+                            We thank our clients for their faith and keep focusing on providing reliable toilet cubicle solutions for diverse project needs. 
                         </p>
                     </div>
                 </div>
@@ -427,7 +426,7 @@ export default function ClientsOrbitSection() {
                         href="/contact-us"
                         className="group inline-flex items-center gap-5 rounded-full bg-[var(--primary)] py-1.5 pl-6 pr-1.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[var(--secondary)]"
                     >
-                        Become Our Next Partner
+                         Become Our Next Project Partner
 
                         <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--secondary)] transition-all duration-300 group-hover:rotate-45 group-hover:bg-white group-hover:text-[var(--primary)]">
                             <ArrowUpRight size={19} />

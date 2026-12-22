@@ -26,7 +26,7 @@ const stats = [
         suffix: "+",
         background: "25",
         label: "Years of Excellence",
-        description: "Experience that defines quality.",
+        description: "Industry knowledge and expertise behind every project.",
         icon: Award,
     },
     {
@@ -35,7 +35,7 @@ const stats = [
         suffix: "+",
         background: "5K",
         label: "Projects Completed",
-        description: "Spaces transformed with precision.",
+        description: "Providing washroom solutions for commercial and institutional spaces.",
         icon: Building2,
     },
     {
@@ -44,7 +44,7 @@ const stats = [
         suffix: " Lakh+",
         background: "1L",
         label: "Cubicles Installed",
-        description: "Built for lasting performance.",
+        description: "Creating functional restroom spaces built for regular use.",
         icon: Layers3,
     },
     {
@@ -53,7 +53,7 @@ const stats = [
         suffix: "/7",
         background: "24",
         label: "Customer Support",
-        description: "Assistance when you need it.",
+        description: "Our team is available to assist with your enquiries and project requirements.",
         icon: Headset,
     },
 ];
@@ -114,7 +114,7 @@ function StatCard({ stat, startCount }) {
             </h4>
 
             {/* Description */}
-            <p className="relative z-10 mt-3 max-w-[220px] text-xs leading-6 text-[var(--text-secondary)] sm:text-sm">
+            <p className="relative z-10 mt-3 max-w-[250px] text-xs leading-6 text-[var(--text-secondary)] sm:text-sm">
                 {stat.description}
             </p>
 
@@ -208,8 +208,11 @@ export default function StatsSection() {
                 </div>
 
                 <h2 className="text-[clamp(28px,5vw,60px)] font-bold leading-[1.08] tracking-[-0.02em] text-[var(--primary)]">
-                    Numbers That Speak For Themselves.
+                    Experience and Quality You Can Count On
+
                 </h2>
+                            <p className="mx-auto w-full mt-5">Our experience and completed projects reflect our commitment to delivering reliable washroom partition solutions.</p>
+
             </div>
 
             {/* Four Stats Cards */}
@@ -254,6 +257,7 @@ export default function StatsSection() {
                 </Swiper>
 
             </div>
+
         </section>
     );
 }

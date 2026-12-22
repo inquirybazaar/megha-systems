@@ -251,16 +251,19 @@ export default function ProductShowcase2() {
 
             {/* Main Heading */}
             <h2 className="text-[38px] font-semibold leading-[1.08] tracking-[-0.04em] sm:text-[48px] lg:text-[60px] ">
-              Redefining
+             Toilet Cubicles Designed 
               <br />
-              Restroom Spaces.
+              for Every Space
             </h2>
+
+            <p className="hidden">
+              What makes this different is you need convenient cabins for an animated commercial installation or premium partitions for a luxurious inside, mega systems offers solutions match your position, design, and budget preferences. Here's the thing: the real advantage is each laundry way has different requirements and functionality combined with aesthetic appeal. Need to know the best part? Facing challenges? With this, you can have this.
+            </p>
 
             {/* Description */}
             <p className="mt-4 max-w-[390px] text-sm leading-6 text-white/60 lg:text-base">
-              Discover premium toilet cubicles and partition
-              systems designed for modern spaces, exceptional
-              durability and timeless aesthetics.
+              Let me break it down: our range of hellenic toilets, premium dream parties, children's kitchens and final fashion panels. Each serial is designed.
+
             </p>
 
             {/* CTA Button */}

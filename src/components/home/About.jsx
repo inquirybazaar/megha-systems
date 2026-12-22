@@ -153,7 +153,7 @@ export default function About() {
         <section
             ref={sectionRef}
             id="about"
-            className="relative isolate border border-gray-300 overflow-hidden bg-[var(--background)] py-8 sm:py-12 lg:py-15"
+            className="relative isolate border border-gray-300 overflow-hidden bg-[var(--background)] py-8 sm:py-14 "
         >
             {/* Architectural Blueprint Background */}
             <div className="pointer-events-none absolute inset-0 -z-10">
@@ -169,7 +169,7 @@ export default function About() {
                 <div className="absolute inset-0 bg-gradient-to-r from-[var(--background)]/10 via-[var(--background)]/25 to-[var(--background)]/50" />
             </div>
 
-            <div className="relative mx-auto grid max-w-[1500px] grid-cols-1 items-center sm:gap-14 gap-5 px-4 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-12 xl:gap-24">
+            <div className="relative mx-auto grid max-w-[1500px] grid-cols-1 items-center sm:gap-8 gap-5 px-4 sm:px-8 lg:grid-cols-2  lg:px-12 ">
                 {/* Left Side Images */}
                 <div className="relative min-w-0">
                     <div
@@ -222,24 +222,19 @@ export default function About() {
                     </div>
 
                     {/* Heading */}
-                    <h2 className="about-reveal max-w-[800px] text-[clamp(37px,4vw,66px)] font-semibold leading-[1] tracking-[-0.045em] text-[var(--primary)]">
-                        Toilet Cubicle Partition,
+                    <h2 className="about-reveal max-w-[950px] text-[clamp(37px,4vw,56px)] font-semibold leading-[1] tracking-[-0.045em] text-[var(--primary)]">
+                       A Trusted Toilet Cubicle Manufacturer
                         <br />
                         <span className="text-[var(--secondary)]">
-                            Built to Perform.
+                            with Industry Experience.
                         </span>
                     </h2>
 
                     {/* Description */}
                     <div className="about-reveal mt-5 md:mt-7 border-l-[3px] border-[var(--secondary)] pl-4 sm:pl-6">
                         <p className="text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
-                            Established in <strong className="text-[var(--primary)]">2012</strong>,
-                            Megha Systems has grown into a trusted name in
-                            toilet cubicle and restroom partition solutions.
-                            With expertise spanning design, manufacturing,
-                            and installation, we deliver complete washroom
-                            solutions built for modern commercial and
-                            institutional spaces.
+                            Since  <strong className="text-[var(--primary)]">2012</strong>,
+                            2012, Megha Systems has been providing durable toilet cubicle and washroom partition solutions for commercial, institutional and industrial areas
                         </p>
 
                         <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
@@ -247,12 +242,17 @@ export default function About() {
                             <strong className="text-[var(--primary)]">
                                 Mr. Rakesh Talwar
                             </strong>
-                            , with over 25 years of industry experience,
-                            our approach combines technical expertise,
-                            premium materials, innovative design, and
-                            meticulous execution. Every project reflects
-                            our commitment to quality, precision, and
-                            lasting performance.
+                             who offers over 25 years of industry expertise, our team knows the value of excellent workmanship, correct planning and reliable installation.
+
+                        </p>
+                        <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
+                          From the initial site survey and material selection to manufacture and final installation, we supervise every stage of the project with attention to detail.
+
+
+
+                        </p>
+                        <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
+                           Our mission is simple: to produce toilet cubicles that look attractive, operate well and match the everyday requirements of modern washrooms. 
                         </p>
                     </div>
 
@@ -288,7 +288,7 @@ export default function About() {
                             href="/about-us"
                             className="group inline-flex items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[var(--primary)]"
                         >
-                            More About Us
+                            Know More About Us
 
                             <ArrowUpRight
                                 size={18}
@@ -300,7 +300,7 @@ export default function About() {
                             href="/contact-us"
                             className="group inline-flex items-center justify-center gap-3 rounded-xl border border-[var(--primary)]/20 bg-white/60 px-6 py-4 text-sm font-semibold text-[var(--primary)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)] hover:text-[var(--secondary)]"
                         >
-                            Contact Us
+                            Contact Our Team
 
                             <ArrowRight
                                 size={18}
