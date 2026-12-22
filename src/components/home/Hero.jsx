@@ -173,7 +173,7 @@ export default function Hero() {
             <section
                 ref={heroRef}
                 id="home"
-                className="relative isolate flex min-h-[620px] min-h-[90svh] w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
+                className="relative isolate flex min-h-[620px] min-h-screen w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
             >
                 {/* Background Video */}
                 <div className="absolute inset-0 -z-20">
