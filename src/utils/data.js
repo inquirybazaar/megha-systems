@@ -1,3 +1,6 @@
+
+
+
 export const allProducts = [
     {
         categoryName: "CLASSIC RANGE",
@@ -7,16 +10,20 @@ export const allProducts = [
         description: "Cost-Effective Solutions with the Strength You Can Trust.",
         products: [
             {
-                name: "Black Maxi",
+                name: "Black Maxi Toilet Cubicles",
                 price: 12500,
                 oldPrice: 14000,
                 slug: "black-maxi",
                 image: "/products/Black Maxi.webp",
-                metaTitle: "Black Maxi Toilet Cubicles | Toilet Cubicle System",
+                metaTitle: "Black Maxi Toilet Cubicles | Premium Toilet Cubicle System",
                 metaDescription:
-                    "Black Maxi toilet cubicles combine premium PVD stainless steel hardware, modern design, durability, and corrosion resistance for high-traffic spaces.",
+                    "Explore Black Maxi toilet cubicles by Megha Systems, featuring matte black PVD hardware, Grade 316 stainless steel feet and durable aluminium profiles.",
+
+                keywords:"Black Maxi Toilet Cubicles" ,
+                tagline: "Premium Looks. Superior Strength. Everyday Performance.",
+
                 shortDescription:
-                    "The BLACK MAXI Series brings a bold, sophisticated look to modern washrooms with premium PVD-coated stainless steel hardware and a refined matte black finish. Engineered for high-traffic environments, it combines luxury aesthetics with strength, corrosion resistance, and lasting performance.",
+                    "Upgrade modern washroom interiors with Black Maxi Toilet Cubicles by Megha Systems. Designed to bring together contemporary aesthetics and dependable functionality, the BLACK MAXI Series features premium black PVD-coated stainless steel hardware, strong aluminium profiles and precision-engineered fittings.Built for commercial and high-traffic environments, this toilet cubicle system offers excellent structural stability, corrosion resistance and easy maintenance. Its distinctive hardware finish adds a sophisticated touch to any restroom, making it an ideal choice for offices, hotels, shopping malls and other commercial spaces.",
                 hardwareImg: "/hardware/blackmaxihardware22.webp",
                 rightImg: "/right/backmaxi.jpeg",
 
@@ -60,45 +67,77 @@ export const allProducts = [
                         speciallyAbled: "1815",
                     },
                 ],
+                minFeatures: [
+    {
+        icon: "ShieldCheck",
+        title: "Durable Construction",
+        sub: "Strong structure for everyday commercial use.",
+    },
+    {
+        icon: "Layers3",
+        title: "Premium Materials",
+        sub: "Quality stainless steel and aluminium components.",
+    },
+    {
+        icon: "Wrench",
+        title: "Easy Maintenance",
+        sub: "Practical design for convenient cleaning and upkeep.",
+    },
+    {
+        icon: "Sparkles",
+        title: "Modern Design",
+        sub: "A refined finish for contemporary washroom interiors.",
+    },
+],
 
-                keyFeatures: [
-                    {
-                        name: "Premium Black PVD Hardware",
-                        description:
-                            "High-grade stainless steel fittings with a matte Black PVD finish offer a distinctive appearance, enhanced durability, and excellent corrosion resistance.",
-                    },
-                    {
-                        name: "Exclusive Gold & Rose Gold Finishes",
-                        description:
-                            "Available in Gold and Rose Gold PVD, offering versatile options for luxury interiors and high-end architectural spaces.",
-                    },
-                    {
-                        name: "Grade 316 Stainless Steel Feet",
-                        description:
-                            "Adjustable Grade 316 stainless steel feet provide strong support, precise leveling, and 150 mm ground clearance for convenient cleaning.",
-                    },
-                    {
-                        name: "Strong Aluminium Profiles",
-                        description:
-                            "Durable aluminium profiles and a matching black top rail provide secure panel support, stability, and a refined visual finish.",
-                    },
-                ],
+                keyFeaturesTitle: "Why Choose Black Maxi Toilet Cubicles?",
+
+keyFeaturesDescription:
+    "The BLACK MAXI Series is designed for projects where visual appeal and reliable construction go hand in hand. Every component is selected to support stability, functionality and lasting performance in busy washroom environments.",
+
+keyFeatures: [
+    {
+        name: "Premium Black PVD Hardware",
+        description:
+            "High-quality stainless steel fittings with a premium black PVD coating provide an elegant appearance, enhanced surface durability and corrosion resistance.",
+    },
+    {
+        name: "Exclusive Gold & Rose Gold Finishes",
+        description:
+            "Personalise your washroom interiors with additional Gold and Rose Gold PVD hardware options, ideal for projects looking for a distinctive premium appearance.",
+    },
+    {
+        name: "Grade 316 Stainless Steel Adjustable Feet",
+        description:
+            "Grade 316 stainless steel adjustable feet provide reliable support and accurate levelling. The raised cubicle arrangement also makes routine floor cleaning more convenient.",
+    },
+    {
+        name: "Precision Aluminium Profiles",
+        description:
+            "Strong aluminium profiles and a matching black top rail help maintain panel alignment, structural stability and a consistent finish throughout the cubicle system.",
+    },
+],
             },
             {
-                name: "Maxi PRO",
+                name: "Maxi PRO Toilet Cubicles",
                 slug: "maxi-pro",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Maxi Pro.webp",
-                metaTitle: "Maxi PRO Toilet Cubicles | Modular Washroom Cubicles",
+                tagline: " Smart Design. Strong Structure. Lasting Performance.",
+
+                metaTitle: "Maxi PRO Toilet Cubicles | Commercial Washroom Partitions",
                 metaDescription:
-                    "Maxi PRO modular toilet cubicles combine aluminium construction, stainless steel hardware, flexible door configuration, and reliable commercial performance.",
+                    "Explore Maxi PRO toilet cubicles by Megha Systems, featuring a durable aluminium structure, precision-fitted panels and quality stainless steel hardware.",
+
+                keywords: "Maxi PRO Toilet Cubicles",
+
                 shortDescription:
-                    "The MAXI PRO Series is a practical and durable toilet cubicle partition designed for modern commercial washrooms. With a stable aluminium structure, precision-fitted panels, flexible door configuration, and reliable stainless steel hardware, MAXI PRO delivers privacy, comfort, and dependable everyday performance.",
+                    "The MAXI PRO Series by Megha Systems is designed for modern commercial washrooms that demand durability, functionality and a clean architectural appearance. Featuring a sturdy aluminium structure, precision-fitted panels and reliable stainless steel hardware, this toilet cubicle system offers a well-balanced combination of strength and style.Built to support everyday usage in busy washroom environments, Maxi PRO provides dependable panel support, practical door configurations and a neat, contemporary finish. It is an ideal solution for offices, shopping malls, hotels and other commercial spaces.",
 
                 hardwareImg: "/hardware/maxprohardwar22.webp",
                 rightImg: "/right/max-pro-2.webp",
-                 hardwareImges: [
+                hardwareImges: [
                     "/hardware/maxi-pro-1.webp",
                     "/hardware/maxi-pro-2.webp",
                     "/hardware/maxi-pro-3.webp",
@@ -107,7 +146,30 @@ export const allProducts = [
                     "/hardware/maxi-pro-6.webp",
                     "/hardware/maxi-pro-7.webp",
                     "/hardware/maxi-pro-8.webp",
-                  
+
+                ],
+
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Stable aluminium framework for dependable support.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality panels and stainless steel hardware.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical design for everyday cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Clean aesthetics for contemporary washrooms.",
+                    },
                 ],
 
                 dimensions: [
@@ -141,40 +203,47 @@ export const allProducts = [
                     clearance: "100",
                 },
 
+                keyFeaturesTitle: "Why Choose Maxi PRO Toilet Cubicles?",
+
+                keyFeaturesDescription:
+                    "The MAXI PRO Series combines practical engineering with a modern finish to create restroom partitions suitable for demanding commercial environments.",
+
                 keyFeatures: [
                     {
-                        name: "Powder-Coated Aluminium Shoe Box",
+                        name: "Strong Aluminium Structure",
                         description:
-                            "The adjustable aluminium shoe box provides secure floor support while allowing precise leveling and stable cubicle installation.",
+                            "The sturdy aluminium framework provides reliable structural support and helps maintain the alignment of the cubicle panels.",
                     },
                     {
-                        name: "Natural Anodized Top Rail",
+                        name: "Precision-Fitted Panels",
                         description:
-                            "The aluminium top rail keeps the cubicle panels accurately aligned while providing structural stability and a clean, uniform appearance.",
+                            "Carefully fitted panels create a neat, uniform appearance while providing privacy and functionality for everyday washroom use.",
                     },
                     {
-                        name: "Secure Aluminium U-Channels",
+                        name: "Reliable Stainless Steel Hardware",
                         description:
-                            "Strong U-channels firmly connect the panels, creating a stable and well-supported cubicle structure for everyday commercial use.",
+                            "Quality stainless steel hardware supports smooth door operation and dependable performance during regular use.",
                     },
                     {
-                        name: "Complete Stainless Steel Hardware",
+                        name: "Flexible Door Configurations",
                         description:
-                            "Premium stainless steel accessories include hinges, adjustable feet, coat hooks, lock sets, and latch indicators for reliable performance.",
+                            "Practical door configuration options allow the cubicle system to accommodate different washroom layouts and project requirements.",
                     },
                 ],
             },
             {
-                name: "Duro",
+                name: "Duro Toilet Cubicles",
                 slug: "duro",
                 price: 12500,
                 oldPrice: 14000,
                 image: "/products/Duro-Toilet-Cubicles.webp",
-                metaTitle: "Duro Toilet Cubicles | Durable Stainless Steel Cubicles",
+                tagline: "Strong Construction. Reliable Performance. Lasting Value.",
+
+                metaTitle: "Duro Toilet Cubicles | Stainless Steel Restroom Partitions",
                 metaDescription:
-                    "Duro toilet cubicles feature Grade 316 stainless steel supports, secure panel connections, and practical floor clearance for demanding washrooms.",
+                    "Explore Duro toilet cubicles by Megha Systems, featuring Grade 316 stainless steel supports, reinforced panel connections and durable construction.",
                 shortDescription:
-                    "The DURO Series is engineered for strength, stability, and long-term performance. With Grade 316 stainless steel supports, secure floor anchoring, and reinforced panel connections, DURO provides a robust restroom partition for demanding commercial washrooms.",
+                    "The DURO Series by Megha Systems is designed for commercial washrooms that require strength, stability and dependable everyday performance. Built with Grade 316 stainless steel supports, secure floor anchoring and reinforced panel connections, these toilet cubicles offer a robust structure for demanding environments.Combining durable hardware with attractive wood-finish panels and a clean, professional appearance, Duro creates a practical balance between functionality and aesthetics. It is a suitable choice for offices, hotels, shopping malls, educational institutions and other high-usage facilities.",
                 hardwareImg: "/hardware/duro-hardware.webp",
 
                 rightImg: "/right/duro22.webp",
@@ -223,50 +292,80 @@ export const allProducts = [
                     dimensions: "1000 X 1900",
                     clearance: "150/50",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong structural support for regular use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Grade 316 stainless steel support components.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical design for everyday cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Attractive finishes for contemporary interiors.",
+                    },
+                ],
+
+
+                keyFeaturesTitle: "Key Features of Duro Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The DURO Series focuses on structural strength, reliable hardware and practical design. Its carefully selected components help create a stable toilet cubicle system for busy commercial washrooms.",
 
                 keyFeatures: [
                     {
-                        name: "Grade 316 Stainless Steel Foot",
+                        name: "Grade 316 Stainless Steel Supports",
                         description:
-                            "Adjustable stainless steel feet provide strong support, precise leveling, and excellent resistance to demanding washroom conditions.",
+                            "Built with Grade 316 stainless steel support components, the Duro Series offers dependable structural support and excellent corrosion resistance.",
                     },
                     {
                         name: "Secure Floor Anchoring",
                         description:
-                            "Nylon plugs and stainless steel screws provide a firm connection to the floor for enhanced stability and reliable performance.",
+                            "The floor-anchored support arrangement helps maintain cubicle stability and keeps the structure properly positioned during regular use.",
                     },
                     {
-                        name: "Stainless Steel U-Channels",
+                        name: "Reinforced Panel Connections",
                         description:
-                            "Strong U-channels reinforce the divider and mid panels, creating a secure and durable cubicle structure.",
+                            "Strong panel connections provide additional structural support and help maintain proper alignment throughout the cubicle system.",
                     },
                     {
-                        name: "150/50 mm Floor Clearance",
+                        name: "Attractive Panel Finishes",
                         description:
-                            "Raised floor clearance allows easier cleaning, improved accessibility, and better movement around the cubicle.",
+                            "The combination of wood-inspired panel finishes and contrasting structural profiles gives the Duro Series a refined appearance that complements modern commercial interiors.",
                     },
                 ],
             },
             {
-                name: "Duro Pro",
+                name: "Duro Pro Toilet Cubicles",
                 slug: "duro-pro",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/duro pro toilet cubicles.webp",
-                metaTitle: "Duro Pro Toilet Cubicles | Stainless Steel Washroom System",
+                tagline:"Advanced Strength. Modern Design. Reliable Performance.",
+
+                metaTitle: "Duro Pro Toilet Cubicles | Commercial Restroom Partitions",
                 metaDescription:
-                    "Duro Pro toilet cubicles combine Grade 316 stainless steel supports, reinforced panels, and a stable top pipe system for commercial washrooms.",
+                    "Explore Duro Pro toilet cubicles by Megha Systems, featuring strong stainless steel construction, reinforced panel support and modern finishes.",
                 shortDescription:
-                    "The DURO PRO Series is engineered for strength, stability, and lasting performance in demanding washroom environments. Its stainless steel construction and reinforced panel support create a reliable toilet cubicle designed for everyday commercial use.",
+                    "The DURO PRO Series by Megha Systems is designed for commercial washrooms that demand dependable construction and a contemporary appearance. Featuring stainless steel components and reinforced panel support, this toilet cubicle system offers the strength and stability needed for everyday commercial use.With its clean panel alignment, modern colour combinations and practical design, Duro Pro creates a well-balanced restroom environment that combines functionality with visual appeal. It is a suitable choice for offices, shopping malls, hotels, educational institutions and other high-usage facilities.",
 
                 hardwareImg: "/hardware/duro-hardware.webp",
                 rightImg: "/right/duro-pro.webp",
 
 
-                   hardwareImges: [
-                       "/hardware/duro-2.webp",
-                       "/hardware/duro-7.webp",
-                       "/hardware/duro-1.webp",
+                hardwareImges: [
+                    "/hardware/duro-2.webp",
+                    "/hardware/duro-7.webp",
+                    "/hardware/duro-1.webp",
                     "/hardware/duro-4.webp",
                     "/hardware/duro-5.webp",
                     "/hardware/duro-8.webp",
@@ -306,29 +405,56 @@ export const allProducts = [
                     dimensions: "1000 X 2000",
                     clearance: "150/50",
                 },
+                minFeatures: [
+    {
+        icon: "ShieldCheck",
+        title: "Durable Construction",
+        sub: "Reinforced structure for dependable everyday use.",
+    },
+    {
+        icon: "Layers3",
+        title: "Premium Materials",
+        sub: "Quality stainless steel components and fittings.",
+    },
+    {
+        icon: "Wrench",
+        title: "Easy Maintenance",
+        sub: "Practical surfaces for convenient cleaning.",
+    },
+    {
+        icon: "Sparkles",
+        title: "Modern Design",
+        sub: "Contemporary colours for attractive washroom interiors.",
+    },
+],
 
-                keyFeatures: [
-                    {
-                        name: "Grade 316 Stainless Steel Foot",
-                        description:
-                            "Adjustable Grade 316 stainless steel feet provide strong support, precise leveling, and excellent durability.",
-                    },
-                    {
-                        name: "Secure Floor Fixing",
-                        description:
-                            "Nylon plugs and stainless steel screws ensure firm floor anchoring for a stable and dependable cubicle structure.",
-                    },
-                    {
-                        name: "Stainless Steel U-Channels",
-                        description:
-                            "Reinforced U-channels provide additional support to the panels, improving structural strength and stability.",
-                    },
-                    {
-                        name: "150/50 mm Floor Clearance",
-                        description:
-                            "The raised base allows easier cleaning, comfortable movement, and improved accessibility within the washroom.",
-                    },
-                ],
+               keyFeaturesTitle: "Key Features of Duro Pro Toilet Cubicles",
+
+keyFeaturesDescription:
+    "The Duro Pro Series combines strong construction with practical design details to deliver a dependable restroom partition system for commercial environments.",
+
+keyFeatures: [
+    {
+        name: "Strong Stainless Steel Construction",
+        description:
+            "Designed with stainless steel components to provide reliable support, structural strength and durability in regularly used washrooms.",
+    },
+    {
+        name: "Reinforced Panel Support",
+        description:
+            "The reinforced panel support system helps maintain cubicle stability and proper alignment, making it suitable for demanding commercial applications.",
+    },
+    {
+        name: "Reliable Hardware Components",
+        description:
+            "Quality hardware fittings support convenient door operation and dependable everyday functionality.",
+    },
+    {
+        name: "Modern Panel Finishes",
+        description:
+            "The combination of contemporary colours and clean panel detailing creates an attractive washroom appearance that complements modern commercial interiors.",
+    },
+],
             },
             {
                 name: "Cubic Doorz",
@@ -336,11 +462,13 @@ export const allProducts = [
                 price: 12500,
                 oldPrice: 14000,
                 image: "/products/Cubi Doorz.webp",
-                metaTitle: "Cubic Doorz | Compact Toilet Cubicle Door System",
+                metaTitle: "Cubi Doorz Toilet Cubicles | Compact Board Door Systems",
                 metaDescription:
-                    "Cubic Doorz offers slim, durable compact board doors with flexible hardware, privacy features, and easy installation for modern commercial spaces.",
+                    "Explore Cubi Doorz by Megha Systems, featuring 12 mm compact board doors, strong D-pole supports and flexible hardware for modern washrooms.",
+                keywords:"Cubi Doorz Toilet Cubicles" ,
+
                 shortDescription:
-                    "The CUBI DOORZ Series is a slim, durable door system designed to provide privacy and functionality across modern office and commercial spaces. With 12 mm compact board doors, strong D-pole supports, and flexible hardware options, it delivers a clean appearance with reliable everyday performance.",
+                    "The CUBI DOORZ Series by Megha Systems is designed for modern washrooms that require practical door solutions with a clean and contemporary appearance. Featuring 12 mm compact board doors, strong D-pole supports and flexible hardware options, this system combines functional design with dependable everyday performance.Its sleek door configuration and modern finish make it a suitable choice for commercial washrooms, corporate offices, hotels, shopping malls and institutional spaces. Designed with attention to privacy, usability and durability, Cubi Doorz offers a practical solution for modern restroom interiors",
 
                 hardwareImg: "/hardware/cubic-doorz-hardware.webp",
                 rightImg: "/right/cubic-doorz.webp",
@@ -354,7 +482,7 @@ export const allProducts = [
                     "/hardware/cubic-doorz-6.webp",
                     "/hardware/cubic-doorz-7.webp",
                     "/hardware/cubic-doorz-8.webp",
-                 
+
                 ],
 
                 dimensions: [
@@ -383,46 +511,75 @@ export const allProducts = [
                     dimensions: "900 X 1830",
                     clearance: "150",
                 },
+                minFeatures: [
+    {
+        icon: "ShieldCheck",
+        title: "Durable Construction",
+        sub: "Strong door support for regular use.",
+    },
+    {
+        icon: "Layers3",
+        title: "Premium Materials",
+        sub: "12 mm compact board door panels.",
+    },
+    {
+        icon: "Wrench",
+        title: "Easy Maintenance",
+        sub: "Practical surfaces for everyday upkeep.",
+    },
+    {
+        icon: "Sparkles",
+        title: "Modern Design",
+        sub: "Clean and contemporary door aesthetics.",
+    },
+],
 
-                keyFeatures: [
-                    {
-                        name: "12 mm Compact Board Doors",
-                        description:
-                            "Strong and durable compact board doors provide a robust solution for privacy-focused commercial spaces.",
-                    },
-                    {
-                        name: "Strong D-Pole Support",
-                        description:
-                            "Aluminium or nylon D-poles provide secure wall fixing and a slim, contemporary profile.",
-                    },
-                    {
-                        name: "Quiet & Smooth Operation",
-                        description:
-                            "Three-hinge construction with rubber lining enables smooth door movement while helping reduce operational noise.",
-                    },
-                    {
-                        name: "Flexible Hardware Options",
-                        description:
-                            "Available with stainless steel or nylon hardware, with nylon accessories offered in White, Grey, and Black.",
-                    },
-                ],
+               keyFeaturesTitle: "Key Features of Cubi Doorz Toilet Cubicle Systems",
+
+keyFeaturesDescription:
+    "The Cubi Doorz Series focuses on practical door construction, reliable support and modern aesthetics. Its carefully selected components make it a suitable option for commercial and institutional restroom environments.",
+
+keyFeatures: [
+    {
+        name: "12 mm Compact Board Doors",
+        description:
+            "Designed with 12 mm compact board doors, Cubi Doorz provides a sturdy and practical door solution for modern washroom partitions.",
+    },
+    {
+        name: "Strong D-Pole Supports",
+        description:
+            "The D-pole support arrangement provides structural support to the door system and contributes to a clean, organised installation.",
+    },
+    {
+        name: "Flexible Hardware Options",
+        description:
+            "Different hardware options allow the door system to be configured according to project requirements and functional preferences.",
+    },
+    {
+        name: "Modern Door Design",
+        description:
+            "The sleek door profile and contemporary colour options create a neat appearance that complements modern commercial washroom interiors.",
+    },
+],
             },
             {
-                name: "NEO",
+                name: "NEO Toilet Cubicles",
                 slug: "neo",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Neo.webp",
-                metaTitle: "NEO Modular Toilet Cubicles | Megha Systems",
+                metaTitle: "NEO Toilet Cubicles | Modular Commercial Washroom Partitions",
                 metaDescription:
-                    "NEO modular toilet cubicles combine compact laminate panels, aluminium components, adjustable nylon hardware, and contemporary design for commercial washrooms.",
+                    "Explore NEO toilet cubicles by Megha Systems, featuring compact laminate panels, aluminium supports and adjustable nylon legs for modern washrooms.",
+                tagline: "Smart Design. Strong Construction. Everyday Comfort.",
+                keywords: "NEO Toilet Cubicles ",
                 shortDescription:
-                    "The NEO Series is a modular toilet cubicle system designed for modern commercial and institutional washrooms. Combining durable compact laminate panels with aluminium supports, adjustable nylon legs, and practical hardware, NEO delivers a stable, stylish, and easy-to-install toilet cubicle for high-use spaces.",
+                    "The NEO Series by Megha Systems is a modular toilet cubicle system designed for modern commercial and institutional washrooms. Combining durable compact laminate panels with aluminium supports, adjustable nylon legs and practical hardware, NEO offers a well-balanced solution for everyday washroom requirements.Its clean panel design, stable construction and contemporary finish make it suitable for offices, shopping malls, educational institutions, hospitals and other high-usage environments. Designed with functionality and ease of installation in mind, NEO brings practicality and modern aesthetics together in one complete restroom partition system.",
 
                 hardwareImg: "/hardware/neo-hardware.webp",
                 rightImg: "/right/neo.webp",
 
-                    hardwareImges: [
+                hardwareImges: [
                     "/hardware/neo-1.webp",
                     "/hardware/neo-2.webp",
                     "/hardware/neo-3.webp",
@@ -431,7 +588,7 @@ export const allProducts = [
                     "/hardware/neo-6.webp",
                     "/hardware/neo-7.webp",
                     "/hardware/neo-8.webp",
-                 
+
                 ],
                 dimensions: [
                     {
@@ -462,54 +619,90 @@ export const allProducts = [
                     dimensions: "1550 X 2000",
                     clearance: "150",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Stable modular structure for regular use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Compact laminate panels and quality hardware.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical surfaces for convenient cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Clean aesthetics for contemporary washrooms.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of NEO Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The NEO Series combines modular construction, practical hardware and modern design to create a dependable toilet cubicle system for commercial and institutional spaces.",
+
                 keyFeatures: [
                     {
-                        name: "Adjustable Nylon Polyamide Legs",
+                        name: "Durable Compact Laminate Panels",
                         description:
-                            "Grade 6 adjustable nylon legs provide stable floor anchoring and precise leveling for a secure toilet cubicle partition.",
+                            "The NEO Series uses compact laminate panels designed to provide a strong and practical partition solution for regularly used washrooms.",
+                    },
+                    {
+                        name: "Strong Aluminium Supports",
+                        description:
+                            "Aluminium support components help maintain panel alignment and provide structural stability throughout the cubicle system.",
+                    },
+                    {
+                        name: "Adjustable Nylon PA-6 Legs",
+                        description:
+                            "Adjustable nylon PA-6 legs provide stable support and allow accurate levelling during installation. The floor-anchored arrangement helps keep the cubicle structure securely positioned.",
                     },
                     {
                         name: "Powder-Coated Aluminium Top Rail",
                         description:
-                            "The powder-coated aluminium top rail improves panel alignment and overall stability while adding a clean, contemporary finish.",
+                            "The Grade 6063 aluminium top rail helps maintain the alignment of the pilasters, creating a uniform and organised cubicle structure.",
                     },
                     {
-                        name: "Strong Aluminium Panel Supports",
+                        name: "Practical Hardware & Door Fittings",
                         description:
-                            "Durable aluminium supports ensure secure panel fixing and structural stability for long-lasting washroom cubicle performance.",
-                    },
-                    {
-                        name: "Nylon Hardware & Accessories",
-                        description:
-                            "The NEO system includes nylon hinges, coat hooks, lock sets, indicators, and adjustable feet, available in White, Grey, and Black.",
+                            "Carefully selected hardware components support secure panel connections and convenient everyday door operation.",
                     },
                 ],
+
             },
             {
-                name: "Maxi",
+                name: "Maxi Toilet Cubicles",
                 slug: "maxi",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Maxi.webp",
-                metaTitle: "Maxi Toilet Cubicles | Stainless Steel Washroom Cubicles",
+                metaTitle: "Maxi Toilet Cubicles | Premium Commercial Washroom Partitions",
                 metaDescription:
-                    "Maxi toilet cubicles combine stainless steel hardware, anodized aluminium profiles, adjustable supports, and durable construction for high-traffic washrooms.",
+                    "Explore Maxi toilet cubicles by Megha Systems, featuring stainless steel hardware, anodized aluminium profiles and adjustable feet for commercial washrooms.",
+                keywords: "Maxi Toilet Cubicles ",
+                tagline: "Premium Design. Reliable Strength. Lasting Performance.",
                 shortDescription:
-                    "The MAXI Series is a luxury toilet cubicle partition designed for commercial and high-traffic washrooms. Combining stainless steel hardware, anodized aluminium profiles, adjustable feet, and refined detailing, MAXI delivers exceptional stability, durability, and easy maintenance.",
+                    "The MAXI Series by Megha Systems is designed for commercial washrooms that demand a premium appearance, dependable construction and everyday functionality. Combining quality stainless steel hardware, anodized aluminium profiles and adjustable feet, these toilet cubicles offer excellent stability and a refined finish.With clean panel detailing and a contemporary design, Maxi creates an elegant and organised washroom environment. Its durable construction and easy-to-maintain surfaces make it a practical choice for corporate offices, hotels, shopping malls and other high-traffic commercial spaces.",
 
                 hardwareImg: "/hardware/maxi-hardware.webp",
                 rightImg: "/right/maxi.webp",
 
-                    hardwareImges: [
-                        "/hardware/maxi-pro-2.webp",
-                        "/hardware/maxi-pro-5.webp",
-                        "/hardware/maxi-pro-1.webp",
-                        "/hardware/maxi-pro-4.webp",
-                        "/hardware/maxi-pro-3.webp",
+                hardwareImges: [
+                    "/hardware/maxi-pro-2.webp",
+                    "/hardware/maxi-pro-5.webp",
+                    "/hardware/maxi-pro-1.webp",
+                    "/hardware/maxi-pro-4.webp",
+                    "/hardware/maxi-pro-3.webp",
                     "/hardware/maxi-pro-7.webp",
                     "/hardware/maxi-pro-6.webp",
-                 
-                 
+
+
                 ],
 
                 dimensions: [
@@ -550,59 +743,92 @@ export const allProducts = [
                     dimensions: "1000 X 1995",
                     clearance: "150/50",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Stable structure designed for regular commercial use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality stainless steel hardware and aluminium profiles.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical surfaces for convenient cleaning and upkeep.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Clean detailing for sophisticated washroom interiors.",
+                    },
+                ],
+                keyFeaturesTitle: "Key Features of Maxi Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The MAXI Series combines carefully selected materials, functional hardware and refined detailing to deliver a premium restroom partition solution for modern commercial environments.",
 
                 keyFeatures: [
                     {
-                        name: "Grade 304/316 Stainless Steel Feet",
+                        name: "Quality Stainless Steel Hardware",
                         description:
-                            "Adjustable stainless steel feet provide strong floor support, precise leveling, and 150 mm ground clearance for easier cleaning and maintenance.",
+                            "Durable stainless steel hardware supports reliable door operation and adds a refined touch to the overall cubicle design.",
                     },
                     {
                         name: "Anodized Aluminium Profiles",
                         description:
-                            "Natural anodized U-channels, F-channels, door stopper channels, and top rails provide secure panel fixing with a clean, contemporary finish.",
+                            "Anodized aluminium profiles provide structural support while creating a clean and consistent appearance across the cubicle installation.",
                     },
                     {
-                        name: "Stainless Steel Hardware",
+                        name: "Adjustable Support Feet",
                         description:
-                            "Premium stainless steel hinges, door knobs, locks, latch indicators, and screw inserts are built for reliable performance and long-term durability.",
+                            "Adjustable feet help achieve proper levelling and stable positioning, supporting a neat and accurately fitted cubicle structure.",
                     },
                     {
-                        name: "Acoustic Top Rail",
+                        name: "Refined Panel Detailing",
                         description:
-                            "The anodized aluminium top rail features noise-absorbing tape to help reduce sound and create a more comfortable washroom environment.",
+                            "Clean panel alignment and carefully finished edges create a sophisticated appearance that complements contemporary washroom interiors.",
+                    },
+                    {
+                        name: "Easy-to-Maintain Construction",
+                        description:
+                            "The practical cubicle design makes routine cleaning and maintenance convenient, making Maxi suitable for regularly used commercial washrooms.",
                     },
                 ],
             },
             {
-                name: "Luron",
+                name: "Luron Toilet Cubicles",
                 slug: "luron",
                 price: 12500,
                 oldPrice: 14000,
                 image: "/products/Luron.webp",
-                metaTitle: "Luron Toilet Cubicles | Stainless Steel Cubicle System",
+                tagline: " Elegant Design. Concealed Support. Lasting Performance.",
+
+                metaTitle: "Luron Toilet Cubicles | Premium Concealed Support System",
                 metaDescription:
-                    "Luron toilet cubicles combine Grade 316 stainless steel supports, concealed fixing, flexible door configuration, and durable hardware for modern washrooms.",
+                    "Explore Luron toilet cubicles by Megha Systems, featuring concealed supports, premium stainless steel construction and elegant wood-finish panels.",
                 shortDescription:
-                    "The LURON Series combines luxury stainless steel construction with thoughtful functionality for modern commercial washrooms. Its concealed support system, precise panel alignment, and flexible door configuration create a clean, stable, and durable toilet cubicle system.",
+                    "The LURON Series by Megha Systems brings together premium construction and thoughtful design to create sophisticated restroom spaces. Designed for modern commercial washrooms, this toilet cubicle system features a concealed support arrangement, precise panel alignment and flexible door configurations.Its combination of elegant wood-finish panels, contrasting dark profiles and quality stainless steel components creates a refined appearance while maintaining the strength and functionality required for everyday use.Luron is an excellent choice for corporate offices, premium hotels, shopping malls and commercial interiors looking for a modern and well-finished restroom partition solution.",
 
                 hardwareImg: "/hardware/luron-hardware.webp",
                 rightImg: "/right/luron.webp",
 
                 imgSpecs: {},
 
-                
-                    hardwareImges: [
-                        "/hardware/duro-5.webp",
-                        "/hardware/duro-6.webp",
-                        "/hardware/duro-7.webp",
-                        "/hardware/cubic-doorz-8.webp",
-                        "/hardware/duro-2.webp",
-                        "/hardware/duro-3.webp",
-                        "/hardware/duro-1.webp",
-                      
-                 
-                 
+
+                hardwareImges: [
+                    "/hardware/duro-5.webp",
+                    "/hardware/duro-6.webp",
+                    "/hardware/duro-7.webp",
+                    "/hardware/cubic-doorz-8.webp",
+                    "/hardware/duro-2.webp",
+                    "/hardware/duro-3.webp",
+                    "/hardware/duro-1.webp",
+
+
+
                 ],
 
                 dimensions: [
@@ -636,26 +862,59 @@ export const allProducts = [
                     { name: "HPL thickness", regular: "12", speciallyAbled: "12" },
                 ],
 
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong structural components for everyday performance.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality stainless steel components and refined panels.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical construction for convenient upkeep.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Elegant finishes for premium washroom interiors.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of Luron Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The Luron Series is designed for projects that demand a combination of premium aesthetics, functional construction and reliable performance. Its carefully planned support arrangement and refined panel detailing create a clean and organised washroom appearance.",
+
                 keyFeatures: [
                     {
-                        name: "Grade 316 Stainless Steel Shoe Box",
+                        name: "Concealed Support System",
                         description:
-                            "The robust SS shoe box provides strong floor support while maintaining a clean, concealed appearance and 100 mm floor clearance for easier cleaning.",
+                            "The concealed support arrangement creates a cleaner visual appearance by reducing the visibility of structural support components while maintaining a well-organised cubicle structure.",
                     },
                     {
-                        name: "Concealed L-Bracket Support",
+                        name: "Premium Stainless Steel Construction",
                         description:
-                            "A concealed L-bracket system securely anchors the mid and end pilasters, enhancing stability while keeping the structure visually refined.",
+                            "Quality stainless steel components provide dependable support and contribute to the overall durability and refined appearance of the system.",
                     },
                     {
-                        name: "Grade 304 Stainless Steel Top Rail",
+                        name: "Precise Panel Alignment",
                         description:
-                            "The top rail keeps all panels accurately aligned, creating a neat and uniform cubicle system.",
+                            "Carefully aligned panels create a uniform finish across the cubicle installation, enhancing the overall appearance of modern washroom interiors.",
                     },
                     {
-                        name: "Stainless Steel U-Channels",
+                        name: "Flexible Door Configurations",
                         description:
-                            "Durable U-channels securely connect the intermediate panels, adding strength and stability to the overall structure.",
+                            "Flexible door configuration options allow the Luron system to accommodate different washroom layouts and project requirements.",
+                    },
+                    {
+                        name: "Elegant Panel Finishes",
+                        description:
+                            "The combination of wood-inspired finishes and contrasting dark profiles gives Luron a sophisticated appearance suited to contemporary commercial interiors.",
                     },
                 ],
             },
@@ -667,7 +926,7 @@ export const allProducts = [
         slug: "luxe-range",
         image: "",
         title: "Luxe Cubicle System",
-        excerpt: "Premium Looks. Elevated Spaces.",
+        excerpt: "Modern Design. Floating Elegance. Smarter Hygiene",
         description: "Designed to Impress. Crafted for Premium Spaces.",
         products: [
             {
@@ -676,26 +935,27 @@ export const allProducts = [
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Cielo.webp",
-                metaTitle: "Cielo Ceiling-Hung Toilet Cubicles | Megha Systems",
+                metaTitle: "Cielo Toilet Cubicles | Premium Ceiling Hung Cubicle System",
                 metaDescription:
-                    "Cielo ceiling-hung toilet cubicles create a clean, floor-free washroom with easy cleaning, modern aesthetics, moisture resistance, and premium finishes.",
+                    "-Explore Cielo toilet cubicles by Megha Systems, featuring an innovative ceiling-hung design, floating appearance and easy-to-clean washroom spaces.",
+                tagline: "Premium Looks. Elevated Spaces",
                 shortDescription:
-                    "The CIELO Series brings a clean, floating aesthetic to modern washrooms with its innovative ceiling-hung design. With no floor contact, the system creates a seamless visual appearance while making floor cleaning easier, improving hygiene, and reducing maintenance.",
+                    "The CIELO Series by Megha Systems brings a new dimension to modern washroom interiors with its innovative ceiling-hung toilet cubicle design. Unlike conventional floor-supported systems, its suspended structure creates a clean, floating appearance while keeping the floor area free from cubicle supports.Designed for premium commercial and institutional spaces, Cielo combines contemporary aesthetics with practical functionality. Its floor-free design makes routine cleaning easier, supports better washroom hygiene and helps reduce maintenance efforts.With its sophisticated appearance and distinctive construction, Cielo is an ideal choice for luxury hotels, corporate offices, premium commercial buildings and modern hospitality spaces.",
 
                 hardwareImg: "/hardware/celio-hardware.webp",
                 rightImg: "/right/celio.webp",
 
                 hardwareImges: [
-                        "/hardware/celio-1.webp",
-                        "/hardware/duro-8.webp",
-                        "/hardware/celio-3.webp",
-                        "/hardware/duro-6.webp",
-                        "/hardware/duro-5.webp",
-                        "/hardware/duro-7.webp",
-                   
-                      
-                 
-                 
+                    "/hardware/celio-1.webp",
+                    "/hardware/duro-8.webp",
+                    "/hardware/celio-3.webp",
+                    "/hardware/duro-6.webp",
+                    "/hardware/duro-5.webp",
+                    "/hardware/duro-7.webp",
+
+
+
+
                 ],
 
                 dimensions: [
@@ -719,29 +979,61 @@ export const allProducts = [
                     dimensions: "900 X 1840",
                     clearance: "150",
                 },
+                minFeatures: [
+    {
+        icon: "ShieldCheck",
+        title: "Durable Construction",
+        sub: "Engineered for dependable everyday performance.",
+    },
+    {
+        icon: "Layers3",
+        title: "Premium Materials",
+        sub: "Quality materials for refined washroom interiors.",
+    },
+    {
+        icon: "Wrench",
+        title: "Easy Maintenance",
+        sub: "Floor-free design for convenient cleaning.",
+    },
+    {
+        icon: "Sparkles",
+        title: "Modern Design",
+        sub: "Elegant floating aesthetics for premium spaces.",
+    },
+],
 
-                keyFeatures: [
-                    {
-                        name: "Floor-Free Design",
-                        description:
-                            "Ceiling-supported cubicles create a clean, floating appearance while eliminating floor contact and reducing areas where dirt can accumulate.",
-                    },
-                    {
-                        name: "Ceiling-Supported Structure",
-                        description:
-                            "A strong box-up ceiling fixture provides secure structural support while maintaining the lightweight, seamless look of the cubicle system.",
-                    },
-                    {
-                        name: "Easy Floor Cleaning",
-                        description:
-                            "The floor-free construction allows uninterrupted cleaning beneath and around the cubicles, supporting better washroom hygiene.",
-                    },
-                    {
-                        name: "Moisture-Resistant Construction",
-                        description:
-                            "Designed for humid washroom environments, the system offers reliable performance with minimal maintenance.",
-                    },
-                ],
+               keyFeaturesTitle: "Key Features of Cielo Ceiling-Hung Toilet Cubicles",
+
+keyFeaturesDescription:
+    "The Cielo Series combines innovative installation design with contemporary aesthetics to create a premium restroom partition solution. Its distinctive ceiling-hung arrangement offers practical advantages while enhancing the overall appearance of modern washrooms.",
+
+keyFeatures: [
+    {
+        name: "Innovative Ceiling-Hung Design",
+        description:
+            "The Cielo system features a ceiling-supported cubicle arrangement that eliminates conventional floor contact, creating a distinctive floating appearance.",
+    },
+    {
+        name: "Floor-Free Installation",
+        description:
+            "With no cubicle supports touching the floor, the open floor area makes cleaning more convenient and helps maintain a neat washroom environment.",
+    },
+    {
+        name: "Improved Washroom Hygiene",
+        description:
+            "The unobstructed floor area allows easier access for routine cleaning, helping reduce dirt accumulation around conventional floor-supported fittings.",
+    },
+    {
+        name: "Premium Contemporary Appearance",
+        description:
+            "The clean panel design and sophisticated dark finish create a modern architectural look, making Cielo suitable for premium commercial and hospitality interiors.",
+    },
+    {
+        name: "Practical Everyday Functionality",
+        description:
+            "Designed to combine aesthetics with usability, the Cielo Series offers a distinctive washroom partition solution for modern commercial environments.",
+    },
+],
             },
             {
                 name: "Premia",
@@ -749,11 +1041,13 @@ export const allProducts = [
                 price: 12500,
                 oldPrice: 14000,
                 image: "/products/Premia.webp",
-                metaTitle: "Premia Luxury Toilet Cubicles | Premium Washroom Solutions",
+                metaTitle: "Premia Toilet Cubicles | Luxury Gold PVD Washroom Partitions",
+                tagline: "Premium Looks. Exceptional Craftsmanship. Elevated Spaces",
                 metaDescription:
-                    "Premia luxury toilet cubicles combine premium finishes, Gold PVD hardware, Grade 316 stainless steel components, privacy, and lasting performance.",
+                    "Explore Premia luxury toilet cubicles by Megha Systems, featuring premium Gold PVD hardware, Grade 316 stainless steel components and elegant finishes.",
+                keywords: "Premia Toilet Cubicles",
                 shortDescription:
-                    "The PREMIA Series is a luxury toilet cubicle created for premium commercial and residential washrooms. Combining refined finishes with robust construction, premium PVD hardware, and Grade 316 stainless steel components, PREMIA brings together elegance, privacy, and dependable everyday performance.",
+                    "The PREMIA Series by Megha Systems is designed to bring luxury and sophistication to modern washroom interiors. Featuring premium PVD-coated hardware, Grade 316 stainless steel components and refined finishes, this luxury toilet cubicle system combines elegant aesthetics with dependable construction.Its distinctive gold finish creates a striking visual appeal, making it an excellent choice for premium commercial spaces, luxury hotels and high-end interiors. Beyond its sophisticated appearance, Premia is designed to provide privacy, stability and reliable everyday performance.Choose Premia for a restroom partition solution that brings together premium design, quality materials and lasting functionality.",
                 hardwareImg: "/hardware/prema2.webp",
 
                 dimensions: [
@@ -784,27 +1078,59 @@ export const allProducts = [
                     dimensions: "1000 X 1980",
                     clearance: "150",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong components designed for dependable performance.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Grade 316 stainless steel and premium PVD hardware.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical construction for convenient upkeep.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Luxury Design",
+                        sub: "Elegant gold finish for premium washroom interiors.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of Premia Luxury Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The Premia Series combines premium materials, refined detailing and dependable construction to create an elegant restroom partition system for sophisticated commercial environments.",
 
                 keyFeatures: [
                     {
-                        name: "Gold PVD Stainless Steel Hardware",
+                        name: "Premium Gold PVD Hardware",
                         description:
-                            "Premium Gold PVD-coated hardware adds a sophisticated finish while providing excellent durability and corrosion resistance for demanding environments.",
+                            "Premium Gold PVD-coated hardware gives the Premia Series its distinctive luxury appearance while offering a durable and corrosion-resistant surface finish.",
                     },
                     {
-                        name: "Grade 316 Stainless Steel Shoe Box",
+                        name: "Grade 316 Stainless Steel Components",
                         description:
-                            "Grade 316 stainless steel components provide enhanced strength and resistance, supporting long-term performance in high-use washrooms.",
+                            "Grade 316 stainless steel components provide dependable support and excellent corrosion resistance, making the system suitable for demanding washroom environments.",
                     },
                     {
-                        name: "Premium Custom Finishes",
+                        name: "Refined Luxury Finish",
                         description:
-                            "Choose from a range of colours and finishes to complement modern, classic, and luxury interior concepts.",
+                            "The elegant gold appearance adds a sophisticated touch to restroom interiors, complementing premium architectural and interior design concepts.",
                     },
                     {
-                        name: "Built for High-Traffic Spaces",
+                        name: "Strong & Reliable Construction",
                         description:
-                            "Strong construction and premium components make PREMIA suitable for environments where durability and aesthetics need to work together.",
+                            "Carefully selected components and a thoughtfully designed cubicle structure provide stability, privacy and reliable everyday functionality.",
+                    },
+                    {
+                        name: "Practical Everyday Maintenance",
+                        description:
+                            "Designed to balance luxury with functionality, Premia offers a practical washroom partition solution for regularly used commercial spaces.",
                     },
                 ],
             },
@@ -814,11 +1140,12 @@ export const allProducts = [
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Rove.webp",
-                metaTitle: "Rove Wall-Hung Toilet Cubicles | Megha Systems",
+                metaTitle: "Rove Wall-Hung Toilet Cubicles | Premium Restroom Partitions",
                 metaDescription:
-                    "Rove wall-hung toilet cubicles offer a modern floor-free design with durable panels, corrosion-resistant hardware, easy cleaning, and multiple finish options.",
+                    "Explore Rove wall-hung toilet cubicles by Megha Systems, featuring heavy-duty wall brackets, floor-free design and easy-to-maintain restroom partitions.",
+                keywords: "Rove Wall-Hung Toilet Cubicles",
                 shortDescription:
-                    "The ROVE Series is a modern wall-hung Restroom Partition Cubicle designed to create a clean, open, and floor-free washroom environment. Supported by heavy-duty wall brackets, ROVE combines lightweight construction with durable materials, making cleaning easier while enhancing hygiene and visual appeal.",
+                    "The ROVE Series by Megha Systems is a modern wall-hung toilet cubicle system designed to create clean, open and functional washroom spaces. Supported by heavy-duty wall brackets, its innovative floor-free design eliminates conventional floor-supported cubicle structures, giving the restroom a neat and contemporary appearance.Combining lightweight construction with durable materials, Rove makes routine floor cleaning easier while helping maintain a cleaner and more organised washroom environment. Its distinctive floating design and modern panel finishes make it an excellent choice for premium commercial buildings, hotels, corporate offices and institutional spaces.Choose Rove for a contemporary restroom partition solution that brings together functionality, aesthetics and convenient maintenance.",
                 hardwareImg: "/hardware/rovehardware22.jpeg",
                 rightImg: "/right/rove.jpeg",
 
@@ -836,26 +1163,59 @@ export const allProducts = [
                     clearance: "150",
                 },
 
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Reliable materials for everyday commercial use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality components with a refined finish.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Floor-free design for convenient cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Floating aesthetics for contemporary interiors.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of Rove Wall-Hung Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The Rove Series combines innovative wall-supported construction with modern aesthetics to create a practical restroom partition solution. Its floor-free arrangement offers functional advantages while enhancing the overall washroom appearance.",
+
                 keyFeatures: [
                     {
-                        name: "Floor-Free Design",
+                        name: "Innovative Wall-Hung Design",
                         description:
-                            "With no floor contact, the wall-hung construction creates a clean floating appearance and allows easy access for floor cleaning.",
+                            "The Rove system features a wall-supported installation that creates a floating cubicle appearance without conventional floor-supported structures.",
                     },
                     {
-                        name: "Heavy-Duty Wall Support",
+                        name: "Heavy-Duty Wall Brackets",
                         description:
-                            "Strong wall-mounted brackets provide secure and stable support for reliable everyday performance.",
+                            "Designed with heavy-duty wall brackets to support the cubicle structure and provide a secure wall-mounted installation.",
                     },
                     {
-                        name: "Moisture-Resistant Panels",
+                        name: "Floor-Free Construction",
                         description:
-                            "Compact laminate and moisture-resistant panels are designed to withstand humid washroom conditions while maintaining their finish.",
+                            "The absence of conventional floor supports keeps the floor area unobstructed, making routine cleaning more convenient and helping maintain a neat washroom environment.",
                     },
                     {
-                        name: "Premium Hardware",
+                        name: "Lightweight & Durable Construction",
                         description:
-                            "Corrosion-resistant fittings provide dependable performance and complement the clean, modern design.",
+                            "The combination of lightweight construction and durable materials provides a practical solution for modern commercial restroom applications.",
+                    },
+                    {
+                        name: "Contemporary Panel Finishes",
+                        description:
+                            "The combination of contrasting panel colours and clean detailing creates a distinctive visual appearance that complements modern commercial interiors.",
                     },
                 ],
             },
@@ -870,16 +1230,17 @@ export const allProducts = [
         description: "Specially Built for Kids, Schools & Growing Minds.",
         products: [
             {
-                name: "Kiddiez",
+                name: "Kiddiez Toilet Cubicles",
                 slug: "kiddiez",
                 price: 12500,
                 oldPrice: 14000,
                 image: "/products/Kiddiez.webp",
-                metaTitle: "Kiddiez",
+                metaTitle: " Kiddiez Toilet Cubicles for Kids | School Washroom Partitions",
+                tagline: "Fun. Safe. Made for Little Ones.",
                 metaDescription:
-                    "Kiddiez Kids Toilet Cubicles | Modular Washroom SystemKiddiez modular toilet cubicles are designed for children’s washrooms, combining durable construction, practical hardware, easy maintenance, and clean design.",
+                    "Explore Kiddiez toilet cubicles by Megha Systems, featuring child-friendly designs, durable construction and practical washroom partitions for schools.",
                 shortDescription:
-                    "The KIDDIEZ Series is a thoughtfully designed modular toilet cubicle partition created for children’s washrooms. It combines durable construction, safe and practical hardware, easy maintenance, and a clean, friendly design for schools and other high-use spaces.",
+                    "The KIDDIEZ Series by Megha Systems is a thoughtfully designed toilet cubicle system created especially for children's washrooms. Combining a child-friendly design with durable construction and practical hardware, it provides a comfortable and functional restroom environment for young users.Featuring distinctive rounded door designs, attractive colour options and a practical modular structure, Kiddiez brings a welcoming appearance to school and institutional washrooms. Designed with everyday usability and convenient maintenance in mind, it is an ideal choice for schools, preschools, kindergartens and other child-focused facilities.Create washroom spaces that are welcoming, practical and thoughtfully designed for little ones with Kiddiez.",
 
                 slider: [
                     "/kids/kids1.webp",
@@ -925,41 +1286,74 @@ export const allProducts = [
                     dimensions: "1000 X 1500",
                     clearance: "150",
                 },
+                minFeatures: [
+    {
+        icon: "ShieldCheck",
+        title: "Durable Construction",
+        sub: "Designed for regular use in children's washrooms.",
+    },
+    {
+        icon: "Layers3",
+        title: "Quality Materials",
+        sub: "Practical materials and reliable hardware components.",
+    },
+    {
+        icon: "Wrench",
+        title: "Easy Maintenance",
+        sub: "Convenient design for everyday cleaning.",
+    },
+    {
+        icon: "Sparkles",
+        title: "Child-Friendly Design",
+        sub: "Rounded door profiles and attractive colours.",
+    },
+],
 
-                keyFeatures: [
-                    {
-                        name: "Adjustable Nylon Legs",
-                        description:
-                            "Strong, adjustable nylon legs provide secure floor anchoring, stable support, and easy leveling.",
-                    },
-                    {
-                        name: "Powder-Coated Aluminium Top Rail",
-                        description:
-                            "The top rail keeps panels properly aligned while adding structural stability and a neat, contemporary finish.",
-                    },
-                    {
-                        name: "Secure Aluminium U-Channels",
-                        description:
-                            "Durable U-channels firmly connect the panels for a stable and reliable cubicle structure.",
-                    },
-                    {
-                        name: "Child-Friendly Hardware",
-                        description:
-                            "Stainless steel coat hooks, door stoppers, privacy thumb-turns, and indicators provide practical functionality and easy everyday use.",
-                    },
-                ],
+             keyFeaturesTitle: "Key Features of Kiddiez Children's Toilet Cubicles",
+
+keyFeaturesDescription:
+    "The Kiddiez Series combines child-friendly aesthetics with practical construction to create functional washroom partitions for schools and children's facilities.",
+
+keyFeatures: [
+    {
+        name: "Child-Friendly Rounded Door Design",
+        description:
+            "The distinctive rounded door profile gives the Kiddiez Series a playful and welcoming appearance, making washroom spaces more inviting for young users.",
+    },
+    {
+        name: "Attractive Colour Options",
+        description:
+            "Bright and appealing panel colours help create a cheerful washroom environment suited to schools, preschools and kindergartens.",
+    },
+    {
+        name: "Durable Modular Construction",
+        description:
+            "The modular cubicle arrangement is designed to provide practical functionality and dependable performance in regularly used children's washrooms.",
+    },
+    {
+        name: "Practical Hardware Components",
+        description:
+            "Carefully selected hardware supports everyday door operation and the overall functionality of the cubicle system.",
+    },
+    {
+        name: "Easy-to-Maintain Design",
+        description:
+            "The practical panel arrangement makes routine cleaning and general washroom maintenance more convenient for facility managers and school staff.",
+    },
+],
             },
             {
-                name: "Kiddiez Pro",
+                name: "Kiddiez Pro Toilet Cubicles",
                 slug: "kiddiez-pro",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Kiddiez Pro.webp",
-                metaTitle: "Kiddiez Pro Kids Toilet Cubicles | Megha Systems",
+                metaTitle: "Kiddiez Pro Toilet Cubicles | Kids School Washroom Partitions",
                 metaDescription:
-                    "Kiddiez Pro kids toilet cubicles combine reinforced stainless steel construction, secure anchoring, child-friendly hardware, and durable washroom design.",
+                    "Explore Kiddiez Pro toilet cubicles by Megha Systems, featuring reinforced stainless steel construction, concealed anchoring and child-friendly designs.",
+                keywords: "Kiddiez Pro Toilet Cubicles",
                 shortDescription:
-                    "The KIDDIEZ PRO Series is a secure and durable modular washroom partition designed specifically for children’s washrooms. With reinforced stainless steel construction, concealed anchoring, and child-friendly hardware, it provides a safe, stable, and comfortable washroom environment.",
+                    "The KIDDIEZ PRO Series by Megha Systems is a specially designed modular toilet cubicle system for children's washrooms. Combining reinforced stainless steel construction, concealed anchoring and child-friendly hardware, it offers a practical and dependable solution for everyday use in educational and child-focused environments.Featuring distinctive rounded panel profiles and attractive colour combinations, Kiddiez Pro creates a cheerful and welcoming washroom atmosphere. Its thoughtfully designed construction focuses on stability, functionality and convenient maintenance, making it an excellent choice for schools, preschools, kindergartens and daycare facilities.Create colourful, comfortable and functional washroom spaces for children with Kiddiez Pro.",
                 slider: [
                     "/kids/kids1.webp",
                     "/kids/kids2.webp",
@@ -993,44 +1387,84 @@ export const allProducts = [
                     dimensions: "1000 X 1500",
                     clearance: "150",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Reinforced structure for regular everyday use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality stainless steel components and hardware.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical design for convenient cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Child-Friendly Design",
+                        sub: "Rounded profiles and attractive colour combinations.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of Kiddiez Pro Children's Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The Kiddiez Pro Series combines reinforced construction with thoughtful child-focused design to create functional washroom partitions for educational and institutional environments.",
 
                 keyFeatures: [
                     {
-                        name: "Secure Structural Support",
+                        name: "Reinforced Stainless Steel Construction",
                         description:
-                            "Strong L-brackets and floor anchor bolts provide reliable support for every pilaster, ensuring stability during everyday use.",
+                            "The system features reinforced stainless steel construction designed to provide dependable structural support and durability in regularly used children's washrooms.",
                     },
                     {
-                        name: "Concealed Stainless Steel Shoe Box",
+                        name: "Concealed Anchoring System",
                         description:
-                            "A 100 mm stainless steel shoe box neatly covers the floor anchor while providing a clean finish and additional structural support.",
+                            "The concealed anchoring arrangement helps create a neat and organised cubicle installation while keeping the supporting details less visible.",
                     },
                     {
-                        name: "Durable Panel Fixing",
+                        name: "Child-Friendly Hardware",
                         description:
-                            "Stainless steel U-channels and SS304 screw inserts securely connect the panels to the wall for lasting stability.",
+                            "Carefully selected hardware components support practical everyday door operation and the overall functionality of the cubicle system.",
                     },
                     {
-                        name: "Grade 304 / 316 Stainless Steel Options",
+                        name: "Rounded Panel Profiles",
                         description:
-                            "Available in Grade 304 or 316 stainless steel to suit different project requirements and environmental conditions.",
+                            "The distinctive rounded panel design creates a softer and more welcoming appearance, making the washroom environment visually appealing for children.",
+                    },
+                    {
+                        name: "Attractive Colour Combinations",
+                        description:
+                            "Bright yellow and contrasting dark finishes give Kiddiez Pro a playful and contemporary appearance suited to children's facilities.",
+                    },
+                    {
+                        name: "Practical Maintenance",
+                        description:
+                            "The thoughtfully designed cubicle arrangement makes routine cleaning and general washroom maintenance more convenient.",
                     },
                 ],
             },
             {
-                name: "Nylon Kiddiez",
-                slug: "nylon-kiddiez",
+                name: "Nylon Kiddiez Toilet Cubicles",
+                slug: "nylon-kiddiez-toilet-cubicles",
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/Nylon Kiddiez.webp",
 
-                metaTitle: "Nylon Kiddiez Kids Toilet Cubicles | Megha Systems",
+                metaTitle: "Nylon Kiddiez Toilet Cubicles | Kids Washroom Partitions",
+                tagline: " Fun. Colourful. Designed for Little Ones.",
 
                 metaDescription:
-                    "Nylon Kiddiez child-friendly toilet cubicles feature durable nylon components, modular construction, easy maintenance, multiple colour options, and secure washroom design for kids' facilities.",
+                    "Explore Nylon Kiddiez toilet cubicles by Megha Systems, featuring durable nylon components, colourful printed panels and child-friendly designs for schools.",
+
+                keywords: "Nylon Kiddiez Toilet Cubicles",
 
                 shortDescription:
-                    "The KIDDIEZ Series is a child-friendly modular toilet cubicle system designed for safe, comfortable, and hygienic washroom spaces. With durable nylon components, secure construction, easy installation, and practical maintenance features, it is ideal for schools, childcare centres, and other children's facilities.",
+                    "The NYLON KIDDIEZ Series by Megha Systems is a child-friendly modular toilet cubicle system designed to make children's washrooms more welcoming, colourful and functional. Featuring durable nylon components, practical hardware and attractive printed panel designs, it brings together everyday usability and playful aesthetics.With vibrant colours and engaging character-themed graphics, Nylon Kiddiez transforms ordinary washroom spaces into more cheerful environments for young children. Its practical construction, easy installation and convenient maintenance make it a suitable choice for schools, preschools, daycare centres and other children's facilities.Create washroom spaces that children feel comfortable using with the thoughtfully designed Nylon Kiddiez Series.",
 
                 image: "/products/kids2.webp",
 
@@ -1081,50 +1515,66 @@ export const allProducts = [
                 imgSpecs: {
                     clearance: "150",
                 },
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Quality nylon components for everyday use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Practical materials and reliable hardware.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Designed for convenient routine cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Colourful Design",
+                        sub: "Attractive graphics and playful themes.",
+                    },
+                ],
+
+                keyFeaturesTitle: "Key Features of Nylon Kiddiez Toilet Cubicles",
+
+                keyFeaturesDescription:
+                    "The Nylon Kiddiez Series combines practical construction with colourful, child-focused designs to create engaging washroom environments for schools and children's facilities.",
 
                 keyFeatures: [
                     {
-                        name: "Child-Friendly Design",
-                        description:
-                            "Thoughtfully designed dimensions and features create a comfortable, private, and user-friendly washroom experience for children.",
-                    },
-                    {
                         name: "Durable Nylon Components",
                         description:
-                            "Strong and lightweight nylon accessories provide reliable performance while offering flexibility in design and colour selection.",
+                            "The system incorporates durable nylon components designed to support everyday functionality and provide a practical solution for children's washroom environments.",
+                    },
+                    {
+                        name: "Colourful Printed Panel Designs",
+                        description:
+                            "Attractive character-themed graphics and vibrant colours bring personality to children's washrooms, creating a cheerful and engaging visual environment.",
+                    },
+                    {
+                        name: "Child-Friendly Appearance",
+                        description:
+                            "Thoughtfully designed panels and playful themes help make restroom spaces more welcoming and visually appealing for young users.",
+                    },
+                    {
+                        name: "Practical Modular Construction",
+                        description:
+                            "The modular cubicle arrangement allows the washroom layout to be planned according to available space and project requirements.",
                     },
                     {
                         name: "Easy Installation",
                         description:
-                            "Practical modular construction allows quick and efficient installation across different washroom layouts.",
+                            "Designed with practical components and a modular arrangement, Nylon Kiddiez offers a convenient installation approach for children's washroom projects.",
                     },
                     {
-                        name: "Easy to Clean",
+                        name: "Convenient Maintenance",
                         description:
-                            "Practical floor clearance and easy-to-maintain surfaces support everyday washroom hygiene and maintenance.",
-                    },
-                    {
-                        name: "Multiple Colour Options",
-                        description:
-                            "Nylon accessories are available in White, Grey, and Black to complement different washroom interiors.",
-                    },
-                    {
-                        name: "Aluminium Top Rail",
-                        description:
-                            "The cubicle system features a powder-coated aluminium top rail manufactured using Grade 6063-T5 aluminium alloy for reliable structural performance.",
-                    },
-                    {
-                        name: "Secure Panel Support",
-                        description:
-                            "Aluminium U-channels provide reliable panel support, while rear-wall and mid-pilaster fixing ensure secure panel installation.",
-                    },
-                    {
-                        name: "Three-Hinge Door Support",
-                        description:
-                            "Each door is supported by three hinges for stable and reliable everyday operation.",
+                            "The practical construction supports routine cleaning and general maintenance, making it suitable for regularly used educational facilities.",
                     },
                 ],
-
                 technicalSpecifications: [
                     {
                         name: "Coating",
@@ -1163,7 +1613,7 @@ export const allProducts = [
         categoryName: "URINAL PARTITIONS",
         slug: "pd-doors-and-urinal-partitions",
         title: "Doors & Urinal Partition System",
-        excerpt: "Complete Privacy. Seamless Design.",
+        excerpt: "Complete Privacy. Lasting Strength. Seamless Design.",
         description: "Complete Your Restroom with Smart Privacy",
         products: [
             {
@@ -1176,7 +1626,7 @@ export const allProducts = [
                 metaDescription:
                     "Stylish and durable urinal modesty panels made from high-quality compact-grade laminates with a strong phenolic core, ideal for high-traffic public restrooms.",
                 shortDescription:
-                    "Our Urinal Modesty Panels provide a stylish, durable, and hygienic privacy solution for modern public restrooms. Manufactured from high-quality compact-grade laminates with a strong phenolic core and a minimum thickness of 12 mm, these panels are designed for high-traffic environments. Available in multiple colours, finishes, and standard sizes, they offer excellent privacy, strength, easy maintenance, and long-lasting performance.",
+                    "The Urinal Modesty Panels by Megha Systems are designed to provide enhanced privacy and a clean, organised appearance in modern commercial washrooms. Manufactured using high-quality compact-grade laminate with a strong phenolic core and a minimum thickness of 12 mm, these panels offer a dependable solution for regularly used restroom environments.Combining durable construction with contemporary aesthetics, the panels are designed to withstand demanding everyday use while remaining easy to maintain. Available in multiple colours, finishes and standard sizes, they can complement different washroom interiors and architectural requirements.Whether for corporate offices, shopping malls, hotels or public facilities, Megha Systems offers urinal privacy partitions that bring together functionality, durability and a refined appearance.",
 
                 hardwareImg: "/hardware/box.webp",
                 shapes: "/hardware/door.webp",
@@ -1204,37 +1654,65 @@ export const allProducts = [
                         speciallyAbled: "550 × 1200 mm",
                     },
                 ],
+                minFeatures: [
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong compact laminate panel construction.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "12 mm compact-grade laminate with phenolic core.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Convenient upkeep for regularly used washrooms.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Clean finishes for contemporary restroom interiors.",
+                    },
+                ],
+
+
+                keyFeaturesTitle: "Key Features of Urinal Modesty Panels",
+
+                keyFeaturesDescription:
+                    "Megha Systems' Urinal Modesty Panels combine durable materials, practical functionality and contemporary design to provide effective privacy solutions for commercial and institutional washrooms.",
 
                 keyFeatures: [
                     {
-                        name: "Compact-Grade Laminate Construction",
+                        name: "12 mm Compact-Grade Laminate",
                         description:
-                            "Manufactured from high-quality compact-grade laminates with a strong phenolic core, providing excellent strength, durability, and resistance for demanding washroom environments.",
+                            "Manufactured using a minimum 12 mm thick compact-grade laminate, these panels offer a sturdy and dependable solution for commercial restroom applications.",
                     },
                     {
-                        name: "Multiple Sizes & Finishes",
+                        name: "Strong Phenolic Core",
                         description:
-                            "Available in standard sizes of 450 × 900 mm, 450 × 1200 mm, and 550 × 1200 mm, with a variety of colours and finishes to complement different washroom designs.",
+                            "The strong phenolic core construction provides a solid panel structure designed to support long-term performance in demanding washroom environments.",
                     },
                     {
-                        name: "Anti-Scratch & Anti-Fungal Options",
+                        name: "Enhanced Privacy",
                         description:
-                            "Optional anti-scratch and anti-fungal coatings improve surface durability and hygiene while making the panels easier to clean and maintain.",
+                            "Designed to create individual privacy zones between urinals, these panels help make shared restroom spaces more comfortable and organised.",
+                    },
+                    {
+                        name: "Multiple Colours & Finishes",
+                        description:
+                            "Available in a variety of colours and finishes, the panels can complement different interior styles and washroom design concepts.",
                     },
                     {
                         name: "Designed for High-Traffic Areas",
                         description:
-                            "The robust 12 mm minimum thickness and durable compact laminate construction make these panels suitable for public and high-traffic restroom environments.",
-                    },
-                    {
-                        name: "Privacy & Modern Appearance",
-                        description:
-                            "Designed to provide reliable user privacy while maintaining a clean, contemporary appearance that complements modern commercial washroom interiors.",
+                            "The compact laminate construction makes these panels suitable for frequently used commercial and public washrooms.",
                     },
                     {
                         name: "Easy Maintenance",
                         description:
-                            "Durable, hygienic surfaces are designed for regular cleaning and easy maintenance, helping washrooms maintain a fresh and professional appearance.",
+                            "The practical panel design supports convenient routine cleaning and maintenance, helping maintain a neat restroom environment.",
                     },
                 ],
             },

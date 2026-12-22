@@ -13,7 +13,7 @@ import {
     ChevronRight,
     Download,
     Expand,
-    Layers3,
+  
     Menu,
     MessageCircle,
     ShieldCheck,
@@ -23,6 +23,13 @@ import {
 } from "lucide-react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
+import {
+   
+    Layers3,
+  
+} from "lucide-react";
+
+
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -46,6 +53,12 @@ export default function SingleProductClient({
     const [activeImage, setActiveImage] = useState(0);
     const [lightboxOpen, setLightboxOpen] = useState(false);
     const [showAllSpecs, setShowAllSpecs] = useState(false);
+    const iconMap = {
+    ShieldCheck,
+    Layers3,
+    Wrench,
+    Sparkles,
+};
 
     const images = useMemo(() => {
         return [
@@ -194,7 +207,7 @@ export default function SingleProductClient({
                                             }`}
                                     >
                                         <Image
-                                        unoptimized 
+                                            unoptimized
                                             src={image}
                                             alt={`${product.name} view ${index + 1}`}
                                             fill
@@ -208,20 +221,19 @@ export default function SingleProductClient({
                             {/* MAIN IMAGE */}
                             <div className="order-1 sm:order-2">
                                 <div className="group relative aspect-[1.5/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#fff] sm:h-140 sm:w-full">
-                                   <Image
-    unoptimized
-    key={selectedImage}
-    src={selectedImage}
-    alt={product.name}
-    fill
-    priority={activeImage === 0}
-    sizes="(max-width: 1024px) 100vw, 55vw"
-    className={`transition-transform duration-700 group-hover:scale-101 ${
-        activeImage === images.length - 1
-            ? "object-contain"
-            : "object-cover"
-    }`}
-/>
+                                    <Image
+                                        unoptimized
+                                        key={selectedImage}
+                                        src={selectedImage}
+                                        alt={product.name}
+                                        fill
+                                        priority={activeImage === 0}
+                                        sizes="(max-width: 1024px) 100vw, 55vw"
+                                        className={`transition-transform duration-700 group-hover:scale-101 ${activeImage === images.length - 1
+                                                ? "object-contain"
+                                                : "object-cover"
+                                            }`}
+                                    />
 
                                     {/* DISCOUNT */}
                                     {discountPercent > 0 && (
@@ -287,17 +299,17 @@ export default function SingleProductClient({
                             </div>
 
                             {/* TITLE */}
-                            <h1 className="text-[clamp(3rem,5vw,5.8rem)] font-semibold leading-[0.98] tracking-[-0.055em]">
+                            <h1 className="text-[clamp(3rem,5vw,3.8rem)] font-semibold leading-[0.98] tracking-[-0.055em]">
                                 {product.name}
                             </h1>
 
                             {/* TAGLINE */}
                             <p className="mt-3 md:mt-4 text-lg font-medium text-white/80">
-                                {category.excerpt}
+                                {product.tagline || category.excerpt}
                             </p>
 
                             {/* DESCRIPTION */}
-                            <p className="mt-4 md:mt-6 max-w-[600px] text-sm md:leading-8 text-white/80 sm:text-base">
+                            <p className="mt-4 md:mt-6 max-w-[600px] text-sm md:leading-6 text-white/80 sm:text-base">
                                 {product.shortDescription ||
                                     category.description}
                             </p>
@@ -396,43 +408,32 @@ export default function SingleProductClient({
 
             <section className="border-b border-[var(--border-color)] bg-[#f7f9f8] py-6 md:py-10">
                 <div className="mx-auto grid max-w-[1500px] grid-cols-2 gap-6 px-5 sm:px-8 md:grid-cols-4 lg:px-12">
-                    {[
-                        {
-                            icon: Layers3,
-                            title: "Premium Materials",
-                        },
-                        {
-                            icon: ShieldCheck,
-                            title: "Built for Durability",
-                        },
-                        {
-                            icon: Wrench,
-                            title: "Easy Maintenance",
-                        },
-                        {
-                            icon: Sparkles,
-                            title: "Modern Aesthetics",
-                        },
-                    ].map((feature) => {
-                        const Icon = feature.icon;
+                    {product.minFeatures.map((feature) => {
+    const Icon = iconMap[feature.icon];
 
-                        return (
-                            <div
-                                key={feature.title}
-                                className="flex flex-col items-center gap-3 border-r border-[var(--border-color)] text-center last:border-r-0"
-                            >
-                                <Icon
-                                    size={30}
-                                    strokeWidth={1.5}
-                                    className="text-[var(--secondary)]"
-                                />
+    return (
+        <div
+            key={feature.title}
+            className="flex flex-col items-center gap-3 border-r border-[var(--border-color)] text-center last:border-r-0"
+        >
+            {Icon && (
+                <Icon
+                    size={30}
+                    strokeWidth={1.5}
+                    className="text-[var(--secondary)]"
+                />
+            )}
 
-                                <h3 className="text-sm font-semibold text-[var(--primary)]">
-                                    {feature.title}
-                                </h3>
-                            </div>
-                        );
-                    })}
+            <h3 className="text-sm font-semibold text-[var(--primary)]">
+                {feature.title}
+            </h3>
+
+            <p className="text-sm max-w-[200px]">
+                {feature.sub}
+            </p>
+        </div>
+    );
+})}
                 </div>
             </section>
 
@@ -445,15 +446,13 @@ export default function SingleProductClient({
                                     Why Choose This System
                                 </p>
 
-                                <h2 className="text-[clamp(2.4rem,4vw,4rem)] font-semibold leading-[1.1] tracking-[-0.045em]">
-                                    Key <span className="text-[var(--secondary)]">Features.</span>
+                                <h2 className="text-[clamp(2.2rem,4vw,3.5rem)] font-semibold leading-[1.1] tracking-[-0.045em]">
+                                   {product.keyFeaturesTitle}
                                 </h2>
                             </div>
 
-                            <p className="max-w-[430px] text-sm md:leading-7 text-[var(--text-secondary)]">
-                                Designed to combine reliable construction,
-                                modern aesthetics, and dependable everyday
-                                performance.
+                            <p className="max-w-[430px] text-sm md:leading-6 text-[var(--text-secondary)]">
+                               {product.keyFeaturesDescription || "Designed to combine reliable construction, modern aesthetics, and dependable everyday performance."}
                             </p>
                         </div>
 
@@ -461,7 +460,7 @@ export default function SingleProductClient({
                             {features.map((feature, index) => (
                                 <div
                                     key={`${feature.name}-${index}`}
-                                    className="group relative overflow-hidden rounded-[22px] border border-[var(--border-color)] bg-[#f7f9f8] p-4 md:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]"
+                                    className="group relative overflow-hidden rounded-[22px] border border-[var(--border-color)] bg-[#f7f9f8] p-4 md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--secondary)]"
                                 >
                                     <div className="mb-5 md:mb-8 flex items-center justify-between">
                                         <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[var(--secondary)]/10 text-[var(--secondary)]">
@@ -483,7 +482,7 @@ export default function SingleProductClient({
                                         {feature.name}
                                     </h3>
 
-                                    <p className="mt-4 text-sm md:leading-7 text-[var(--text-secondary)]">
+                                    <p className="mt-2 text-sm md:leading-6 text-[var(--text-secondary)]">
                                         {feature.description}
                                     </p>
 
@@ -496,258 +495,258 @@ export default function SingleProductClient({
             )}
 
             <section className="overflow-hidden bg-[#f7f9f8] py-6 sm:py-10 lg:py-14">
-    <div className="mx-auto w-full max-w-[1500px] px-3 sm:px-8 lg:px-12">
-        <div className="grid min-w-0 grid-cols-1 items-start gap-5 lg:grid-cols-2 lg:gap-7">
+                <div className="mx-auto w-full max-w-[1500px] px-3 sm:px-8 lg:px-12">
+                    <div className="grid min-w-0 grid-cols-1 items-start gap-5 lg:grid-cols-2 lg:gap-7">
 
-            {/* TECHNICAL SPECIFICATIONS */}
-            <div className="min-w-0 w-full rounded-[18px] border border-[var(--border-color)] bg-white p-3 sm:rounded-[26px] sm:p-8">
+                        {/* TECHNICAL SPECIFICATIONS */}
+                        <div className="min-w-0 w-full rounded-[18px] border border-[var(--border-color)] bg-white p-3 sm:rounded-[26px] sm:p-8">
 
-                {/* HEADER */}
-                <div className="mb-5 sm:mb-8">
-                    <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--secondary)] sm:mb-3 sm:text-xs sm:tracking-[0.22em]">
-                        Product Information
-                    </p>
+                            {/* HEADER */}
+                            <div className="mb-5 sm:mb-8">
+                                <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--secondary)] sm:mb-3 sm:text-xs sm:tracking-[0.22em]">
+                                    Product Information
+                                </p>
 
-                    <h2 className="text-xl font-semibold tracking-[-0.04em] sm:text-3xl">
-                        Technical Specifications
-                    </h2>
+                                <h2 className="text-xl font-semibold tracking-[-0.04em] sm:text-3xl">
+                                    Technical Specifications
+                                </h2>
 
-                    <div className="mt-3 h-1 w-10 rounded-full bg-[var(--secondary)] sm:mt-4 sm:w-12" />
-                </div>
+                                <div className="mt-3 h-1 w-10 rounded-full bg-[var(--secondary)] sm:mt-4 sm:w-12" />
+                            </div>
 
-                {specifications.length > 0 ? (
-                    <>
-                        {/* RESPONSIVE TABLE */}
-                        <div className="w-full max-w-full overflow-x-auto rounded-xl border border-[var(--border-color)]">
-                            <table className="w-full min-w-[340px] border-collapse text-left text-[11px] sm:min-w-[450px] sm:text-sm">
-                                <thead>
-                                    <tr>
-                                        <th className="bg-[var(--primary)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
-                                            Specification
-                                        </th>
+                            {specifications.length > 0 ? (
+                                <>
+                                    {/* RESPONSIVE TABLE */}
+                                    <div className="w-full max-w-full overflow-x-auto rounded-xl border border-[var(--border-color)]">
+                                        <table className="w-full min-w-[340px] border-collapse text-left text-[11px] sm:min-w-[450px] sm:text-sm">
+                                            <thead>
+                                                <tr>
+                                                    <th className="bg-[var(--primary)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
+                                                        Specification
+                                                    </th>
 
-                                        <th className="bg-[var(--secondary)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
-                                            Regular Cubicle
-                                        </th>
+                                                    <th className="bg-[var(--secondary)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
+                                                        Regular Cubicle
+                                                    </th>
 
-                                        <th className="bg-[var(--accent)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
-                                            Accessible Cubicle
-                                        </th>
-                                    </tr>
-                                </thead>
+                                                    <th className="bg-[var(--accent)] px-2 py-3 font-semibold text-white sm:px-4 sm:py-4">
+                                                        Accessible Cubicle
+                                                    </th>
+                                                </tr>
+                                            </thead>
 
-                                <tbody>
-                                    {visibleSpecs.map((spec, index) => (
-                                        <tr
-                                            key={`${spec.name}-${index}`}
-                                            className="border-t border-[var(--border-color)]"
+                                            <tbody>
+                                                {visibleSpecs.map((spec, index) => (
+                                                    <tr
+                                                        key={`${spec.name}-${index}`}
+                                                        className="border-t border-[var(--border-color)]"
+                                                    >
+                                                        <td className="px-2 py-3 font-medium sm:px-4 sm:py-4">
+                                                            {spec.name}
+                                                        </td>
+
+                                                        <td className="px-2 py-3 text-[var(--text-secondary)] sm:px-4 sm:py-4">
+                                                            {spec.regular ?? "—"}
+                                                        </td>
+
+                                                        <td className="px-2 py-3 text-[var(--text-secondary)] sm:px-4 sm:py-4">
+                                                            {spec.speciallyAbled ?? "—"}
+                                                        </td>
+                                                    </tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
+                                    </div>
+
+                                    {/* VIEW ALL SPECIFICATIONS */}
+                                    {specifications.length > 6 && (
+                                        <button
+                                            type="button"
+                                            onClick={() =>
+                                                setShowAllSpecs((value) => !value)
+                                            }
+                                            className="mt-4 text-xs font-semibold text-[var(--secondary)] hover:underline sm:mt-5 sm:text-sm"
                                         >
-                                            <td className="px-2 py-3 font-medium sm:px-4 sm:py-4">
-                                                {spec.name}
-                                            </td>
-
-                                            <td className="px-2 py-3 text-[var(--text-secondary)] sm:px-4 sm:py-4">
-                                                {spec.regular ?? "—"}
-                                            </td>
-
-                                            <td className="px-2 py-3 text-[var(--text-secondary)] sm:px-4 sm:py-4">
-                                                {spec.speciallyAbled ?? "—"}
-                                            </td>
-                                        </tr>
-                                    ))}
-                                </tbody>
-                            </table>
-                        </div>
-
-                        {/* VIEW ALL SPECIFICATIONS */}
-                        {specifications.length > 6 && (
-                            <button
-                                type="button"
-                                onClick={() =>
-                                    setShowAllSpecs((value) => !value)
-                                }
-                                className="mt-4 text-xs font-semibold text-[var(--secondary)] hover:underline sm:mt-5 sm:text-sm"
-                            >
-                                {showAllSpecs
-                                    ? "Show Less"
-                                    : "View All Specifications"}
-                            </button>
-                        )}
-                    </>
-                ) : (
-                    <p className="text-xs text-[var(--text-secondary)] sm:text-sm">
-                        Technical specifications are available on request.
-                    </p>
-                )}
-            </div>
-
-            {/* HARDWARE DETAILS */}
-            <div className="min-w-0 w-full rounded-[18px] border border-[var(--border-color)] bg-white p-3 sm:rounded-[26px] sm:p-8">
-
-                {/* HEADER */}
-                <div className="mb-5 flex flex-wrap items-end justify-between gap-3 sm:mb-6 sm:gap-4">
-                    <div className="min-w-0">
-                        <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--secondary)] sm:text-xs sm:tracking-[0.22em]">
-                            Product Components
-                        </p>
-
-                        <h2 className="text-xl font-semibold tracking-[-0.04em] sm:text-3xl">
-                            Hardware Details
-                        </h2>
-
-                        <div className="mt-2 h-1 w-10 rounded-full bg-[var(--secondary)] sm:w-12" />
-                    </div>
-
-                    {/* CUSTOM NAVIGATION */}
-                    {product.hardwareImges?.length > 1 && (
-                        <div className="flex shrink-0 items-center gap-2">
-                            <button
-                                type="button"
-                                className="hardware-prev flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-color)] bg-white text-[var(--primary)] transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:opacity-40 sm:h-10 sm:w-10"
-                                aria-label="Previous hardware image"
-                            >
-                                <ArrowLeft size={17} />
-                            </button>
-
-                            <button
-                                type="button"
-                                className="hardware-next flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-color)] bg-white text-[var(--primary)] transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:opacity-40 sm:h-10 sm:w-10"
-                                aria-label="Next hardware image"
-                            >
-                                <ArrowRight size={17} />
-                            </button>
-                        </div>
-                    )}
-                </div>
-
-                {/* HARDWARE IMAGE SWIPER */}
-                {product.hardwareImges?.length > 0 ? (
-                    <div className="hardware-swiper relative min-w-0 w-full overflow-hidden">
-                        <Swiper
-                            modules={[
-                                Autoplay,
-                                Navigation,
-                                Pagination,
-                            ]}
-                            slidesPerView={1}
-                            spaceBetween={10}
-                            loop={product.hardwareImges.length > 2}
-                            speed={700}
-                            watchOverflow={true}
-                            autoplay={
-                                product.hardwareImges.length > 1
-                                    ? {
-                                          delay: 2500,
-                                          disableOnInteraction: false,
-                                          pauseOnMouseEnter: true,
-                                      }
-                                    : false
-                            }
-                            navigation={{
-                                prevEl: ".hardware-prev",
-                                nextEl: ".hardware-next",
-                            }}
-                            pagination={{
-                                el: ".hardware-pagination",
-                                clickable: true,
-                            }}
-                            breakpoints={{
-                                0: {
-                                    slidesPerView: 1,
-                                    spaceBetween: 10,
-                                },
-                                480: {
-                                    slidesPerView: 2,
-                                    spaceBetween: 12,
-                                },
-                                768: {
-                                    slidesPerView: 2,
-                                    spaceBetween: 14,
-                                },
-                                1024: {
-                                    slidesPerView: 2,
-                                    spaceBetween: 16,
-                                },
-                            }}
-                            observer={true}
-                            observeParents={true}
-                            className="w-full min-w-0"
-                        >
-                            {product.hardwareImges.map(
-                                (image, index) => (
-                                    <SwiperSlide
-                                        key={`${image}-${index}`}
-                                        className="min-w-0"
-                                    >
-                                        <div className="group min-w-0">
-
-                                            {/* HARDWARE IMAGE */}
-                                            <div className="relative h-[190px] w-full overflow-hidden rounded-xl bg-[#f1f3f2] sm:h-[220px] sm:rounded-2xl lg:h-60">
-                                                <Image
-                                                    unoptimized
-                                                    src={image}
-                                                    alt={`${product.name} Hardware ${index + 1}`}
-                                                    fill
-                                                    sizes="(max-width: 479px) 100vw, (max-width: 1023px) 50vw, 25vw"
-                                                    className="object-contain p-5 transition-transform duration-500 group-hover:scale-110 sm:p-6"
-                                                />
-
-                                                {/* IMAGE NUMBER */}
-                                                <span className="absolute left-2 top-2 z-10 rounded-full bg-white/90 px-2.5 py-1 text-[10px] font-semibold text-[var(--primary)] shadow-sm sm:left-3 sm:top-3 sm:px-3 sm:text-[11px]">
-                                                    {String(
-                                                        index + 1
-                                                    ).padStart(2, "0")}
-                                                </span>
-                                            </div>
-
-                                            {/* HARDWARE NAME */}
-                                            <div className="mt-3 sm:mt-4">
-                                                <h3 className="text-xs font-semibold text-[var(--primary)] sm:text-sm">
-                                                    Hardware Component{" "}
-                                                    {String(
-                                                        index + 1
-                                                    ).padStart(2, "0")}
-                                                </h3>
-                                            </div>
-                                        </div>
-                                    </SwiperSlide>
-                                )
+                                            {showAllSpecs
+                                                ? "Show Less"
+                                                : "View All Specifications"}
+                                        </button>
+                                    )}
+                                </>
+                            ) : (
+                                <p className="text-xs text-[var(--text-secondary)] sm:text-sm">
+                                    Technical specifications are available on request.
+                                </p>
                             )}
-                        </Swiper>
+                        </div>
 
-                        {/* PAGINATION */}
-                        <div className="hardware-pagination mt-4 flex flex-wrap items-center justify-center gap-2 sm:mt-5" />
+                        {/* HARDWARE DETAILS */}
+                        <div className="min-w-0 w-full rounded-[18px] border border-[var(--border-color)] bg-white p-3 sm:rounded-[26px] sm:p-8">
+
+                            {/* HEADER */}
+                            <div className="mb-5 flex flex-wrap items-end justify-between gap-3 sm:mb-6 sm:gap-4">
+                                <div className="min-w-0">
+                                    <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[var(--secondary)] sm:text-xs sm:tracking-[0.22em]">
+                                        Product Components
+                                    </p>
+
+                                    <h2 className="text-xl font-semibold tracking-[-0.04em] sm:text-3xl">
+                                        Hardware Details
+                                    </h2>
+
+                                    <div className="mt-2 h-1 w-10 rounded-full bg-[var(--secondary)] sm:w-12" />
+                                </div>
+
+                                {/* CUSTOM NAVIGATION */}
+                                {product.hardwareImges?.length > 1 && (
+                                    <div className="flex shrink-0 items-center gap-2">
+                                        <button
+                                            type="button"
+                                            className="hardware-prev flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-color)] bg-white text-[var(--primary)] transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:opacity-40 sm:h-10 sm:w-10"
+                                            aria-label="Previous hardware image"
+                                        >
+                                            <ArrowLeft size={17} />
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            className="hardware-next flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-color)] bg-white text-[var(--primary)] transition-all hover:border-[var(--secondary)] hover:bg-[var(--secondary)] hover:text-white disabled:opacity-40 sm:h-10 sm:w-10"
+                                            aria-label="Next hardware image"
+                                        >
+                                            <ArrowRight size={17} />
+                                        </button>
+                                    </div>
+                                )}
+                            </div>
+
+                            {/* HARDWARE IMAGE SWIPER */}
+                            {product.hardwareImges?.length > 0 ? (
+                                <div className="hardware-swiper relative min-w-0 w-full overflow-hidden">
+                                    <Swiper
+                                        modules={[
+                                            Autoplay,
+                                            Navigation,
+                                            Pagination,
+                                        ]}
+                                        slidesPerView={1}
+                                        spaceBetween={10}
+                                        loop={product.hardwareImges.length > 2}
+                                        speed={700}
+                                        watchOverflow={true}
+                                        autoplay={
+                                            product.hardwareImges.length > 1
+                                                ? {
+                                                    delay: 2500,
+                                                    disableOnInteraction: false,
+                                                    pauseOnMouseEnter: true,
+                                                }
+                                                : false
+                                        }
+                                        navigation={{
+                                            prevEl: ".hardware-prev",
+                                            nextEl: ".hardware-next",
+                                        }}
+                                        pagination={{
+                                            el: ".hardware-pagination",
+                                            clickable: true,
+                                        }}
+                                        breakpoints={{
+                                            0: {
+                                                slidesPerView: 1,
+                                                spaceBetween: 10,
+                                            },
+                                            480: {
+                                                slidesPerView: 2,
+                                                spaceBetween: 12,
+                                            },
+                                            768: {
+                                                slidesPerView: 2,
+                                                spaceBetween: 14,
+                                            },
+                                            1024: {
+                                                slidesPerView: 2,
+                                                spaceBetween: 16,
+                                            },
+                                        }}
+                                        observer={true}
+                                        observeParents={true}
+                                        className="w-full min-w-0"
+                                    >
+                                        {product.hardwareImges.map(
+                                            (image, index) => (
+                                                <SwiperSlide
+                                                    key={`${image}-${index}`}
+                                                    className="min-w-0"
+                                                >
+                                                    <div className="group min-w-0">
+
+                                                        {/* HARDWARE IMAGE */}
+                                                        <div className="relative h-[190px] w-full overflow-hidden rounded-xl bg-[#f1f3f2] sm:h-[220px] sm:rounded-2xl lg:h-60">
+                                                            <Image
+                                                                unoptimized
+                                                                src={image}
+                                                                alt={`${product.name} Hardware ${index + 1}`}
+                                                                fill
+                                                                sizes="(max-width: 479px) 100vw, (max-width: 1023px) 50vw, 25vw"
+                                                                className="object-contain p-5 transition-transform duration-500 group-hover:scale-110 sm:p-6"
+                                                            />
+
+                                                            {/* IMAGE NUMBER */}
+                                                            <span className="absolute left-2 top-2 z-10 rounded-full bg-white/90 px-2.5 py-1 text-[10px] font-semibold text-[var(--primary)] shadow-sm sm:left-3 sm:top-3 sm:px-3 sm:text-[11px]">
+                                                                {String(
+                                                                    index + 1
+                                                                ).padStart(2, "0")}
+                                                            </span>
+                                                        </div>
+
+                                                        {/* HARDWARE NAME */}
+                                                        <div className="mt-3 sm:mt-4">
+                                                            <h3 className="text-xs font-semibold text-[var(--primary)] sm:text-sm">
+                                                                Hardware Component{" "}
+                                                                {String(
+                                                                    index + 1
+                                                                ).padStart(2, "0")}
+                                                            </h3>
+                                                        </div>
+                                                    </div>
+                                                </SwiperSlide>
+                                            )
+                                        )}
+                                    </Swiper>
+
+                                    {/* PAGINATION */}
+                                    <div className="hardware-pagination mt-4 flex flex-wrap items-center justify-center gap-2 sm:mt-5" />
+                                </div>
+                            ) : (
+                                <div className="flex min-h-[180px] flex-col items-center justify-center rounded-xl bg-[#f7f9f8] p-4 text-center sm:min-h-[240px] sm:rounded-2xl sm:p-6">
+                                    <Wrench
+                                        size={35}
+                                        className="mb-4 text-[var(--secondary)]"
+                                    />
+
+                                    <p className="text-xs text-[var(--text-secondary)] sm:text-sm">
+                                        Contact our team for hardware specifications
+                                        and installation details.
+                                    </p>
+                                </div>
+                            )}
+
+                            {/* REQUEST TECHNICAL DETAILS */}
+                            <Link
+                                href="/contact-us"
+                                className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[var(--secondary)] transition-all hover:gap-3 sm:mt-5 sm:text-sm"
+                            >
+                                Request Technical Details
+
+                                <ArrowUpRight
+                                    size={17}
+                                    className="shrink-0"
+                                />
+                            </Link>
+                        </div>
                     </div>
-                ) : (
-                    <div className="flex min-h-[180px] flex-col items-center justify-center rounded-xl bg-[#f7f9f8] p-4 text-center sm:min-h-[240px] sm:rounded-2xl sm:p-6">
-                        <Wrench
-                            size={35}
-                            className="mb-4 text-[var(--secondary)]"
-                        />
-
-                        <p className="text-xs text-[var(--text-secondary)] sm:text-sm">
-                            Contact our team for hardware specifications
-                            and installation details.
-                        </p>
-                    </div>
-                )}
-
-                {/* REQUEST TECHNICAL DETAILS */}
-                <Link
-                    href="/contact-us"
-                    className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[var(--secondary)] transition-all hover:gap-3 sm:mt-5 sm:text-sm"
-                >
-                    Request Technical Details
-
-                    <ArrowUpRight
-                        size={17}
-                        className="shrink-0"
-                    />
-                </Link>
-            </div>
-        </div>
-    </div>
-</section>
+                </div>
+            </section>
 
             <section className="relative overflow-hidden bg-[var(--primary)] py-7 text-white lg:py-15">
                 <div className="pointer-events-none absolute -right-20 top-0 h-80 w-80 rounded-full bg-[var(--secondary)]/15 blur-[100px]" />
@@ -816,7 +815,7 @@ export default function SingleProductClient({
                                         <Image
                                             src={item.image}
                                             alt={item.name}
-                                            unoptimized 
+                                            unoptimized
                                             fill
                                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                                             className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -869,7 +868,7 @@ export default function SingleProductClient({
                         <Image
                             src={selectedImage}
                             alt={product.name}
-                            unoptimized 
+                            unoptimized
                             fill
                             sizes="100vw"
                             className="object-contain"
