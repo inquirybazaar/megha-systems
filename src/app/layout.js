@@ -26,7 +26,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <head>
-
+        {/* Search Atlas OTTO */}
+        {/* eslint-disable-next-line @next/next/no-sync-scripts -- vendor tag, must stay as supplied */}
+        <script
+          nowprocket=""
+          nitro-exclude=""
+          type="text/javascript"
+          id="sa-dynamic-optimization"
+          data-uuid="6e88f997-550f-4d0e-aab9-d2a2f103bb46"
+          src="https://dashboard.searchatlas.com/scripts/dynamic_optimization.js"
+        ></script>
       </head>
       <body className="min-h-full flex flex-col">
         <Navbar />
