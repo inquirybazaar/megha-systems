@@ -188,7 +188,7 @@ export default function Hero() {
                         className="h-full w-full object-cover"
                     >
                         <source
-                            src="/video/CLIP 4 COMPRESSED.mp4"
+                            src="/video/hero.mp4"
                             type="video/mp4"
                         />
                     </video>
