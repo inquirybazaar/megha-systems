@@ -117,10 +117,10 @@ export default function WhyChooseUs() {
                         </div>
 
                         <h2 className="why-reveal max-w-[650px] text-[clamp(2.8rem,5vw,3rem)] font-semibold leading-[1.06] tracking-[-0.055em] text-[var(--text-primary)]">
-                          Why Choose Megha Systems
+                            Why Choose Megha Systems
                             <br />
-                            for Your Restroom 
- <span className="text-[var(--secondary)]">{" "}Projects ?</span>
+                            for Your Restroom
+                            <span className="text-[var(--secondary)]">{" "}Projects ?</span>
                         </h2>
 
                         <p className="why-reveal mt-3 md:mt-6 max-w-[520px] text-sm md:leading-6.5 text-[var(--text-primary)] sm:text-base">
@@ -137,7 +137,7 @@ export default function WhyChooseUs() {
                             <div className="relative aspect-[1.4/1] overflow-hidden rounded-[110px_110px_110px_20px] bg-[var(--surface)] sm:rounded-[160px_160px_160px_30px]">
 
                                 <Image
-                                unoptimized 
+                                    unoptimized
                                     src="/products/Neo.webp"
                                     alt="Premium toilet cubicle installation by Megha Systems"
                                     fill
@@ -215,15 +215,15 @@ export default function WhyChooseUs() {
                 </div>
             </div>
 
-               {/* CLOSING LINE */}
-                <div className="why-reveal mt-12 lg:mt-16 border-t border-[var(--secondary)]/20 pt-6 lg:pt-8">
-                    <p className="mx-auto max-w-[1000px] text-center text-sm sm:text-base  leading-relaxed text-[var(--text-primary)]">
-                        At Megha Systems, our focus is not just on
-                        manufacturing toilet cubicles but on delivering
-                        restroom solutions that work well for the spaces
-                        they are designed for.
-                    </p>
-                </div>
+            {/* CLOSING LINE */}
+            <div className="why-reveal mt-12 lg:mt-16 border-t border-[var(--secondary)]/20 pt-6 lg:pt-8">
+                <p className="mx-auto max-w-[1000px] text-center text-sm sm:text-base  leading-relaxed text-[var(--text-primary)]">
+                    At Megha Systems, our focus is not just on
+                    manufacturing toilet cubicles but on delivering
+                    restroom solutions that work well for the spaces
+                    they are designed for.
+                </p>
+            </div>
 
             {/* VIDEO MODAL */}
             {videoOpen && (
@@ -233,14 +233,14 @@ export default function WhyChooseUs() {
                     role="presentation"
                 >
                     <div
-                        className="relative w-full max-w-[900px]"
+                        className="relative w-full max-w-[320px]"
                         onClick={(e) => e.stopPropagation()}
                     >
                         <button
                             type="button"
                             onClick={() => setVideoOpen(false)}
                             aria-label="Close video"
-                            className="absolute -top-7 -right-8 flex h-10 w-10 items-center justify-center rounded-full bg-white text-black"
+                            className="absolute -top-2 -right-2 flex h-10 w-10 items-center justify-center rounded-full bg-white text-black"
                         >
                             <X size={20} />
                         </button>
