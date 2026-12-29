@@ -158,7 +158,7 @@ export default function About() {
             {/* Architectural Blueprint Background */}
             <div className="pointer-events-none absolute inset-0 -z-10">
                 <Image
-                unoptimized 
+                    unoptimized
                     src="/about.png"
                     alt=""
                     fill
@@ -182,7 +182,7 @@ export default function About() {
                         {/* Main Image */}
                         <div className="about-image relative ml-4 h-[390px] overflow-hidden rounded-[100px_25px_100px_25px] border-[6px] border-white bg-gray-200 shadow-[0_25px_70px_rgba(0,0,0,0.14)] sm:ml-8 sm:h-[500px] sm:rounded-[170px_30px_140px_30px] lg:h-[570px]">
                             <Image
-                            unoptimized 
+                                unoptimized
                                 src="/products/Black Maxi.webp"
                                 alt="Premium Megha Systems restroom cubicle partitions"
                                 fill
@@ -196,7 +196,7 @@ export default function About() {
                         {/* Secondary Image */}
                         <div className="about-image-small absolute bottom-0 left-0 h-[190px] w-[170px] overflow-hidden rounded-[60px_18px_60px_18px] border-[5px] border-white bg-gray-200 shadow-[0_18px_50px_rgba(0,0,0,0.18)] sm:h-[250px] sm:w-[240px] sm:rounded-[90px_20px_90px_20px]">
                             <Image
-                            unoptimized 
+                                unoptimized
                                 src="/products/Cielo.webp"
                                 alt="Modern designer restroom partition system"
                                 fill
@@ -223,7 +223,7 @@ export default function About() {
 
                     {/* Heading */}
                     <h2 className="about-reveal max-w-[950px] text-[clamp(37px,4vw,56px)] font-semibold leading-[1] tracking-[-0.045em] text-[var(--primary)]">
-                       A Trusted Toilet Cubicle Manufacturer
+                        A Trusted Toilet Cubicle Manufacturer
                         <br />
                         <span className="text-[var(--secondary)]">
                             with Industry Experience.
@@ -234,25 +234,25 @@ export default function About() {
                     <div className="about-reveal mt-5 md:mt-7 border-l-[3px] border-[var(--secondary)] pl-4 sm:pl-6">
                         <p className="text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
                             Since  <strong className="text-[var(--primary)]">2012</strong>,
-                            2012, Megha Systems has been providing durable toilet cubicle and washroom partition solutions for commercial, institutional and industrial areas
+                            Megha Systems has been providing durable toilet cubicle and washroom partition solutions for commercial, institutional and industrial areas
                         </p>
 
                         <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
                             Led by{" "}
                             <strong className="text-[var(--primary)]">
-                                Mr. Rakesh Talwar
+                                Mr. Rakesh Talwar {" "}
                             </strong>
-                             who offers over 25 years of industry expertise, our team knows the value of excellent workmanship, correct planning and reliable installation.
+                            who offers over 25 years of industry expertise, our team knows the value of excellent workmanship, correct planning and reliable installation.
 
                         </p>
                         <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
-                          From the initial site survey and material selection to manufacture and final installation, we supervise every stage of the project with attention to detail.
+                            From the initial site survey and material selection to manufacture and final installation, we supervise every stage of the project with attention to detail.
 
 
 
                         </p>
                         <p className="mt-4 text-sm leading-6 text-[var(--text-secondary)] sm:text-base sm:leading-8">
-                           Our mission is simple: to produce toilet cubicles that look attractive, operate well and match the everyday requirements of modern washrooms. 
+                            Our mission is simple: to produce toilet cubicles that look attractive, operate well and match the everyday requirements of modern washrooms.
                         </p>
                     </div>
 
