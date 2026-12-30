@@ -357,11 +357,12 @@ export default function AllProductsClient({ categories = [] }) {
                                 </span>
                             </div>
 
-                            <h1 className="products-hero-reveal max-w-[900px] text-[clamp(3.5rem,7vw,3.5rem)] font-semibold leading-[0.98] tracking-[-0.065em]">
+                            <h1 className="products-hero-reveal max-w-[900px] text-4xl md:text-6xl font-semibold leading-[0.98] tracking-[-0.065em]">
                                 Our Toilet Cubicle & <span className="text-white">Restroom Partition Solutions.</span>
                             </h1>
-                            <p className="max-w-[700px] pt-5">Discover a range of thoughtfully designed toilet cubicles and restroom partition systems by Megha Systems. From durable commercial cubicles to premium restroom designs and specialised kids' washroom solutions, we offer options to suit different spaces, usage requirements and budgets.
-</p>
+
+                            <p className="max-w-[700px] pt-5 sm:block hidden">Discover a range of thoughtfully designed toilet cubicles and restroom partition systems by Megha Systems. From durable commercial cubicles to premium restroom designs and specialised kids' washroom solutions, we offer options to suit different spaces, usage requirements and budgets.
+                            </p>
 
                             <button
                                 type="button"
@@ -439,7 +440,7 @@ export default function AllProductsClient({ categories = [] }) {
                         </div>
 
                         <p className="max-w-[420px] text-sm md:leading-7 text-[var(--text-secondary)]">
-                           Explore our collections and find the right solution for your project.
+                            Explore our collections and find the right solution for your project.
 
                         </p>
                     </div>
@@ -668,7 +669,7 @@ export default function AllProductsClient({ categories = [] }) {
                                         >
                                             {product.image ? (
                                                 <Image
-                                                unoptimized 
+                                                    unoptimized
                                                     src={product.image}
                                                     alt={product.name}
                                                     fill

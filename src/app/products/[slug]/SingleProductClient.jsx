@@ -220,7 +220,7 @@ export default function SingleProductClient({
 
                             {/* MAIN IMAGE */}
                             <div className="order-1 sm:order-2">
-                                <div className="group relative aspect-[1.5/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#fff] sm:h-140 sm:w-full">
+                                <div className="group relative aspect-[1/1] overflow-hidden rounded-[24px] border border-white/15 bg-[#fff] sm:h-140 sm:w-full">
                                     <Image
                                         unoptimized
                                         key={selectedImage}

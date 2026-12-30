@@ -301,7 +301,7 @@ export default function About() {
                         </h1>
 
                         {/* Description */}
-                        <p className="about-hero-item mt-7 max-w-[920px] text-sm leading-7 text-white/80 sm:text-base lg:text-lg">
+                        <p className="about-hero-item sm:block hidden mt-7 max-w-[920px] text-sm leading-7 text-white/80 sm:text-base lg:text-lg">
                             At Megha Systems, we believe every well-designed space deserves a washroom that matches its quality. Since 2012, we have been designing, manufacturing and installing toilet cubicles and restroom partition systems for commercial and institutional environments.
                             With experienced leadership, a dedicated team and a commitment to quality, we create practical restroom solutions that combine durability, functionality and modern design.
 

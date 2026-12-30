@@ -173,7 +173,7 @@ export default function Hero() {
             <section
                 ref={heroRef}
                 id="home"
-                className="relative isolate flex min-h-[620px] min-h-screen w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
+                className="relative isolate flex min-h-[600px] sm:min-h-screen w-full items-center justify-center overflow-hidden bg-[var(--primary)] text-white"
             >
                 {/* Background Video */}
                 <div className="absolute inset-0 -z-20">
@@ -222,7 +222,7 @@ export default function Hero() {
 
                         {/* Main Heading */}
                         <h1 className="hero-title text-center text-[clamp(46px,7vw,70px)] font-semibold leading-[1.04] tracking-[-0.055em]">
-                           Toilet Cubicle Manufacturers in India
+                            Toilet Cubicle Manufacturers in India
 
                         </h1>
 
@@ -245,11 +245,11 @@ export default function Hero() {
                             </span>
                         </div>
 
-                        <p className="hidden">Searching for dependable toilet producers in india? You'll see that mega systems evolves, fabricated, and installs eminent caliber toilet stalling and toiletries for positions, shopping meats, should, hospitals, mills, hotels, and commercial-grade premises. With a focus on quality materials, practical designs and precise installation, we create washroom solutions that offer privacy, durability and easy maintenance. 
-</p>
+                        <p className="hidden">Searching for dependable toilet producers in india? You'll see that mega systems evolves, fabricated, and installs eminent caliber toilet stalling and toiletries for positions, shopping meats, should, hospitals, mills, hotels, and commercial-grade premises. With a focus on quality materials, practical designs and precise installation, we create washroom solutions that offer privacy, durability and easy maintenance.
+                        </p>
 
                         {/* CTA Buttons */}
-                        <div className="mt-5 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                        <div className="mt-1 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
                             <Link
                                 href="/products"
                                 className="hero-button group inline-flex min-h-[54px] items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-6 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:bg-white hover:text-[var(--primary)] sm:px-8 sm:text-base"

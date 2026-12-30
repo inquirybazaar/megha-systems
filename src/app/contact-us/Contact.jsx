@@ -287,7 +287,7 @@ Message: ${form.message || "I would like to know more about your products."}`;
             src="/products/Luron.webp"
             alt="Megha Systems premium commercial restroom solutions"
             fill
-            unoptimized 
+            unoptimized
             priority
             sizes="100vw"
             className="object-cover"
@@ -348,9 +348,9 @@ Message: ${form.message || "I would like to know more about your products."}`;
             </span>
           </div>
 
-          <h1 className="contact-hero-reveal max-w-[750px] text-[clamp(3.8rem,8vw,4rem)] font-semibold leading-[0.98] tracking-[-0.025em]">
+          <h1 className="contact-hero-reveal max-w-[750px] text-4xl md:text-6xl font-semibold leading-[0.98] tracking-[-0.025em]">
             Contact Megha Systems
- <span className="text-[]">{" "} Let's Discuss Your Project.</span>
+            <span className="text-[]">{" "} Let's Discuss Your Project.</span>
           </h1>
 
           {/* <p className="contact-hero-reveal mt-7 max-w-[600px] text-base leading-8 text-white/75 sm:text-lg">

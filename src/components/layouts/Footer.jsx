@@ -39,7 +39,7 @@ const PRODUCT_LINKS = [
 const SOCIAL_LINKS = [
     { icon: FaLinkedin, label: "LinkedIn", href: "https://in.linkedin.com/company/meghasystems" },
     { icon: FaInstagram, label: "Instagram", href: "https://www.instagram.com/megha_systems_toilet_cubicles" },
-    // { icon: FaYoutube, label: "YouTube", href: "#" },
+    { icon: FaYoutube, label: "YouTube", href: "https://youtube.com/@cubiclexpertz?si=QfHc7o5uAU-zJwjl" },
     { icon: FaFacebook, label: "Facebook", href: "https://www.facebook.com/meghasystems/" },
 ];
 
@@ -177,7 +177,7 @@ export default function Footer() {
                         </h2>
 
                         <p className="mt-3 md:mt-6 max-w-[330px] text-[14px] md:leading-6 text-white/60">
-                           Megha Systems specialises in the design, manufacturing and installation of toilet cubicles and washroom partitions for commercial, industrial and institutional spaces. Established in 2012, we focus on quality workmanship, practical designs and dependable restroom solutions.
+                            Megha Systems specialises in the design, manufacturing and installation of toilet cubicles and washroom partitions for commercial, industrial and institutional spaces. Established in 2012, we focus on quality workmanship, practical designs and dependable restroom solutions.
                         </p>
 
                         {/* SOCIAL ICONS */}

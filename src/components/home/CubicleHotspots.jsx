@@ -22,8 +22,8 @@ const CUBICLE_LAYERS = [
         title: "Door Stopper",
         subtitle: "Floor-mounted door protection stopper",
         image: "/img/2.webp",
-        x: "59%",
-        y: "63%",
+        x: "60%",
+        y: "50%",
     },
     {
         id: 2,
@@ -95,7 +95,7 @@ export default function CubicleHotspots() {
             {/* FULL WIDTH BACKGROUND IMAGE */}
             <div className="relative h-[480px] w-full sm:h-[650px] lg:h-[800px] xl:h-[900px]">
                 <Image
-                unoptimized 
+                    unoptimized
                     src="/newhotspot.webp"
                     alt="Megha Systems toilet cubicle hardware details"
                     fill
@@ -164,9 +164,9 @@ export default function CubicleHotspots() {
 
                             {/* HOVER POPUP */}
                             <div
-                                className={`absolute   w-[230px] z-[9999] transition-all duration-300 sm:w-[290px] ${popupVertical === "bottom"
+                                className={`absolute   w-[200px] z-[9999] transition-all duration-300 sm:w-[290px] ${popupVertical === "bottom"
                                     ? "bottom-full mb-4"
-                                    : "top-full mt-4"
+                                    : "top-full mt-2"
                                     } ${popupAlign === "right"
                                         ? "right-0"
                                         : popupAlign === "left"
@@ -179,9 +179,9 @@ export default function CubicleHotspots() {
                             >
                                 <div className="overflow-hidden rounded-2xl border border-white/30 bg-white shadow-[0_20px_70px_rgba(0,0,0,0.25)]">
                                     {/* HARDWARE IMAGE */}
-                                    <div className="relative h-[125px] w-full bg-[#f4f6f5] sm:h-[165px]">
+                                    <div className="relative h-[100px] w-full bg-[#f4f6f5] sm:h-[165px]">
                                         <Image
-                                        unoptimized 
+                                            unoptimized
                                             src={item.image}
                                             alt={item.title}
                                             fill
@@ -195,8 +195,8 @@ export default function CubicleHotspots() {
                                     </div>
 
                                     {/* DETAILS */}
-                                    <div className="p-3 sm:p-5">
-                                        <div className="mb-0 md:mb-2 flex items-start justify-between gap-3">
+                                    <div className="p-2 sm:p-4">
+                                        <div className="mb-0.5 md:mb-2 flex items-start justify-between gap-3">
                                             <h3 className="text-base font-semibold tracking-tight text-[var(--primary)] sm:text-lg">
                                                 {item.title}
                                             </h3>
@@ -207,7 +207,7 @@ export default function CubicleHotspots() {
                                             />
                                         </div>
 
-                                        <p className="text-xs leading-6 text-gray-500 sm:text-sm">
+                                        <p className="text-xs leading-4 text-gray-500 sm:text-sm">
                                             {item.subtitle}
                                         </p>
                                     </div>
