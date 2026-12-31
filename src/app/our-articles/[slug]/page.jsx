@@ -35,6 +35,9 @@ export async function generateMetadata({ params }) {
         description:
             blog.metaDescription ||
             `Read ${blog.title} on Megha Systems.`,
+        alternates: {
+            canonical: `/our-articles/${slug}`,
+        },
         openGraph: {
             title: blog.metaTitle || blog.title,
             description: blog.metaDescription || blog.title,

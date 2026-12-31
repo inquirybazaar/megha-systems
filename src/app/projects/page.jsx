@@ -4,6 +4,9 @@ export const metadata = {
     title: "Our Projects | Megha Systems",
     description:
         "Explore completed restroom cubicle installations and commercial washroom projects by Megha Systems.",
+    alternates: {
+        canonical: "/projects",
+    },
 };
 
 export default function Projects() {

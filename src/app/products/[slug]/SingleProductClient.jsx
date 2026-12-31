@@ -13,7 +13,7 @@ import {
     ChevronRight,
     Download,
     Expand,
-  
+
     Menu,
     MessageCircle,
     ShieldCheck,
@@ -24,9 +24,9 @@ import {
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation, Pagination } from "swiper/modules";
 import {
-   
+
     Layers3,
-  
+
 } from "lucide-react";
 
 
@@ -54,11 +54,11 @@ export default function SingleProductClient({
     const [lightboxOpen, setLightboxOpen] = useState(false);
     const [showAllSpecs, setShowAllSpecs] = useState(false);
     const iconMap = {
-    ShieldCheck,
-    Layers3,
-    Wrench,
-    Sparkles,
-};
+        ShieldCheck,
+        Layers3,
+        Wrench,
+        Sparkles,
+    };
 
     const images = useMemo(() => {
         return [
@@ -230,8 +230,8 @@ export default function SingleProductClient({
                                         priority={activeImage === 0}
                                         sizes="(max-width: 1024px) 100vw, 55vw"
                                         className={`transition-transform duration-700 group-hover:scale-101 ${activeImage === images.length - 1
-                                                ? "object-contain"
-                                                : "object-cover"
+                                            ? "object-contain"
+                                            : "object-cover"
                                             }`}
                                     />
 
@@ -409,31 +409,31 @@ export default function SingleProductClient({
             <section className="border-b border-[var(--border-color)] bg-[#f7f9f8] py-6 md:py-10">
                 <div className="mx-auto grid max-w-[1500px] grid-cols-2 gap-6 px-5 sm:px-8 md:grid-cols-4 lg:px-12">
                     {product.minFeatures.map((feature) => {
-    const Icon = iconMap[feature.icon];
+                        const Icon = iconMap[feature.icon];
 
-    return (
-        <div
-            key={feature.title}
-            className="flex flex-col items-center gap-3 border-r border-[var(--border-color)] text-center last:border-r-0"
-        >
-            {Icon && (
-                <Icon
-                    size={30}
-                    strokeWidth={1.5}
-                    className="text-[var(--secondary)]"
-                />
-            )}
+                        return (
+                            <div
+                                key={feature.title}
+                                className="flex flex-col items-center gap-3 border-r border-[var(--border-color)] text-center last:border-r-0"
+                            >
+                                {Icon && (
+                                    <Icon
+                                        size={30}
+                                        strokeWidth={1.5}
+                                        className="text-[var(--secondary)]"
+                                    />
+                                )}
 
-            <h3 className="text-sm font-semibold text-[var(--primary)]">
-                {feature.title}
-            </h3>
+                                <h3 className="text-sm font-semibold text-[var(--primary)]">
+                                    {feature.title}
+                                </h3>
 
-            <p className="text-sm max-w-[200px]">
-                {feature.sub}
-            </p>
-        </div>
-    );
-})}
+                                <p className="text-sm max-w-[200px]">
+                                    {feature.sub}
+                                </p>
+                            </div>
+                        );
+                    })}
                 </div>
             </section>
 
@@ -447,12 +447,12 @@ export default function SingleProductClient({
                                 </p>
 
                                 <h2 className="text-[clamp(2.2rem,4vw,3.5rem)] font-semibold leading-[1.1] tracking-[-0.045em]">
-                                   {product.keyFeaturesTitle}
+                                    {product.keyFeaturesTitle}
                                 </h2>
                             </div>
 
                             <p className="max-w-[430px] text-sm md:leading-6 text-[var(--text-secondary)]">
-                               {product.keyFeaturesDescription || "Designed to combine reliable construction, modern aesthetics, and dependable everyday performance."}
+                                {product.keyFeaturesDescription || "Designed to combine reliable construction, modern aesthetics, and dependable everyday performance."}
                             </p>
                         </div>
 
@@ -771,13 +771,12 @@ export default function SingleProductClient({
                         </p>
                     </div>
 
-                    <Link
-                        href={`/contact-us?product=${encodeURIComponent(product.name)}`}
+                    <button onClick={() => setIsPopupOpen(true)}
                         className="inline-flex shrink-0 items-center justify-center gap-3 rounded-xl bg-[var(--secondary)] px-8 py-5 text-sm font-semibold text-white transition hover:brightness-110"
                     >
                         Discuss Your Project
                         <ArrowUpRight size={19} />
-                    </Link>
+                    </button>
                 </div>
             </section>
 

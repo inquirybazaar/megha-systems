@@ -17,6 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://toiletcubicles.co.in"),
   title: "Toilet Cubicle Manufacturers in India | Megha Systems",
   description: "Looking for toilet cubicle manufacturers in India? Megha Systems offers durable, hygienic and customised restroom cubicles for commercial spaces. Get a quote!",
   keywords:["Toilet Cubicle Manufacturer"]

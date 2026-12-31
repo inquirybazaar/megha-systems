@@ -1,6 +1,3 @@
-
-
-
 export const allProducts = [
     {
         categoryName: "CLASSIC RANGE",
@@ -19,7 +16,7 @@ export const allProducts = [
                 metaDescription:
                     "Explore Black Maxi toilet cubicles by Megha Systems, featuring matte black PVD hardware, Grade 316 stainless steel feet and durable aluminium profiles.",
 
-                keywords:"Black Maxi Toilet Cubicles" ,
+                keywords: "Black Maxi Toilet Cubicles",
                 tagline: "Premium Looks. Superior Strength. Everyday Performance.",
 
                 shortDescription:
@@ -68,55 +65,55 @@ export const allProducts = [
                     },
                 ],
                 minFeatures: [
-    {
-        icon: "ShieldCheck",
-        title: "Durable Construction",
-        sub: "Strong structure for everyday commercial use.",
-    },
-    {
-        icon: "Layers3",
-        title: "Premium Materials",
-        sub: "Quality stainless steel and aluminium components.",
-    },
-    {
-        icon: "Wrench",
-        title: "Easy Maintenance",
-        sub: "Practical design for convenient cleaning and upkeep.",
-    },
-    {
-        icon: "Sparkles",
-        title: "Modern Design",
-        sub: "A refined finish for contemporary washroom interiors.",
-    },
-],
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong structure for everyday commercial use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality stainless steel and aluminium components.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical design for convenient cleaning and upkeep.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "A refined finish for contemporary washroom interiors.",
+                    },
+                ],
 
                 keyFeaturesTitle: "Why Choose Black Maxi Toilet Cubicles?",
 
-keyFeaturesDescription:
-    "The BLACK MAXI Series is designed for projects where visual appeal and reliable construction go hand in hand. Every component is selected to support stability, functionality and lasting performance in busy washroom environments.",
+                keyFeaturesDescription:
+                    "The BLACK MAXI Series is designed for projects where visual appeal and reliable construction go hand in hand. Every component is selected to support stability, functionality and lasting performance in busy washroom environments.",
 
-keyFeatures: [
-    {
-        name: "Premium Black PVD Hardware",
-        description:
-            "High-quality stainless steel fittings with a premium black PVD coating provide an elegant appearance, enhanced surface durability and corrosion resistance.",
-    },
-    {
-        name: "Exclusive Gold & Rose Gold Finishes",
-        description:
-            "Personalise your washroom interiors with additional Gold and Rose Gold PVD hardware options, ideal for projects looking for a distinctive premium appearance.",
-    },
-    {
-        name: "Grade 316 Stainless Steel Adjustable Feet",
-        description:
-            "Grade 316 stainless steel adjustable feet provide reliable support and accurate levelling. The raised cubicle arrangement also makes routine floor cleaning more convenient.",
-    },
-    {
-        name: "Precision Aluminium Profiles",
-        description:
-            "Strong aluminium profiles and a matching black top rail help maintain panel alignment, structural stability and a consistent finish throughout the cubicle system.",
-    },
-],
+                keyFeatures: [
+                    {
+                        name: "Premium Black PVD Hardware",
+                        description:
+                            "High-quality stainless steel fittings with a premium black PVD coating provide an elegant appearance, enhanced surface durability and corrosion resistance.",
+                    },
+                    {
+                        name: "Exclusive Gold & Rose Gold Finishes",
+                        description:
+                            "Personalise your washroom interiors with additional Gold and Rose Gold PVD hardware options, ideal for projects looking for a distinctive premium appearance.",
+                    },
+                    {
+                        name: "Grade 316 Stainless Steel Adjustable Feet",
+                        description:
+                            "Grade 316 stainless steel adjustable feet provide reliable support and accurate levelling. The raised cubicle arrangement also makes routine floor cleaning more convenient.",
+                    },
+                    {
+                        name: "Precision Aluminium Profiles",
+                        description:
+                            "Strong aluminium profiles and a matching black top rail help maintain panel alignment, structural stability and a consistent finish throughout the cubicle system.",
+                    },
+                ],
             },
             {
                 name: "Maxi PRO Toilet Cubicles",
@@ -350,7 +347,7 @@ keyFeatures: [
                 price: 13000,
                 oldPrice: 15000,
                 image: "/products/duro pro toilet cubicles.webp",
-                tagline:"Advanced Strength. Modern Design. Reliable Performance.",
+                tagline: "Advanced Strength. Modern Design. Reliable Performance.",
 
                 metaTitle: "Duro Pro Toilet Cubicles | Commercial Restroom Partitions",
                 metaDescription:
@@ -406,55 +403,55 @@ keyFeatures: [
                     clearance: "150/50",
                 },
                 minFeatures: [
-    {
-        icon: "ShieldCheck",
-        title: "Durable Construction",
-        sub: "Reinforced structure for dependable everyday use.",
-    },
-    {
-        icon: "Layers3",
-        title: "Premium Materials",
-        sub: "Quality stainless steel components and fittings.",
-    },
-    {
-        icon: "Wrench",
-        title: "Easy Maintenance",
-        sub: "Practical surfaces for convenient cleaning.",
-    },
-    {
-        icon: "Sparkles",
-        title: "Modern Design",
-        sub: "Contemporary colours for attractive washroom interiors.",
-    },
-],
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Reinforced structure for dependable everyday use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality stainless steel components and fittings.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical surfaces for convenient cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Contemporary colours for attractive washroom interiors.",
+                    },
+                ],
 
-               keyFeaturesTitle: "Key Features of Duro Pro Toilet Cubicles",
+                keyFeaturesTitle: "Key Features of Duro Pro Toilet Cubicles",
 
-keyFeaturesDescription:
-    "The Duro Pro Series combines strong construction with practical design details to deliver a dependable restroom partition system for commercial environments.",
+                keyFeaturesDescription:
+                    "The Duro Pro Series combines strong construction with practical design details to deliver a dependable restroom partition system for commercial environments.",
 
-keyFeatures: [
-    {
-        name: "Strong Stainless Steel Construction",
-        description:
-            "Designed with stainless steel components to provide reliable support, structural strength and durability in regularly used washrooms.",
-    },
-    {
-        name: "Reinforced Panel Support",
-        description:
-            "The reinforced panel support system helps maintain cubicle stability and proper alignment, making it suitable for demanding commercial applications.",
-    },
-    {
-        name: "Reliable Hardware Components",
-        description:
-            "Quality hardware fittings support convenient door operation and dependable everyday functionality.",
-    },
-    {
-        name: "Modern Panel Finishes",
-        description:
-            "The combination of contemporary colours and clean panel detailing creates an attractive washroom appearance that complements modern commercial interiors.",
-    },
-],
+                keyFeatures: [
+                    {
+                        name: "Strong Stainless Steel Construction",
+                        description:
+                            "Designed with stainless steel components to provide reliable support, structural strength and durability in regularly used washrooms.",
+                    },
+                    {
+                        name: "Reinforced Panel Support",
+                        description:
+                            "The reinforced panel support system helps maintain cubicle stability and proper alignment, making it suitable for demanding commercial applications.",
+                    },
+                    {
+                        name: "Reliable Hardware Components",
+                        description:
+                            "Quality hardware fittings support convenient door operation and dependable everyday functionality.",
+                    },
+                    {
+                        name: "Modern Panel Finishes",
+                        description:
+                            "The combination of contemporary colours and clean panel detailing creates an attractive washroom appearance that complements modern commercial interiors.",
+                    },
+                ],
             },
             {
                 name: "Cubic Doorz",
@@ -465,7 +462,7 @@ keyFeatures: [
                 metaTitle: "Cubi Doorz Toilet Cubicles | Compact Board Door Systems",
                 metaDescription:
                     "Explore Cubi Doorz by Megha Systems, featuring 12 mm compact board doors, strong D-pole supports and flexible hardware for modern washrooms.",
-                keywords:"Cubi Doorz Toilet Cubicles" ,
+                keywords: "Cubi Doorz Toilet Cubicles",
 
                 shortDescription:
                     "The CUBI DOORZ Series by Megha Systems is designed for modern washrooms that require practical door solutions with a clean and contemporary appearance. Featuring 12 mm compact board doors, strong D-pole supports and flexible hardware options, this system combines functional design with dependable everyday performance.Its sleek door configuration and modern finish make it a suitable choice for commercial washrooms, corporate offices, hotels, shopping malls and institutional spaces. Designed with attention to privacy, usability and durability, Cubi Doorz offers a practical solution for modern restroom interiors",
@@ -512,55 +509,55 @@ keyFeatures: [
                     clearance: "150",
                 },
                 minFeatures: [
-    {
-        icon: "ShieldCheck",
-        title: "Durable Construction",
-        sub: "Strong door support for regular use.",
-    },
-    {
-        icon: "Layers3",
-        title: "Premium Materials",
-        sub: "12 mm compact board door panels.",
-    },
-    {
-        icon: "Wrench",
-        title: "Easy Maintenance",
-        sub: "Practical surfaces for everyday upkeep.",
-    },
-    {
-        icon: "Sparkles",
-        title: "Modern Design",
-        sub: "Clean and contemporary door aesthetics.",
-    },
-],
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Strong door support for regular use.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "12 mm compact board door panels.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Practical surfaces for everyday upkeep.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Clean and contemporary door aesthetics.",
+                    },
+                ],
 
-               keyFeaturesTitle: "Key Features of Cubi Doorz Toilet Cubicle Systems",
+                keyFeaturesTitle: "Key Features of Cubi Doorz Toilet Cubicle Systems",
 
-keyFeaturesDescription:
-    "The Cubi Doorz Series focuses on practical door construction, reliable support and modern aesthetics. Its carefully selected components make it a suitable option for commercial and institutional restroom environments.",
+                keyFeaturesDescription:
+                    "The Cubi Doorz Series focuses on practical door construction, reliable support and modern aesthetics. Its carefully selected components make it a suitable option for commercial and institutional restroom environments.",
 
-keyFeatures: [
-    {
-        name: "12 mm Compact Board Doors",
-        description:
-            "Designed with 12 mm compact board doors, Cubi Doorz provides a sturdy and practical door solution for modern washroom partitions.",
-    },
-    {
-        name: "Strong D-Pole Supports",
-        description:
-            "The D-pole support arrangement provides structural support to the door system and contributes to a clean, organised installation.",
-    },
-    {
-        name: "Flexible Hardware Options",
-        description:
-            "Different hardware options allow the door system to be configured according to project requirements and functional preferences.",
-    },
-    {
-        name: "Modern Door Design",
-        description:
-            "The sleek door profile and contemporary colour options create a neat appearance that complements modern commercial washroom interiors.",
-    },
-],
+                keyFeatures: [
+                    {
+                        name: "12 mm Compact Board Doors",
+                        description:
+                            "Designed with 12 mm compact board doors, Cubi Doorz provides a sturdy and practical door solution for modern washroom partitions.",
+                    },
+                    {
+                        name: "Strong D-Pole Supports",
+                        description:
+                            "The D-pole support arrangement provides structural support to the door system and contributes to a clean, organised installation.",
+                    },
+                    {
+                        name: "Flexible Hardware Options",
+                        description:
+                            "Different hardware options allow the door system to be configured according to project requirements and functional preferences.",
+                    },
+                    {
+                        name: "Modern Door Design",
+                        description:
+                            "The sleek door profile and contemporary colour options create a neat appearance that complements modern commercial washroom interiors.",
+                    },
+                ],
             },
             {
                 name: "NEO Toilet Cubicles",
@@ -980,60 +977,60 @@ keyFeatures: [
                     clearance: "150",
                 },
                 minFeatures: [
-    {
-        icon: "ShieldCheck",
-        title: "Durable Construction",
-        sub: "Engineered for dependable everyday performance.",
-    },
-    {
-        icon: "Layers3",
-        title: "Premium Materials",
-        sub: "Quality materials for refined washroom interiors.",
-    },
-    {
-        icon: "Wrench",
-        title: "Easy Maintenance",
-        sub: "Floor-free design for convenient cleaning.",
-    },
-    {
-        icon: "Sparkles",
-        title: "Modern Design",
-        sub: "Elegant floating aesthetics for premium spaces.",
-    },
-],
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Engineered for dependable everyday performance.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Premium Materials",
+                        sub: "Quality materials for refined washroom interiors.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Floor-free design for convenient cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Modern Design",
+                        sub: "Elegant floating aesthetics for premium spaces.",
+                    },
+                ],
 
-               keyFeaturesTitle: "Key Features of Cielo Ceiling-Hung Toilet Cubicles",
+                keyFeaturesTitle: "Key Features of Cielo Ceiling-Hung Toilet Cubicles",
 
-keyFeaturesDescription:
-    "The Cielo Series combines innovative installation design with contemporary aesthetics to create a premium restroom partition solution. Its distinctive ceiling-hung arrangement offers practical advantages while enhancing the overall appearance of modern washrooms.",
+                keyFeaturesDescription:
+                    "The Cielo Series combines innovative installation design with contemporary aesthetics to create a premium restroom partition solution. Its distinctive ceiling-hung arrangement offers practical advantages while enhancing the overall appearance of modern washrooms.",
 
-keyFeatures: [
-    {
-        name: "Innovative Ceiling-Hung Design",
-        description:
-            "The Cielo system features a ceiling-supported cubicle arrangement that eliminates conventional floor contact, creating a distinctive floating appearance.",
-    },
-    {
-        name: "Floor-Free Installation",
-        description:
-            "With no cubicle supports touching the floor, the open floor area makes cleaning more convenient and helps maintain a neat washroom environment.",
-    },
-    {
-        name: "Improved Washroom Hygiene",
-        description:
-            "The unobstructed floor area allows easier access for routine cleaning, helping reduce dirt accumulation around conventional floor-supported fittings.",
-    },
-    {
-        name: "Premium Contemporary Appearance",
-        description:
-            "The clean panel design and sophisticated dark finish create a modern architectural look, making Cielo suitable for premium commercial and hospitality interiors.",
-    },
-    {
-        name: "Practical Everyday Functionality",
-        description:
-            "Designed to combine aesthetics with usability, the Cielo Series offers a distinctive washroom partition solution for modern commercial environments.",
-    },
-],
+                keyFeatures: [
+                    {
+                        name: "Innovative Ceiling-Hung Design",
+                        description:
+                            "The Cielo system features a ceiling-supported cubicle arrangement that eliminates conventional floor contact, creating a distinctive floating appearance.",
+                    },
+                    {
+                        name: "Floor-Free Installation",
+                        description:
+                            "With no cubicle supports touching the floor, the open floor area makes cleaning more convenient and helps maintain a neat washroom environment.",
+                    },
+                    {
+                        name: "Improved Washroom Hygiene",
+                        description:
+                            "The unobstructed floor area allows easier access for routine cleaning, helping reduce dirt accumulation around conventional floor-supported fittings.",
+                    },
+                    {
+                        name: "Premium Contemporary Appearance",
+                        description:
+                            "The clean panel design and sophisticated dark finish create a modern architectural look, making Cielo suitable for premium commercial and hospitality interiors.",
+                    },
+                    {
+                        name: "Practical Everyday Functionality",
+                        description:
+                            "Designed to combine aesthetics with usability, the Cielo Series offers a distinctive washroom partition solution for modern commercial environments.",
+                    },
+                ],
             },
             {
                 name: "Premia",
@@ -1243,14 +1240,14 @@ keyFeatures: [
                     "The KIDDIEZ Series by Megha Systems is a thoughtfully designed toilet cubicle system created especially for children's washrooms. Combining a child-friendly design with durable construction and practical hardware, it provides a comfortable and functional restroom environment for young users.Featuring distinctive rounded door designs, attractive colour options and a practical modular structure, Kiddiez brings a welcoming appearance to school and institutional washrooms. Designed with everyday usability and convenient maintenance in mind, it is an ideal choice for schools, preschools, kindergartens and other child-focused facilities.Create washroom spaces that are welcoming, practical and thoughtfully designed for little ones with Kiddiez.",
 
                 slider: [
-                    "/kids/kids1.webp",
-                    "/kids/kids2.webp",
-                    "/kids/kids3.webp",
-                    "/kids/kids4.webp",
-                    "/kids/kids5.webp",
-                    "/kids/kids6.webp",
-                    "/kids/kids7.webp",
-                    "/kids/kids8.webp",
+                    // "/kids/kids1.webp",
+                    // "/kids/kids2.webp",
+                    // "/kids/kids3.webp",
+                    // "/kids/kids4.webp",
+                    // "/kids/kids5.webp",
+                    // "/kids/kids6.webp",
+                    // "/kids/kids7.webp",
+                    // "/kids/kids8.webp",
                 ],
 
                 dimensions: [
@@ -1287,60 +1284,60 @@ keyFeatures: [
                     clearance: "150",
                 },
                 minFeatures: [
-    {
-        icon: "ShieldCheck",
-        title: "Durable Construction",
-        sub: "Designed for regular use in children's washrooms.",
-    },
-    {
-        icon: "Layers3",
-        title: "Quality Materials",
-        sub: "Practical materials and reliable hardware components.",
-    },
-    {
-        icon: "Wrench",
-        title: "Easy Maintenance",
-        sub: "Convenient design for everyday cleaning.",
-    },
-    {
-        icon: "Sparkles",
-        title: "Child-Friendly Design",
-        sub: "Rounded door profiles and attractive colours.",
-    },
-],
+                    {
+                        icon: "ShieldCheck",
+                        title: "Durable Construction",
+                        sub: "Designed for regular use in children's washrooms.",
+                    },
+                    {
+                        icon: "Layers3",
+                        title: "Quality Materials",
+                        sub: "Practical materials and reliable hardware components.",
+                    },
+                    {
+                        icon: "Wrench",
+                        title: "Easy Maintenance",
+                        sub: "Convenient design for everyday cleaning.",
+                    },
+                    {
+                        icon: "Sparkles",
+                        title: "Child-Friendly Design",
+                        sub: "Rounded door profiles and attractive colours.",
+                    },
+                ],
 
-             keyFeaturesTitle: "Key Features of Kiddiez Children's Toilet Cubicles",
+                keyFeaturesTitle: "Key Features of Kiddiez Children's Toilet Cubicles",
 
-keyFeaturesDescription:
-    "The Kiddiez Series combines child-friendly aesthetics with practical construction to create functional washroom partitions for schools and children's facilities.",
+                keyFeaturesDescription:
+                    "The Kiddiez Series combines child-friendly aesthetics with practical construction to create functional washroom partitions for schools and children's facilities.",
 
-keyFeatures: [
-    {
-        name: "Child-Friendly Rounded Door Design",
-        description:
-            "The distinctive rounded door profile gives the Kiddiez Series a playful and welcoming appearance, making washroom spaces more inviting for young users.",
-    },
-    {
-        name: "Attractive Colour Options",
-        description:
-            "Bright and appealing panel colours help create a cheerful washroom environment suited to schools, preschools and kindergartens.",
-    },
-    {
-        name: "Durable Modular Construction",
-        description:
-            "The modular cubicle arrangement is designed to provide practical functionality and dependable performance in regularly used children's washrooms.",
-    },
-    {
-        name: "Practical Hardware Components",
-        description:
-            "Carefully selected hardware supports everyday door operation and the overall functionality of the cubicle system.",
-    },
-    {
-        name: "Easy-to-Maintain Design",
-        description:
-            "The practical panel arrangement makes routine cleaning and general washroom maintenance more convenient for facility managers and school staff.",
-    },
-],
+                keyFeatures: [
+                    {
+                        name: "Child-Friendly Rounded Door Design",
+                        description:
+                            "The distinctive rounded door profile gives the Kiddiez Series a playful and welcoming appearance, making washroom spaces more inviting for young users.",
+                    },
+                    {
+                        name: "Attractive Colour Options",
+                        description:
+                            "Bright and appealing panel colours help create a cheerful washroom environment suited to schools, preschools and kindergartens.",
+                    },
+                    {
+                        name: "Durable Modular Construction",
+                        description:
+                            "The modular cubicle arrangement is designed to provide practical functionality and dependable performance in regularly used children's washrooms.",
+                    },
+                    {
+                        name: "Practical Hardware Components",
+                        description:
+                            "Carefully selected hardware supports everyday door operation and the overall functionality of the cubicle system.",
+                    },
+                    {
+                        name: "Easy-to-Maintain Design",
+                        description:
+                            "The practical panel arrangement makes routine cleaning and general washroom maintenance more convenient for facility managers and school staff.",
+                    },
+                ],
             },
             {
                 name: "Kiddiez Pro Toilet Cubicles",
@@ -1355,14 +1352,14 @@ keyFeatures: [
                 shortDescription:
                     "The KIDDIEZ PRO Series by Megha Systems is a specially designed modular toilet cubicle system for children's washrooms. Combining reinforced stainless steel construction, concealed anchoring and child-friendly hardware, it offers a practical and dependable solution for everyday use in educational and child-focused environments.Featuring distinctive rounded panel profiles and attractive colour combinations, Kiddiez Pro creates a cheerful and welcoming washroom atmosphere. Its thoughtfully designed construction focuses on stability, functionality and convenient maintenance, making it an excellent choice for schools, preschools, kindergartens and daycare facilities.Create colourful, comfortable and functional washroom spaces for children with Kiddiez Pro.",
                 slider: [
-                    "/kids/kids1.webp",
-                    "/kids/kids2.webp",
-                    "/kids/kids3.webp",
-                    "/kids/kids4.webp",
-                    "/kids/kids5.webp",
-                    "/kids/kids6.webp",
-                    "/kids/kids7.webp",
-                    "/kids/kids8.webp",
+                    // "/kids/kids1.webp",
+                    // "/kids/kids2.webp",
+                    // "/kids/kids3.webp",
+                    // "/kids/kids4.webp",
+                    // "/kids/kids5.webp",
+                    // "/kids/kids6.webp",
+                    // "/kids/kids7.webp",
+                    // "/kids/kids8.webp",
                 ],
                 dimensions: [
                     {
@@ -1469,14 +1466,14 @@ keyFeatures: [
                 image: "/products/kids2.webp",
 
                 slider: [
-                    "/kids/kids1.webp",
-                    "/kids/kids2.webp",
-                    "/kids/kids3.webp",
-                    "/kids/kids4.webp",
-                    "/kids/kids5.webp",
-                    "/kids/kids6.webp",
-                    "/kids/kids7.webp",
-                    "/kids/kids8.webp",
+                    // "/kids/kids1.webp",
+                    // "/kids/kids2.webp",
+                    // "/kids/kids3.webp",
+                    // "/kids/kids4.webp",
+                    // "/kids/kids5.webp",
+                    // "/kids/kids6.webp",
+                    // "/kids/kids7.webp",
+                    // "/kids/kids8.webp",
                 ],
 
                 dimensions: [

@@ -14,6 +14,9 @@ export async function generateMetadata({ params }) {
     return {
         title: product.metaTitle || `${product.name} | Megha Systems`,
         description: product.metaDescription || product.shortDescription,
+        alternates: {
+            canonical: `/products/${slug}`,
+        },
     };
 }
 
