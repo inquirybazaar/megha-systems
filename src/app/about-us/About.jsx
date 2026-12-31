@@ -47,7 +47,7 @@ const INDUSTRIES = [
         category: "WORKSPACES",
         description:
             "Modern toilet cubicle systems designed to complement professional workspaces while providing privacy, functionality and a clean appearance.",
-        image: "/about/industry-corporate.webp",
+        image: "/industry/1.webp",
         icon: BriefcaseBusiness,
     },
     {
@@ -55,7 +55,7 @@ const INDUSTRIES = [
         category: "EDUCATION",
         description:
             "Practical and easy-to-maintain restroom cubicles suitable for schools, colleges and universities.",
-        image: "/about/industry-education.webp",
+        image: "/industry/2.webp",
         icon: GraduationCap,
     },
     {
@@ -63,7 +63,7 @@ const INDUSTRIES = [
         category: "HEALTHCARE",
         description:
             "Functional washroom partition solutions designed to support organised and hygienic restroom environments.",
-        image: "/about/industry-healthcare.webp",
+        image: "/industry/3.webp",
         icon: Hospital,
     },
     {
@@ -71,7 +71,7 @@ const INDUSTRIES = [
         category: "HOSPITALITY",
         description:
             "Well-designed restroom cubicles that complement the interiors and overall appearance of hotels and hospitality spaces.",
-        image: "/about/industry-hotel.webp",
+        image: "/industry/4.webp",
         icon: Hotel,
     },
     {
@@ -79,7 +79,7 @@ const INDUSTRIES = [
         category: "RETAIL",
         description:
             "Durable restroom partition systems designed for busy retail environments with regular visitor traffic.",
-        image: "/about/industry-mall.webp",
+        image: "/industry/5.webp",
         icon: ShoppingBag,
     },
     {
@@ -87,7 +87,7 @@ const INDUSTRIES = [
         category: "PUBLIC SPACES",
         description:
             "Functional and dependable toilet cubicle solutions for public facilities and high-traffic environments.",
-        image: "/about/industry-public.webp",
+        image: "/industry/6.webp",
         icon: Landmark,
     },
 ];
@@ -715,7 +715,7 @@ export default function About() {
 
                     </p>
                     <p className="mx-auto mt-7 max-w-[600px] text-sm md:leading-8 text-[var(--text-secondary)] sm:text-base">
-                      Let's discuss your project and take the first step towards creating a better restroom space.
+                        Let's discuss your project and take the first step towards creating a better restroom space.
 
                     </p>
 
